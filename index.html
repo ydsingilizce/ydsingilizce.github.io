@@ -39,7 +39,9 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-of
 </head>
 <body>
 <style>
-.top{flex:none;background:var(--bg);padding:calc(env(safe-area-inset-top) + 8px) var(--pad) 6px}
+.top{flex:none;background:var(--bg);padding:calc(env(safe-area-inset-top) + 20px) var(--pad) 8px}
+.top .in2{margin-top:8px;gap:8px}.top .in2 .chip{flex:1;justify-content:center;min-width:0}
+.top .in2 .chip.lv{max-width:none;flex:2.2;text-align:center}
 .top .in{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:8px}
 .logo{width:34px;height:34px;border-radius:10px;background:var(--pri);color:var(--pri-ink);display:grid;place-items:center;font:800 11.5px Manrope,sans-serif;flex:none;letter-spacing:.02em}
 .me{flex:1;min-width:0;line-height:1.15}
@@ -74,11 +76,11 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 <header class="top"><div class="in">
  <div class="logo">YDS</div>
  <div class="me"><b id="meNick">YDS İngilizce</b><small id="meSub">Bugün de çalışalım</small></div>
- <button class="chip" id="scoreChip" title="Puan"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span id="sScore">0</span></button>
- <button class="chip lv" id="lvChip" title="Seviyeler"></button>
  <button class="chip rk" id="acChip" aria-label="Hesabım" style="position:relative"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="badge" id="acBadge" hidden style="position:absolute;top:-4px;right:-4px;min-width:16px;height:16px;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-size:10px;font-weight:700;display:grid;place-items:center;padding:0 4px"></span></button>
  <button class="chip rk" id="rkChip" aria-label="Sıralama"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></button>
-</div></header>
+</div>
+ <div class="in in2"><button class="chip" id="scoreChip" title="Puan"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span id="sScore">0</span></button>
+ <button class="chip lv" id="lvChip" title="Seviyeler"></button></div></header>
 <nav><div class="in" id="nav">
  <button data-t="home" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="6" width="14" height="14" rx="3"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>Kelimeler</button>
  <button data-t="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg>Tekrar</button>
@@ -418,44 +420,44 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <div id="gMsg" hidden><p id="gMsgText" style="color:var(--ink)"></p><button class="btn ghost" style="width:100%" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261222b"></script>
-<script src="vendor/firebase-app-compat.js?v=20261222b"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261222b"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261222b"></script>
-<script src="backend.js?v=20261222b"></script>
-<script src="data.js?v=20261222b"></script>
-<script src="reading.js?v=20261222b"></script>
-<script src="dict.js?v=20261222b"></script>
-<script src="dict2.js?v=20261222b"></script>
-<script src="ext.js?v=20261222b"></script>
-<script src="mixreads.js?v=20261222b"></script>
-<script src="questions.js?v=20261222b"></script>
-<script src="col2.js?v=20261222b"></script>
-<script src="q2.js?v=20261222b"></script>
-<script src="q3.js?v=20261222b"></script>
-<script src="q4.js?v=20261222b"></script>
-<script src="q5.js?v=20261222b"></script>
-<script src="verb.js?v=20261222b"></script>
-<script src="vcol.js?v=20261222b"></script>
-<script src="vreads.js?v=20261222b"></script>
-<script src="vmix.js?v=20261222b"></script>
-<script src="dictv.js?v=20261222b"></script>
-<script src="pp.js?v=20261222b"></script>
-<script src="prep.js?v=20261222b"></script>
-<script src="pv.js?v=20261222b"></script>
-<script src="adv.js?v=20261222b"></script>
-<script src="ppreads.js?v=20261222b"></script>
-<script src="prepreads.js?v=20261222b"></script>
-<script src="pvreads.js?v=20261222b"></script>
-<script src="advreads.js?v=20261222b"></script>
-<script src="newmix.js?v=20261222b"></script>
-<script src="dictn.js?v=20261222b"></script>
-<script src="dictr.js?v=20261222b"></script>
-<script src="dictx.js?v=20261222b"></script>
-<script src="dictq.js?v=20261222b"></script>
-<script src="vext.js?v=20261222b"></script>
-<script src="newext.js?v=20261222b"></script>
-<script src="rpacks.js?v=20261222b"></script>
+<script src="config.js?v=20261223a"></script>
+<script src="vendor/firebase-app-compat.js?v=20261223a"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261223a"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261223a"></script>
+<script src="backend.js?v=20261223a"></script>
+<script src="data.js?v=20261223a"></script>
+<script src="reading.js?v=20261223a"></script>
+<script src="dict.js?v=20261223a"></script>
+<script src="dict2.js?v=20261223a"></script>
+<script src="ext.js?v=20261223a"></script>
+<script src="mixreads.js?v=20261223a"></script>
+<script src="questions.js?v=20261223a"></script>
+<script src="col2.js?v=20261223a"></script>
+<script src="q2.js?v=20261223a"></script>
+<script src="q3.js?v=20261223a"></script>
+<script src="q4.js?v=20261223a"></script>
+<script src="q5.js?v=20261223a"></script>
+<script src="verb.js?v=20261223a"></script>
+<script src="vcol.js?v=20261223a"></script>
+<script src="vreads.js?v=20261223a"></script>
+<script src="vmix.js?v=20261223a"></script>
+<script src="dictv.js?v=20261223a"></script>
+<script src="pp.js?v=20261223a"></script>
+<script src="prep.js?v=20261223a"></script>
+<script src="pv.js?v=20261223a"></script>
+<script src="adv.js?v=20261223a"></script>
+<script src="ppreads.js?v=20261223a"></script>
+<script src="prepreads.js?v=20261223a"></script>
+<script src="pvreads.js?v=20261223a"></script>
+<script src="advreads.js?v=20261223a"></script>
+<script src="newmix.js?v=20261223a"></script>
+<script src="dictn.js?v=20261223a"></script>
+<script src="dictr.js?v=20261223a"></script>
+<script src="dictx.js?v=20261223a"></script>
+<script src="dictq.js?v=20261223a"></script>
+<script src="vext.js?v=20261223a"></script>
+<script src="newext.js?v=20261223a"></script>
+<script src="rpacks.js?v=20261223a"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -890,6 +892,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261222b';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261223a';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
