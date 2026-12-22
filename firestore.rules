@@ -1,0 +1,31 @@
+rules_version = '2';
+// YDS İngilizce - Firestore güvenlik kuralları
+// Yönetici: WhereasDayı (giriş adı whereasdayi)
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && request.auth.token.email == 'whereasdayi@ydsingilizce.app'; }
+    function isMe(uid) { return signedIn() && request.auth.uid == uid; }
+    function isActive() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.status == 'active';
+    }
+    // Üye profilleri: herkes yalnız kendi profilini görür; yönetici hepsini görür ve yönetir.
+    match /users/{uid} {
+      allow read: if isMe(uid) || isAdmin();
+      allow create: if isAdmin() || (isMe(uid) && request.resource.data.status == 'pending' && request.resource.data.role == 'user');
+      allow update: if isAdmin() || (isMe(uid) && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['status', 'role', 'login', 'resetAt', 'createdAt']));
+      allow delete: if isAdmin() || isMe(uid);
+    }
+    // Çalışma kayıtları: yalnız onaylı üyenin kendisi ve yönetici.
+    match /progress/{uid} {
+      allow read, write: if isAdmin() || (isMe(uid) && isActive());
+    }
+    // Sıralama: onaylı tüm üyeler okuyabilir, herkes yalnız kendi puanını yazar.
+    match /scores/{uid} {
+      allow read: if isAdmin() || isActive();
+      allow write: if isAdmin() || (isMe(uid) && isActive());
+    }
+  }
+}
