@@ -88,6 +88,7 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <button data-t="oku"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5c3-1.5 6-1.5 9 1 3-2.5 6-2.5 9-1v14c-3-1.5-6-1.5-9 1-3-2.5-6-2.5-9-1z"/><path d="M12 6v14"/></svg>Okuma</button>
  <button data-t="qs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></svg>Sorular</button>
 </div></nav>
+<div class="sbar" id="sBar"><div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sIn" type="text" enterkeyhint="search" placeholder="Kelime ara (İngilizce ya da Türkçe)" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Kelime ara"><button type="button" class="sclr" id="sClr" hidden aria-label="Aramayı temizle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="sSug" class="sug card" hidden></div></div></div>
 
 <main id="main"><div class="wrap">
 
@@ -106,7 +107,6 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 </style>
 <section class="view" id="v-home">
  <div class="hd"><h2>Kelimeler</h2></div>
- <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="sIn" type="search" placeholder="Kelime ara (İngilizce ya da Türkçe)" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Kelime ara"><div id="sSug" class="sug card" hidden></div></div>
  <p class="sub">Bir başlık seç ve çalışmaya başla.</p>
  <div id="cats"></div>
 </section>
@@ -149,7 +149,7 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 .rd.done .ri{background:var(--ok);color:#fff}
 .rd b{font:700 15.5px Manrope,sans-serif;display:block}.rd small{color:var(--soft);font-size:12.5px}
 .rd .go{margin-left:auto;color:var(--soft);flex:none}.rd .go svg{width:18px;height:18px}
-.gl{font:700 13px Manrope,sans-serif;color:var(--ink);margin:14px 0 8px}
+.gl{font:800 16px Manrope,sans-serif;color:var(--ink);margin:22px 0 10px;padding-left:10px;border-left:4px solid var(--acc)}
 </style>
 <section class="view" id="v-hub" hidden>
  <div class="hd"><button class="back" data-back aria-label="Geri"></button><h2 id="hTitle"></h2></div>
@@ -162,8 +162,8 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 
 <style>
 .sec{overflow:hidden;margin-bottom:12px}
-.sec h3{font:700 12.5px Inter,sans-serif;color:var(--pri);background:var(--pri-soft);padding:9px 14px;letter-spacing:.01em}
-.sec h4{margin:0;padding:10px 14px 2px;font-size:12.5px;color:var(--acc);font-weight:700}
+.sec h3{font:800 13.5px Manrope,sans-serif;color:var(--pri-ink);background:var(--pri);padding:10px 14px;letter-spacing:.01em}
+.sec h4{margin:0;padding:9px 14px 7px;font-size:12px;color:var(--soft);font-weight:700;text-transform:uppercase;letter-spacing:.06em;background:var(--sf2);border-top:1px solid var(--line)}
 .w{display:flex;align-items:center;border-top:1px solid var(--line)}
 .sec h3+.w,.sec h4+.w{border-top:0}
 .w .say2{flex:1;display:flex;align-items:baseline;gap:10px;text-align:left;padding:10px 4px 10px 14px;min-height:46px}
@@ -390,11 +390,15 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 .mini{display:flex;gap:6px;margin-left:auto}.mini .btn{min-height:36px;padding:0 12px;font-size:13px}
 .qnav{display:flex;gap:10px;margin-top:14px}.qnav .btn{flex:1}
 #acBadge[hidden]{display:none!important}
-.w.wp{position:relative;isolation:isolate}.w.wp::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:var(--p);background:var(--pri-soft);border-radius:10px;z-index:-1;transition:width .35s}
-.w.wp.known::before{background:var(--ok-soft)}
-.pc{flex:none;font:700 12.5px Manrope,sans-serif;color:var(--soft);min-width:40px;text-align:right}
+.w.wp{position:relative}.w.wp .say2{padding-bottom:18px}
+.w.wp::before{content:"";position:absolute;left:14px;right:14px;bottom:8px;height:4px;border-radius:2px;background:var(--sf2)}
+.w.wp::after{content:"";position:absolute;left:14px;bottom:8px;height:4px;border-radius:2px;width:calc((100% - 28px) * var(--pv));background:var(--amb);transition:width .35s}
+.w.wp.known::after{background:var(--ok)}
+.pc{flex:none;font:600 11px Inter,sans-serif;color:var(--soft);min-width:32px;text-align:right;margin-bottom:10px}
 .lrb{flex:none;width:40px;height:46px;display:grid;place-items:center;color:var(--line)}.lrb svg{width:22px;height:22px}.lrb[aria-pressed=true]{color:var(--ok)}
-.srch{position:relative;margin:4px 0 18px}.srch input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--sf);border:1.5px solid var(--line);border-radius:14px;padding:13px 14px 13px 42px}
+.sbar{flex:none;position:relative;z-index:15;background:var(--bg);padding:8px var(--pad);border-bottom:1px solid var(--line)}.sbar[hidden]{display:none}
+.srch{position:relative;max-width:var(--maxw,760px);margin:0 auto}.srch input{padding-right:44px!important}
+.sclr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:var(--soft)}.sclr svg{width:18px;height:18px}.sclr[hidden]{display:none}.srch input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--sf);border:1.5px solid var(--line);border-radius:14px;padding:13px 14px 13px 42px}
 .srch>svg{position:absolute;left:14px;top:15px;width:18px;height:18px;color:var(--soft);pointer-events:none}
 .sug{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:20;max-height:60vh;overflow:auto;padding:4px 0}
 .sg{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;padding:11px 14px;border-top:1px solid var(--line)}.sg:first-child{border-top:0}
@@ -439,44 +443,44 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <div id="gMsg" hidden><p id="gMsgText" style="color:var(--ink)"></p><button class="btn ghost" style="width:100%" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261223c"></script>
-<script src="vendor/firebase-app-compat.js?v=20261223c"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261223c"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261223c"></script>
-<script src="backend.js?v=20261223c"></script>
-<script src="data.js?v=20261223c"></script>
-<script src="reading.js?v=20261223c"></script>
-<script src="dict.js?v=20261223c"></script>
-<script src="dict2.js?v=20261223c"></script>
-<script src="ext.js?v=20261223c"></script>
-<script src="mixreads.js?v=20261223c"></script>
-<script src="questions.js?v=20261223c"></script>
-<script src="col2.js?v=20261223c"></script>
-<script src="q2.js?v=20261223c"></script>
-<script src="q3.js?v=20261223c"></script>
-<script src="q4.js?v=20261223c"></script>
-<script src="q5.js?v=20261223c"></script>
-<script src="verb.js?v=20261223c"></script>
-<script src="vcol.js?v=20261223c"></script>
-<script src="vreads.js?v=20261223c"></script>
-<script src="vmix.js?v=20261223c"></script>
-<script src="dictv.js?v=20261223c"></script>
-<script src="pp.js?v=20261223c"></script>
-<script src="prep.js?v=20261223c"></script>
-<script src="pv.js?v=20261223c"></script>
-<script src="adv.js?v=20261223c"></script>
-<script src="ppreads.js?v=20261223c"></script>
-<script src="prepreads.js?v=20261223c"></script>
-<script src="pvreads.js?v=20261223c"></script>
-<script src="advreads.js?v=20261223c"></script>
-<script src="newmix.js?v=20261223c"></script>
-<script src="dictn.js?v=20261223c"></script>
-<script src="dictr.js?v=20261223c"></script>
-<script src="dictx.js?v=20261223c"></script>
-<script src="dictq.js?v=20261223c"></script>
-<script src="vext.js?v=20261223c"></script>
-<script src="newext.js?v=20261223c"></script>
-<script src="rpacks.js?v=20261223c"></script>
+<script src="config.js?v=20261223d"></script>
+<script src="vendor/firebase-app-compat.js?v=20261223d"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261223d"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261223d"></script>
+<script src="backend.js?v=20261223d"></script>
+<script src="data.js?v=20261223d"></script>
+<script src="reading.js?v=20261223d"></script>
+<script src="dict.js?v=20261223d"></script>
+<script src="dict2.js?v=20261223d"></script>
+<script src="ext.js?v=20261223d"></script>
+<script src="mixreads.js?v=20261223d"></script>
+<script src="questions.js?v=20261223d"></script>
+<script src="col2.js?v=20261223d"></script>
+<script src="q2.js?v=20261223d"></script>
+<script src="q3.js?v=20261223d"></script>
+<script src="q4.js?v=20261223d"></script>
+<script src="q5.js?v=20261223d"></script>
+<script src="verb.js?v=20261223d"></script>
+<script src="vcol.js?v=20261223d"></script>
+<script src="vreads.js?v=20261223d"></script>
+<script src="vmix.js?v=20261223d"></script>
+<script src="dictv.js?v=20261223d"></script>
+<script src="pp.js?v=20261223d"></script>
+<script src="prep.js?v=20261223d"></script>
+<script src="pv.js?v=20261223d"></script>
+<script src="adv.js?v=20261223d"></script>
+<script src="ppreads.js?v=20261223d"></script>
+<script src="prepreads.js?v=20261223d"></script>
+<script src="pvreads.js?v=20261223d"></script>
+<script src="advreads.js?v=20261223d"></script>
+<script src="newmix.js?v=20261223d"></script>
+<script src="dictn.js?v=20261223d"></script>
+<script src="dictr.js?v=20261223d"></script>
+<script src="dictx.js?v=20261223d"></script>
+<script src="dictq.js?v=20261223d"></script>
+<script src="vext.js?v=20261223d"></script>
+<script src="newext.js?v=20261223d"></script>
+<script src="rpacks.js?v=20261223d"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -589,7 +593,7 @@ document.addEventListener('touchend',unlock,{capture:true});document.addEventLis
 let stack=['home'],pool=null,cat=null,okuRange=null,qcat=null,testType='mean',curRead=null;
 const cur=()=>stack[stack.length-1];
 const DRAW={};
-function render(){const v=cur();document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);hush();hidePop();(DRAW[v]||(()=>{}))();$('main').scrollTop=0}
+function render(){const v=cur();document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);$('sBar').hidden=['test','cards','read','qtest'].includes(v);$('sSug').hidden=true;hush();hidePop();(DRAW[v]||(()=>{}))();$('main').scrollTop=0}
 function go(v){stack.push(v);render()}
 function back(){if(stack.length>1)stack.pop();render()}
 document.querySelectorAll('[data-back]').forEach(b=>b.addEventListener('click',back));
@@ -623,7 +627,7 @@ $('toWords').onclick=()=>go('words');
 
 /* --- kelime listesi --- */
 const wcls=x=>{const s=wInfo(x).state;return s===2?' known':s===1?' lrn':''};
-const row=x=>{const i=wInfo(x),pc=Math.round(i.p);return `<div class="w wp${wcls(x)}" style="--p:${pc}%"><button class="say2" data-k="${esc(KEY(x))}"><b>${esc(x.w)}</b><span>${esc(x.t)}</span></button><span class="pc">%${pc}</span><button class="lrb" data-lr="${esc(KEY(x))}" aria-pressed="${i.state===2}" aria-label="Öğrendim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button><button class="star" data-st="${esc(KEY(x))}" aria-pressed="${!!miss[KEY(x)]}" aria-label="Eksiklere ekle">${IC.star}</button></div>`};
+const row=x=>{const i=wInfo(x),pc=Math.round(i.p);return `<div class="w wp${wcls(x)}" style="--pv:${pc/100}"><button class="say2" data-k="${esc(KEY(x))}"><b>${esc(x.w)}</b><span>${esc(x.t)}</span></button><span class="pc">%${pc}</span><button class="lrb" data-lr="${esc(KEY(x))}" aria-pressed="${i.state===2}" aria-label="Öğrendim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button><button class="star" data-st="${esc(KEY(x))}" aria-pressed="${!!miss[KEY(x)]}" aria-label="Eksiklere ekle">${IC.star}</button></div>`};
 DRAW.words=()=>{const ws=pool.words;$('wTitle').textContent=pool.title;$('wSub').textContent=ws.length+' kelime · '+learned(ws)+' öğrenildi';$('toCards').disabled=!ws.length;
  if(pool.flat){$('wList').innerHTML=ws.length?`<div class="sec card">${ws.map(row).join('')}</div>`:'<div class="empty">Liste boş.</div>';return}
  $('wList').innerHTML=pool.gs.map(g=>(pool.gs.length>1?`<div class="gl">${esc(g.name)}</div>`:'')+g.secs.map(s=>`<div class="sec card"><h3>${esc(s.h)}</h3>${s.items.map(x=>x.sub?`<h4>${esc(x.sub)}</h4>`:row(x)).join('')}</div>`).join('')).join('')};
@@ -690,10 +694,10 @@ function drawQ(){const q=quiz,n=q.items.length;const nd=q.items.filter(x=>x.done
   $('qAgain').onclick=DRAW.test;$('qBack').onclick=back;if(blank)$('qReview').onclick=()=>{q.i=q.items.findIndex(x=>!x.done);drawQ()};return}
  const it=q.items[q.i];if(!it.done)it.sel=new Set();const gs=it.w?[it.w.g]:[];
  const target=x=>it.done?tokQ(x,gs):esc(x);
- const head=it.type==='mean'?`<div class="qw" style="display:flex;align-items:center;gap:10px">${esc(it.w.w)}<button class="back" id="qSay" aria-label="Tekrar dinle" style="background:var(--pri-soft);color:var(--pri)">${IC.say}</button></div><div class="qh">Anlamı hangisi?</div>`:it.type==='syn'?`<div class="qw">“${target(norm(it.w.w))}” means ----.</div><div class="qh">Anlamca yakın olanları seç (en az bir tane), sonra kontrol et. Kelimelere dokununca anlamı çıkar.</div>`:`<div class="qw ph">${gapQ(it.phrase,gs)}</div><div class="qh">İfadeyi doğru tamamlayan sözcüğü seç. Kelimelere dokununca anlamı çıkar.</div>`;
- $('quiz').innerHTML=`<span class="qk">${KIND[it.type]}</span>${head}<div class="opts">${it.opts.map((o,j)=>`<button class="opt" data-j="${j}" aria-pressed="false"><span class="k">${L[j]}</span><span>${it.type==='mean'?esc(o.txt):tokQ(o.txt,gs)}</span></button>`).join('')}</div>${it.multi&&!it.done?'<button class="btn qgo" id="qCheck" disabled>Kontrol et</button>':''}<div id="qFb"></div>${qNav(q.i,n)}`;
+ const head=it.type==='mean'?`<div class="qw" style="display:flex;align-items:center;gap:10px">${esc(it.w.w)}<button class="back" id="qSay" aria-label="Tekrar dinle" style="background:var(--pri-soft);color:var(--pri)">${IC.say}</button></div><div class="qh">Anlamı hangisi?</div>`:it.type==='syn'?`<div class="qw">“${target(norm(it.w.w))}” means ----.</div><div class="qh">Anlamca yakın olanları seç (en az bir tane), sonra kontrol et.${it.done?'':' Cevapladıktan sonra şıklara dokunarak anlamlarını görebilirsin.'}</div>`:`<div class="qw ph">${gapQ(it.phrase,gs)}</div><div class="qh">İfadeyi doğru tamamlayan sözcüğü seç. İfadedeki kelimelere dokununca anlamı çıkar.</div>`;
+ $('quiz').innerHTML=`<span class="qk">${KIND[it.type]}</span>${head}<div class="opts">${it.opts.map((o,j)=>`<button class="opt" data-j="${j}" aria-pressed="false"><span class="k">${L[j]}</span><span>${esc(o.txt)}</span></button>`).join('')}</div>${it.multi&&!it.done?'<button class="btn qgo" id="qCheck" disabled>Kontrol et</button>':''}<div id="qFb"></div>${qNav(q.i,n)}`;
  const btns=[...$('quiz').querySelectorAll('.opt')];
- btns.forEach(b=>b.onclick=e=>{if(it.done){const t=e.target.closest('.t');if(t)showGloss(t,gs);return}const j=+b.dataset.j;if(it.multi){if(it.sel.has(j))it.sel.delete(j);else it.sel.add(j);b.setAttribute('aria-pressed',it.sel.has(j));$('qCheck').disabled=!it.sel.size;return}it.sel.add(j);finish(it,btns)});
+ btns.forEach(b=>b.onclick=e=>{if(it.done){if(it.type==='mean')return;const o=it.opts[+b.dataset.j];const w=o.x||(indexN().get(o.txt)||[])[0];b.dataset.w=o.txt;if(w)b.dataset.p=KEY(w);showGloss(b,gs);return}const j=+b.dataset.j;if(it.multi){if(it.sel.has(j))it.sel.delete(j);else it.sel.add(j);b.setAttribute('aria-pressed',it.sel.has(j));$('qCheck').disabled=!it.sel.size;return}it.sel.add(j);finish(it,btns)});
  if(it.multi&&!it.done)$('qCheck').onclick=()=>finish(it,btns);
  $('qvPrev').onclick=()=>{if(q.i>0){q.i--;drawQ()}};$('qvNext').onclick=()=>{q.i++;drawQ()};
  if(it.done)paintQ(it,btns);
@@ -711,7 +715,7 @@ function paintQ(it,btns){let nA=0,nB=0,nC=0;
   else if(!o.ok&&s){b.classList.add('no');tag=it.multi?'✗ Yanlış seçtin':'✗ Senin cevabın';nB++}
   else if(it.multi)b.classList.add('dim');
   if(tag)b.insertAdjacentHTML('beforeend',`<span class="tag">${tag}</span>`)});
- const fb=$('qFb');fb.className='fb '+(it.ok?'ok':'no');fb.innerHTML=(it.ok?(it.multi&&nC?'Doğru! İşaretlemediğin eş anlamlıları da öğren.':'Doğru!'):it.multi?'Yanlış seçim var.':'Yanlış.')+(it.p?` <span class="pts">+${it.p}</span>`:'')+(it.multi?`<div class="sum">${nA?`<span class="a">✓ ${nA} doğru</span>`:''}${nB?`<span class="b">✗ ${nB} yanlış</span>`:''}${nC?`<span class="c">! ${nC} eksik</span>`:''}</div>`:'')+'<div style="font-weight:500;color:var(--soft);font-size:13px;margin-top:6px">Şıklardaki kelimelere dokunarak anlamlarına bakabilirsin.</div>'}
+ const fb=$('qFb');fb.className='fb '+(it.ok?'ok':'no');fb.innerHTML=(it.ok?(it.multi&&nC?'Doğru! İşaretlemediğin eş anlamlıları da öğren.':'Doğru!'):it.multi?'Yanlış seçim var.':'Yanlış.')+(it.p?` <span class="pts">+${it.p}</span>`:'')+(it.multi?`<div class="sum">${nA?`<span class="a">✓ ${nA} doğru</span>`:''}${nB?`<span class="b">✗ ${nB} yanlış</span>`:''}${nC?`<span class="c">! ${nC} eksik</span>`:''}</div>`:'')+(it.type!=='mean'?'<div style="font-weight:500;color:var(--soft);font-size:13px;margin-top:6px">Şıklara dokunarak kelimelerin anlamına bakabilirsin.</div>':'')}
 
 /* --- Tekrar --- */
 const studiedWords=()=>allWords().filter(w=>wst[KEY(w)]||miss[KEY(w)]);
@@ -776,7 +780,7 @@ DRAW.read=()=>{const r=curRead;$('rTitle').textContent=r.title;$('rSub').textCon
  $('rHint').textContent=r.vocab?'Altı çizili ifadeler metnin hedef kelimeleri (tablodaki kelimeler). Her kelimeye dokununca Türkçe anlamı çıkar.':'Turuncu çizgili kelimeler bu grubun kelimeleri. Her kelimeye dokununca Türkçe anlamı çıkar.';const PH=r.vocab?vocabPhrases(r):phrasesOf(r.gs);$('rText').innerHTML=r.text.split(/\n\n+/).map(par=>{const hits=[];PH.forEach(ph=>{ph.re.lastIndex=0;let m;while((m=ph.re.exec(par)))hits.push({s:m.index,e:m.index+m[0].length,w:ph.w,tr:ph.tr,txt:m[0]})});hits.sort((a,b)=>a.s-b.s||(b.e-b.s)-(a.e-a.s));const pick=[];let end=-1;hits.forEach(h=>{if(h.s>=end){pick.push(h);end=h.e}});let out='',pos=0;pick.forEach(h=>{out+=tokHtml(par.slice(pos,h.s),r.gs);out+=h.tr!==undefined?`<span class="t voc" data-w="${esc(h.txt)}" data-tr="${esc(h.tr)}">${esc(h.txt)}</span>`:`<span class="t adj" data-w="${esc(h.txt)}" data-p="${esc(KEY(h.w))}">${esc(h.txt)}</span>`;pos=h.e});out+=tokHtml(par.slice(pos),r.gs);return '<p>'+out+'</p>'}).join('');
  $('rDone').setAttribute('aria-pressed',!!readDone[r.id])};
 $('rDone').onclick=()=>{const r=curRead;const on=!readDone[r.id];if(on){readDone[r.id]=1;if(!aw['R'+r.id]){aw['R'+r.id]=1;const p=Math.max(3,Math.round(r.text.split(/\s+/).length/30));addPts(p);toast('Okuma tamamlandı +'+p)}}else delete readDone[r.id];save();$('rDone').setAttribute('aria-pressed',on)};
-function hidePop(){$('pop').hidden=true;document.querySelectorAll('.t.on').forEach(x=>x.classList.remove('on'))}
+function hidePop(){$('pop').hidden=true;document.querySelectorAll('.t.on,.opt.on').forEach(x=>x.classList.remove('on'))}
 function showGloss(sp,gs){const was=sp.classList.contains('on');hidePop();if(was)return;sp.classList.add('on');const phw=sp.dataset.p&&INDEX[sp.dataset.p];const gl=sp.dataset.tr!==undefined?{t:sp.dataset.tr}:phw?{t:phw.t,w:phw}:gloss(sp.dataset.w,gs||[]);popWord=gl.w||null;
  $('popW').textContent=sp.dataset.w;$('popT').textContent=gl.t;$('popStar').hidden=!popWord;if(popWord)$('popStar').setAttribute('aria-pressed',!!miss[KEY(popWord)]);
  const pop=$('pop');pop.hidden=false;const r=sp.getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight;let x=r.left+r.width/2-pw/2;x=Math.max(8,Math.min(innerWidth-pw-8,x));let y=r.top-ph-8;if(y<110)y=r.bottom+8;pop.style.left=x+'px';pop.style.top=y+'px';say(sp.dataset.w)}
@@ -850,11 +854,12 @@ function suggest(raw){const q=raw.trim().toLowerCase();if(!q)return[];const qt=r
 const occPath=w=>w.g.cat.name+' › '+w.g.name+' › '+w.h;
 function drawSug(){const list=suggest($('sIn').value);const box=$('sSug');if(!list.length){box.hidden=!$('sIn').value.trim();box.innerHTML=$('sIn').value.trim()?'<div class="empty" style="border:0;padding:14px">Uygulamada bu kelime yok.</div>':'';return}
  box.innerHTML=list.map(e=>`<button class="sg" data-sn="${esc(e.n)}"><b>${esc(e.label)}</b><span>${esc(e.ws[0].t)}</span><small>${esc(e.ws.length>1?e.ws.length+' yerde':e.ws[0].g.name)}</small></button>`).join('');box.hidden=false}
-$('sIn').addEventListener('input',drawSug);$('sIn').addEventListener('focus',()=>{if($('sIn').value.trim())drawSug()});
+$('sIn').addEventListener('input',()=>{$('sClr').hidden=!$('sIn').value;drawSug()});
+$('sClr').onclick=()=>{$('sIn').value='';$('sClr').hidden=true;$('sSug').hidden=true;$('sIn').focus()};$('sIn').addEventListener('focus',()=>{if($('sIn').value.trim())drawSug()});
 $('sIn').addEventListener('keydown',e=>{if(e.key==='Enter'){const f=$('sSug').querySelector('[data-sn]');if(f){e.preventDefault();openWord(f.dataset.sn)}}});
 $('sSug').addEventListener('click',e=>{const b=e.target.closest('[data-sn]');if(b)openWord(b.dataset.sn)});
 document.addEventListener('click',e=>{if(!e.target.closest('.srch'))$('sSug').hidden=true});
-function openWord(n){wordSel=n;$('sSug').hidden=true;$('sIn').blur();go('word')}
+function openWord(n){wordSel=n;$('sSug').hidden=true;$('sIn').blur();if(cur()==='word')DRAW.word();else go('word')}
 DRAW.word=()=>{const e=sIndex().find(x=>x.n===wordSel);if(!e){back();return}
  $('wdBody').innerHTML=`<div class="wd-h"><b>${esc(e.label)}</b><button class="back" id="wdSay" aria-label="Dinle" style="background:var(--pri-soft);color:var(--pri)">${IC.say}</button></div>`+e.ws.map(w=>{const i=wInfo(w),pc=Math.round(i.p),k=KEY(w);const syn=uniqW(synMates(w).filter(x=>norm(x.w)!==norm(w.w)));
   return `<div class="card occ"><div class="path">${esc(occPath(w))}</div><div class="mn">${esc(w.t)}</div>${syn.length?`<div class="sub" style="margin:0 0 8px">Yakın anlamlılar</div><div class="chips">${syn.map(x=>`<button data-sn="${esc(norm(x.w))}">${esc(x.w)}</button>`).join('')}</div>`:'<div class="sub" style="margin:0">Bu listede yakın anlamlısı yok.</div>'}
@@ -960,6 +965,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261223c';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261223d';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
