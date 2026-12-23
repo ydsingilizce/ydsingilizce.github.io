@@ -36,7 +36,7 @@ Similarly|benzer şekilde
 Correspondingly|buna karşılık olarak, aynı oranda
 # Kısaca
 Briefly|kısaca
-Shortly|kısaca, birazdan
+Shortly|kısa süre içinde, birazdan; kısaca
 Concisely|özlü bir şekilde
 Compactly|derli toplu
 In a nutshell|özetle
@@ -57,7 +57,7 @@ Really|gerçekten
 Truly|gerçekten
 # Rastgele, tesadüfen, istemsiz
 Arbitrarily|rastgele, keyfi olarak
-Incidentally|tesadüfen, bu arada
+Incidentally|bu arada; tesadüfen
 By chance|şans eseri
 Accidentally|kazara
 Unintentionally|istemeden
@@ -92,9 +92,9 @@ Ordinarily|olağan olarak
 Naturally|doğal olarak
 # Sıra dışı
 Extraordinarily|olağanüstü
-Exceptionally|istisnai şekilde
+Exceptionally|istisnai derecede
 Unusually|alışılmadık şekilde
-Uncommonly|nadiren görülen şekilde
+Uncommonly|olağan dışı şekilde, son derece
 Uniquely|eşsiz şekilde
 Peculiarly|tuhaf şekilde
 # Keskin, hızlı
@@ -224,12 +224,12 @@ Sternly|katı şekilde
 # Saldırgan, şiddetli şekilde
 Aggressively|saldırgan şekilde
 Violently|şiddetle
-Forcefully|zorla, güçlü şekilde
+Forcefully|güçlü bir şekilde, zorla
 # Yetersiz ölçüde, eksik
 Inadequately|yetersiz şekilde
 Insufficiently|yetersizce
 Deficiently|eksik şekilde
-Scarcely|ancak, güçbela
+Scarcely|neredeyse hiç, güçbela
 Meagerly|kıt şekilde
 # Belirsiz
 Unclearly|belirsizce
@@ -254,7 +254,7 @@ Slightly|hafifçe
 Weakly|zayıfça
 Softly|yumuşakça
 # Emin şekilde
-Confidently|kendinden emin
+Confidently|kendinden emin şekilde
 Securely|güvenli şekilde
 Assuredly|kesinlikle
 # Önceden, eskiden
@@ -300,7 +300,7 @@ Hurriedly|telaşla`,
 Dubiously|kuşkuyla
 Sceptically|şüpheyle
 Suspiciously|şüpheli şekilde
-Doubtfully|tereddütle
+Doubtfully|şüpheyle, tereddütle
 # Açık, net bir şekilde
 Evidently|açıkça, belli ki
 Clearly|açıkça
@@ -356,8 +356,8 @@ Inconsistently|tutarsızca
 Densely|yoğun şekilde
 Intensely|yoğun şekilde
 # Günlük, gayriresmi
-Casually|gelişigüzel, gündelik
-Informally|gayriresmi
+Casually|rahatça, gündelik bir şekilde
+Informally|gayriresmî şekilde
 # Gönülsüz
 Reluctantly|gönülsüzce
 Unwillingly|istemeyerek

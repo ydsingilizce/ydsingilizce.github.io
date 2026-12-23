@@ -48,11 +48,11 @@ Required|gerekli
 Imperative|zorunlu, şart
 # Ani - Acil
 Sudden|ani
-Abrupt|ani, birden
+Abrupt|ani, beklenmedik
 Hasty|aceleci, alelacele
 Urgent|acil
 ## Yakın
-Immediate|hemen, en yakın
+Immediate|acil; en yakın
 Close|yakın
 Approaching|yaklaşan
 Near|yakın
@@ -118,7 +118,7 @@ Skilful|becerikli
 Capable|yetenekli, muktedir
 Proficient|yetkin, usta
 Versatile|çok yönlü
-Competent|yetkin
+Competent|yetkin, işinin ehli
 # Meşhur - Ünlü - Tanınmış - Seçkin - Başarılı
 Famous for|ile ünlü
 Notable for|ile dikkat çeken
@@ -149,7 +149,7 @@ Recurrent|tekrarlayan
 Repeated / Repeating|tekrarlanan
 Ongoing|devam eden
 Continuous|sürekli
-Non-stop|durmaksızın
+Non-stop|aralıksız, kesintisiz
 Uninterrupted|kesintisiz
 # Az - Küçük - Ufak - Göze çarpmayan
 Little|az, küçük
@@ -159,7 +159,7 @@ Tiny|minicik
 Meagre|yetersiz, kıt
 Minor|küçük, önemsiz
 Slight|hafif, küçük
-Slim|ince, zayıf
+Slim|az, zayıf (ihtimal)
 Subtle|belli belirsiz, ince
 # Önemsiz - Değersiz
 Negligible|ihmal edilebilir
@@ -185,12 +185,12 @@ Flourishing|gelişen
 Thriving|gelişen
 Blooming|gelişen, büyüyen
 # Hızlı - Çabuk
-Instant|anında, hemen
+Instant|anlık, ani
 Quick|hızlı
 Rapid|hızlı
 Fast|hızlı
 Swift|süratli
-Prompt|hızlı, derhal
+Prompt|hızlı, gecikmesiz
 # Çeşitli - Türlü - Farklı
 Various|çeşitli
 Varied|çeşitli
@@ -273,7 +273,7 @@ Inhospitable|elverişsiz, misafirperver olmayan
 Random|rastgele
 Haphazard|gelişigüzel
 Accidental|kazara
-Incidental|tesadüfi
+Incidental|tesadüfi, ikincil
 Arbitrary|keyfi
 # Fakir - Parasız - Yoksul
 Poor|fakir
@@ -300,7 +300,7 @@ Worried|endişeli
 Nervous|gergin
 Anxious|kaygılı
 Apprehensive|tedirgin
-Fearful|korkulu
+Fearful|korkan, endişeli
 Distressed|sıkıntılı
 Disturbed|rahatsız, tedirgin
 Uneasy (about)|huzursuz
@@ -374,7 +374,7 @@ Public|kamusal
 Communal|ortak, toplumsal
 Joint|ortak
 Cooperative|işbirlikçi
-Unanimous|oybirliğiyle
+Unanimous|oybirliğiyle alınan, hemfikir
 Shared|paylaşılan
 Mutual|karşılıklı
 # İstekli - Hevesli
@@ -390,7 +390,7 @@ Inclusive|kapsayıcı
 Thorough|etraflı, titiz
 Large-scale|büyük ölçekli
 Wide-ranging|geniş kapsamlı
-Sophisticated|gelişmiş
+Sophisticated|gelişmiş, karmaşık
 Complicated|karmaşık
 Far-reaching|geniş kapsamlı, etkisi büyük`,
 
@@ -407,7 +407,7 @@ Bitter|acı
 Adverse|olumsuz
 Unfavourable|elverişsiz
 Unwanted|istenmeyen
-Unintended|kasıtsız
+Unintended|istenmeden olan, kasıtsız
 Unpleasant|hoş olmayan
 Dire|vahim
 Side (effect)|yan (etki)
@@ -437,7 +437,7 @@ Deprived of|-den mahrum
 Devoid of|-den yoksun
 Deficient in|-de eksik
 Inadequate|yetersiz
-Sporadic|ara sıra, seyrek
+Sporadic|ara sıra olan, seyrek
 Absent|yok, bulunmayan
 Sparse|seyrek
 # Güvenilir - Emin
@@ -496,10 +496,10 @@ Tangible|elle tutulur
 Empirical (science)|deneysel
 # Asil - Soylu
 Noble|asil
-Royal|kraliyet
+Royal|kraliyete ait
 Regal|krallara yakışır
 Highborn|soylu
-Imperial|imparatorluk
+Imperial|imparatorluğa ait
 # Uygun - Müsait
 Appropriate|uygun
 Suitable|uygun
@@ -607,7 +607,7 @@ Introductory|giriş niteliğinde
 Sad|üzücü
 Upsetting|üzücü
 Disappointing|hayal kırıklığı yaratan
-Frustrating|sinir bozucu
+Frustrating|hüsrana uğratan, sinir bozucu
 Disturbing|rahatsız edici
 Distressing|sıkıntı veren
 Depressing|iç karartıcı
@@ -622,7 +622,7 @@ Corporal|bedensel (ceza)
 # Değişken - İstikrarsız
 Changeable|değişken
 Variable|değişken
-Volatile|uçucu, oynak
+Volatile|değişken, oynak
 Fluctuating|dalgalanan
 Unsteady|dengesiz
 Unstable|istikrarsız
@@ -653,7 +653,7 @@ Seductive|baştan çıkarıcı
 Charming|büyüleyici
 Appealing|çekici
 Promising|umut verici
-Hopeful|umutlu
+Hopeful|umut verici, umutlu
 Encouraging|cesaret verici
 Heartening|yüreklendirici
 # Alaycı - Gülünç - Saçma
@@ -669,7 +669,7 @@ Nonsense|saçma
 Customary|alışılmış, âdet olan
 Habitual|alışkanlık haline gelmiş
 Traditional|geleneksel
-Conventional|alışılagelmiş
+Conventional|geleneksel, alışılagelmiş
 Established|yerleşik
 Usual|olağan
 # Yaratıcı
@@ -720,7 +720,7 @@ Heavenly|göksel
 Divine|ilahi
 Extra-terrestrial|dünya dışı
 ## Yere ait
-Terrestrial|karasal
+Terrestrial|karasal, dünyaya ait
 Earthly|dünyevi
 Worldly|dünyevi
 # Yatkın - Meyilli
@@ -739,7 +739,7 @@ Definite|kesin
 ## Son - Nihai
 Last|son
 Final|son, nihai
-Eventual|nihai
+Eventual|nihai, sonunda gelen
 Ultimate|nihai, en son
 # Sıra dışı - İstisnai
 Extraordinary|olağanüstü
@@ -750,7 +750,7 @@ Unusual|alışılmadık
 Extreme|aşırı
 Acute|şiddetli, akut
 Excessive|aşırı
-Exceeding|aşan
+Exceeding|aşırı, sınırı aşan
 Severe|şiddetli
 # Şüpheci - Şüpheli - Tereddütlü
 Doubtful|şüpheli
@@ -771,7 +771,7 @@ Prevailing|hâkim, geçerli
 Widespread|yaygın
 Universal|evrensel
 Popular|popüler
-Rampant|kol gezen
+Rampant|kontrolsüzce yayılan, kol gezen
 # Gergin - Kaygılı - Ateşli
 Anxious|kaygılı
 Nervous|gergin
@@ -798,14 +798,14 @@ Alike|benzer
 Corresponding|karşılık gelen
 Resembling|benzeyen
 Similar (to)|benzer
-Counterpart|muadil
+Counterpart|muadil, karşılık
 Indistinguishable|ayırt edilemez
 # Olası - Mümkün
 Probable|muhtemel
 Likely (to)|olası
 Possible|mümkün
 Potential|potansiyel
-Prospective|olası, muhtemel
+Prospective|muhtemel, gelecekteki
 # Parlayan - Canlı
 Shining|parlayan
 Luminous|ışıldayan
@@ -862,8 +862,8 @@ Flamboyant|gösterişli, renkli
 # Acil - İvedi
 Urgent|acil
 Critical|kritik
-Immediate|derhal, acil
-Instant|anında
+Immediate|acil, derhal yapılan
+Instant|anlık, ani
 # Mevcut - Boş - Müsait
 Existing|mevcut
 Existent|var olan
@@ -970,7 +970,7 @@ Disheartened|cesareti kırılmış
 Upset|üzgün
 # Üzüntü verici
 Disappointing|hayal kırıklığı yaratan
-Frustrating|sinir bozucu
+Frustrating|hüsrana uğratan, sinir bozucu
 Disheartening|cesaret kırıcı
 Upsetting|üzücü
 Worrisome|endişe verici
@@ -1034,7 +1034,7 @@ Exotic|egzotik
 Extraterrestrial|dünya dışı
 # İyimser
 Optimistic|iyimser
-Hopeful|umutlu
+Hopeful|umut verici, umutlu
 Positive|olumlu
 # Kötümser - Kasvetli
 Pessimistic|kötümser
@@ -1061,7 +1061,7 @@ Slim / Thin|ince
 Shallow|sığ
 # Nitelikli - Kalifiye - Donanımlı
 Qualified|nitelikli
-Capable (of)|yapabilecek, yetenekli
+Capable (of)|-i yapabilen, yetenekli
 Proficient (in)|yetkin
 Skilled|vasıflı
 Eligible|uygun, hak sahibi
@@ -1096,10 +1096,10 @@ Resilient|dirençli, dayanıklı
 # Karmaşık - Detaylı
 Complicated|karmaşık
 Complex|karmaşık
-Elaborate|ayrıntılı
+Elaborate|ayrıntılı, özenli
 Intricate|girift
 # Kafa karıştırıcı
-Puzzling|şaşırtıcı
+Puzzling|şaşırtıcı, kafa karıştırıcı
 Perplexing|kafa karıştırıcı
 Confusing|kafa karıştırıcı
 Bewildering|şaşkına çeviren
@@ -1131,7 +1131,7 @@ Dramatic|çarpıcı, büyük
 Drastic|köklü, sert
 Steep|dik
 Vertical|dikey
-Stark|keskin, çıplak`,
+Stark|keskin, apaçık`,
 
 `# Eli kulağında - Yakın
 Close|yakın
@@ -1151,14 +1151,14 @@ Counterfeit|sahte
 Imitation|taklit
 # Aşina - Tanıdık
 Familiar (with / to)|aşina, tanıdık
-Acquainted (with)|bilgili, tanışık
+Acquainted (with)|tanışık, bilgi sahibi
 Accustomed (to)|alışkın
 # Bozuk - Hasar görmüş
 Malfunctioning|arızalı
 Broken|bozuk, kırık
 Defective|kusurlu
 Impaired|bozulmuş, zayıflamış
-Faulty|hatalı
+Faulty|arızalı, hatalı
 Out of order|bozuk
 Out of service|hizmet dışı
 Gone off (food)|bozulmuş (yiyecek)
@@ -1263,7 +1263,7 @@ Guilty of|-den suçlu
 Criminal|suçlu, cezai
 Culprit (N)|suçlu (isim)
 ## Sorumlu
-Accountable for|-den hesap verebilir
+Accountable for|-in hesabını vermekle yükümlü
 Responsible for|-den sorumlu
 Liable for|-den yükümlü
 # Hükümlü

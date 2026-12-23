@@ -4,7 +4,7 @@ window.PPH=[
 In line with|ile uyumlu|uyum
 At a rate (of)|oranında, hızında
 Irrespective of|bakılmaksızın, düşünmeksizin|bakil
-At the expense of|-pahasına, hesabına
+At the expense of|pahasına, zararına
 With respect to|ile ilgili, -e ilişkin|ilgili
 In many respects|birçok yönden
 With the help of|-nın yardımıyla|sayesinde
@@ -12,7 +12,7 @@ For one's self interest|çıkarı için, menfaati gereği
 In abundance|bol miktarda
 In a sense|bir bakıma
 For the sake of|uğruna, hatırına
-On the basis of|temeline göre, bazında
+On the basis of|temelinde, -e dayanarak
 In the wake of|-nın ardından, -den sonra
 At all costs|ne pahasına olursa olsun
 On behalf of|adına, namına|adina
@@ -44,20 +44,20 @@ In the face of|karşısında
 Out of the question|imkânsız, söz konusu olamaz`,
 `#! Tablo 3
 Under no circumstances|hiçbir şekilde
-In charge of|sorumlu, yükümlü
+In charge of|-den sorumlu, -in başında
 Out of reach|uzak, erişilemez
 In response to|cevaben, tepki olarak
 In contact with|ile temas halinde
 In an attempt to (V0)|-mek, -mak için|amac
 To this end|bu amaçla, maksatla
-Out of touch with|iletişimi kesmiş
+Out of touch with|ile bağlantısı kopmuş, -den habersiz
 In good order|iyi bir halde, yolunda
-Out of use|bozuk, kullanım dışı
+Out of use|kullanılmayan, kullanım dışı
 In anticipation of|beklentisiyle, öngörüsüyle
 In compliance with|-e uygun olarak, -e göre|uyum
 In excess of|-den fazla
 With reference to|ile ilgili, -e ilişkin|ilgili
-In common|ortaklaşa, müşterek
+In common|ortak, müşterek
 To a certain degree|bir dereceye kadar|derece
 In conjunction with|ile beraber, birlikte|birlikte
 In favour of|lehine, lehinde
@@ -66,12 +66,12 @@ In an effort to (V0)|-mek, -mak için|amac`,
 `#! Diğer ifadeler
 At the expense of nothing|hiçbir şeye mal olmadan
 In no time|derhal, çabucak
-In place|yürürlükte
+In place|yürürlükte; yerinde
 In place of|-nın yerine
 In possession of|-nın sahibi
 In preparation for|hazırlık olarak, -e hazırlanırken
 In pursuit of|peşinde, arayışında|arayis
-In recognition of|tanınmasıyla, takdiren
+In recognition of|-in takdiri olarak
 In relation to|-e dair, ilişkin, konusunda|ilgili
 In search of|arayışında, peşinde|arayis
 To some extent|bir dereceye kadar|derece`

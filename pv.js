@@ -4,11 +4,11 @@ window.PV=[
 Account for|oluşturmak (miktarını); nedenini açıklamak|olustur
 Make up|oluşturmak, teşkil etmek; uydurmak|olustur
 Bring about|sebep olmak, yol açmak|sebep
-Break down|bozulmak, yıkılmak, bölmek
+Break down|bozulmak, çökmek; parçalara ayırmak
 Make up for|telafi etmek
 Pull through|iyileşmek, kurtulmak|iyiles
 Build up|biriktirmek, güçlendirmek, kurmak
-Put off|ertelemek, soğutmak
+Put off|ertelemek; soğutmak, caydırmak
 Call for|gerektirmek; çağrıda bulunmak
 Keep on|devam etmek, sürdürmek|devam
 Keep up (with)|ayak uydurmak, yetişmek|yetis
@@ -18,18 +18,18 @@ Take over|devralmak, üstlenmek|ustlen
 Carry out|icra etmek, yürütmek
 Rely on|güvenmek, bağlı olmak; kullanmak|guven
 Come up with|bulmak, ortaya atmak (fikir, öneri)
-Run out of|tükenmek, bitirmek|tuket
+Run out of|(bir şeyi) tüketmek, -siz kalmak|tuket
 Cut down on|kısmak, azaltmak|azalt
 Set out|başlamak, yola koyulmak|basla
 Depend on|güvenmek, bağlı olmak|guven
 Give in|pes etmek, boyun eğmek|vazgec
-Make out|çözmek, anlamak|coz
+Make out|anlamak, çözmek; güçlükle seçmek|coz
 Result in|ile sonuçlanmak, yol açmak|sebep`,
 `#! Tablo 2
 Set up|kurmak|kur
 Do away with|yürürlükten kaldırmak, ortadan kaldırmak
 Take after|benzemek, (birine) çekmek
-End up|neticelenmek
+End up|kendini (bir durumda) bulmak, sonuçlanmak
 Take off|havalanmak (uçak); çıkarmak (elbise)
 End up with|ile sonuçlanmak
 Take on|üstüne almak, üstlenmek|ustlen
@@ -37,17 +37,17 @@ Figure out|anlamak, çözmek, halletmek|coz
 Turn up|varmak, çıkagelmek|gel
 Use up|tüketmek, bitirmek|tuket
 Wipe out|yok etmek, ortadan kaldırmak, öldürmek
-Find out|anlamak, çözmek, halletmek|coz
+Find out|öğrenmek, ortaya çıkarmak|coz
 Take up|başlamak (iş, hobi); işgal etmek (yer, zaman)|basla
 Get along with|iyi geçinmek, iyi anlaşmak
 Turn down|geri çevirmek, reddetmek|reddet
-Get through|tüketmek, bitirmek|tuket
+Get through|bitirmek, tüketmek; atlatmak|tuket
 Turn out|olduğu anlaşılmak, ortaya çıkmak
 Give away|açığa vurmak, ele vermek; bağışlamak
 Give up|vazgeçmek, bırakmak, pes etmek|vazgec
 Hand in|teslim etmek, iletmek, sunmak
 Keep off|uzak durmak, yaklaşmamak|uzak
-Hold up|gecikmek, takılmak (trafik vb.)`,
+Hold up|geciktirmek, alıkoymak`,
 `#! Tablo 3
 Back up|desteklemek, arka çıkmak
 Pick up|öğrenmek, anlamak; almak (birini, bir şeyi)
@@ -63,14 +63,14 @@ Stand against|karşı durmak, direnmek|diren
 Take place|olmak, meydana gelmek, vuku bulmak
 Send out|yollamak, yaymak
 Come across|denk gelmek, karşılaşmak, rastlaşmak|rastla
-Look up to|imrenmek, hayran olmak, saygı duymak
+Look up to|saygı duymak, hayran olmak, örnek almak
 Break through|yarıp geçmek
 Make for|-e doğru yol almak, ilerlemek|yonel
 Head for|-e doğru yol almak, ilerlemek|yonel
 Step down|istifa etmek
 Bring down|devirmek (yönetim); azaltmak, indirmek
 Bring up|yetiştirmek (insan); gündeme getirmek (endişe)
-Put back|geri koymak, almak (saati)
+Put back|geri koymak; (saati) geri almak
 Slow down|yavaşlamak, yavaşlatmak
 Draw on|kullanmak, faydalanmak`,
 `#! Tablo 4
@@ -92,7 +92,7 @@ Make do with|yetinmek, idare etmek
 Keep away|sakınmak, uzak durmak|uzak
 Work out|anlamak, çözmek, halletmek; idman yapmak|coz
 Hand down|aktarmak, iletmek (nesilden nesile)
-Stand for|anlamına gelmek
+Stand for|anlamına gelmek, simgelemek
 Get off|bir yerden ayrılmak, araçtan inmek
 Lead to|yol açmak, sebep olmak|sebep
 Call off|iptal etmek`,
@@ -100,14 +100,14 @@ Call off|iptal etmek`,
 Bring together|bir araya getirmek, kaynaştırmak
 Divide into|bölmek, ayırmak
 Die out|nesli tükenmek, yok olmak
-Go around|dolanmak; yeterli olmak
+Go around|dolaşmak; (herkese) yetmek
 Think over|üzerinde düşünmek
 Look down on|hor görmek, tepeden bakmak
 Carry on|devam etmek, sürdürmek|devam
 Cut off|kesmek, engellemek
 (Be) made up of|-den oluşmak
 Show off|gösteriş yapmak, havasını atmak
-Rest on|temeline dayanmak
+Rest on|-e dayanmak
 Go off|bozulmak (yiyecek); patlamak
 Get into|bulaşmak (borç, dert vb.); araca binmek
 Run into|rastlamak, çarpmak|rastla
@@ -115,26 +115,26 @@ Wear out|eskimek, yıpranmak
 Comply with|bağlı kalmak, itaat etmek (kural, kanun)
 Put forth|ortaya atmak, ileri sürmek|ileri
 Go by|geçmek, geçip gitmek (zaman)
-Count on|güvenmek, bağlı olmak|guven
+Count on|güvenmek, bel bağlamak|guven
 Sort out|çözmek, anlamak, düzenlemek|coz
 Catch up (with)|yetişmek, ayak uydurmak|yetis
 Drop out|kaydını sildirmek, okulu bırakmak`,
 `#! Tablo 6
-Go for|saldırmak, üzerine atılmak
+Go for|üzerine atılmak, saldırmak; tercih etmek
 Set down|yazmak, not etmek
 Turn off|kapatmak (alet, makine)|kapat
-Come up|ortaya çıkmak|ortaya
+Come up|ortaya çıkmak, gündeme gelmek|ortaya
 Try out|denemek (yöntem, yol)
 Go with|yakışmak, ile gitmek
 Show up|varmak, çıkagelmek|gel
-Turn on|başlatmak, aktive etmek
-Care for|önemsemek, dikkat etmek, bakmak
+Turn on|açmak, çalıştırmak (alet, makine)
+Care for|bakımını üstlenmek; önemsemek, hoşlanmak
 Break up|ayrılmak, birbirinden uzaklaşmak
 Switch off|kapatmak (alet, makine)|kapat
 Put into|(zaman, çaba) harcamak|harca
 Put up|asmak; misafir etmek
 Look through|göz atmak, okumak|goz
-Follow up|peşini bırakmamak, üzerinde olmak
+Follow up|takip etmek, peşini bırakmamak
 Tear apart|parçalamak, ayırmak
 Clear out|ayrılmak, boşaltmak (sokak, salon vb.)
 Stand up to|karşı durmak, direnmek|diren
@@ -150,7 +150,7 @@ Give rise to|sebep olmak, yol açmak|sebep
 Fall out|arası açılmak, kavgalı olmak
 Cut down|azaltmak, kısmak|azalt
 Catch on|popüler olmak, tutmak
-Run down|çarpmak, eleştirmek
+Run down|(araçla) çarpmak; kötülemek
 Go on|devam etmek, sürdürmek|devam
 Leave off|ayrılmak, bırakmak
 Hold on|tutunmak, beklemek
@@ -161,10 +161,10 @@ Pass out|bayılmak; dağıtmak
 Fight off|ile mücadele etmek, püskürtmek
 Come along|gelmek, ortaya çıkmak|gel
 Blow up|patla(t)mak; aniden başlamak
-Call in|ziyaret etmek, uğramak; aramak
-Rule out|göz ardı etmek, reddetmek|reddet
-Build in|kurmak, monte etmek|kur
-Bring in|başlatmak, tanıtmak, getirmek`
+Call in|uğramak; (yardıma) çağırmak
+Rule out|ihtimal dışı bırakmak, reddetmek|reddet
+Build in|içine yerleştirmek, monte etmek|kur
+Bring in|getirmek; (yasa) uygulamaya koymak`
 ];
 window.PVCOL=[
 `Account for|---- 60% of the workforce|give in

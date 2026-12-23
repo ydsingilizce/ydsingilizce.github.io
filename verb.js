@@ -5,7 +5,7 @@ Live|yaşamak
 Reside|ikamet etmek
 Inhabit|-de yaşamak, mesken tutmak
 Settle|yerleşmek
-Occupy|işgal etmek, oturmak
+Occupy|(bir yerde) oturmak; işgal etmek
 Colonize|sömürgeleştirmek, koloni kurmak
 Populate|-de yaşamak, nüfus yerleştirmek
 Dwell|ikamet etmek, barınmak
@@ -31,12 +31,12 @@ Begin|başlamak
 Initiate|başlatmak
 Commence|başlamak
 Launch|başlatmak, fırlatmak
-Introduce|tanıtmak, getirmek
+Introduce|başlatmak, uygulamaya koymak; tanıtmak
 Take up|(bir işe) başlamak, edinmek
 Break out|patlak vermek
 # Kaynaklanmak - -den gelmek
 Originate from|-den kaynaklanmak
-Derive from|-den türemek
+Derive from|-den türemek, kaynaklanmak
 Come from|-den gelmek
 Result from|-den kaynaklanmak
 Stem from|-den kaynaklanmak
@@ -68,7 +68,7 @@ Show|göstermek
 Indicate|işaret etmek
 Reveal|ortaya koymak
 Demonstrate|kanıtlamak, göstermek
-Suggest (that)|-e işaret etmek
+Suggest (that)|-i göstermek, -e işaret etmek
 Signify|anlamına gelmek, belirtmek
 Present|sunmak
 Display|sergilemek, göstermek
@@ -117,7 +117,7 @@ Arise|ortaya çıkmak, doğmak
 Originate|başlamak, kaynaklanmak
 Appear|görünmek, ortaya çıkmak
 Develop|gelişmek, oluşmak
-Establish|kurmak, tespit etmek
+Establish|kurmak, oluşturmak
 Come out|ortaya çıkmak, yayımlanmak
 Show up|ortaya çıkmak, gelmek
 Come into being / existence|var olmak, doğmak
@@ -148,7 +148,7 @@ Cause|neden olmak
 Engender|doğurmak, yol açmak
 Lead to|yol açmak
 Bring about|meydana getirmek
-Contribute to|katkıda bulunmak
+Contribute to|-e katkıda bulunmak, payı olmak
 Result in|ile sonuçlanmak
 End in|ile bitmek
 Culminate in|ile doruğa ulaşmak
@@ -179,7 +179,7 @@ Judge|yargılamak, değerlendirmek
 Evaluate|değerlendirmek
 Assess|değerlendirmek, ölçmek
 Grade|not vermek, derecelendirmek
-Appreciate|takdir etmek
+Appreciate|değerini bilmek, takdir etmek
 # İzin vermek
 Let|izin vermek
 Permit|izin vermek
@@ -285,7 +285,7 @@ Avoid|kaçınmak
 Spend|harcamak
 Consume|tüketmek
 Exploit|kullanmak, sömürmek
-Expend|harcamak
+Expend|(zaman, enerji) harcamak
 # Boşa harcamak - İsraf etmek
 Waste|israf etmek
 Throw away|çöpe atmak, boşa harcamak
@@ -331,14 +331,14 @@ Fund|fon sağlamak
 Finance|finanse etmek
 Subsidize|sübvanse etmek
 Sponsor|sponsor olmak
-Loan|borç vermek
+Loan|borç vermek, ödünç vermek
 # Sağlamak - Tedarik etmek
 Provide (with / for)|sağlamak
 Supply (with)|tedarik etmek
 Give access to|erişim sağlamak
 Grant|vermek, bahşetmek
 Offer|sunmak
-Afford|sağlamak, (parasını) karşılamak
+Afford|(parasını) karşılayabilmek; sağlamak
 # Gelişmek - İlerlemek
 Develop|gelişmek
 Advance|ilerlemek
@@ -396,12 +396,12 @@ Plummet|çakılmak, hızla düşmek
 Rise|yükselmek
 Increase|artmak
 Mount|artmak, birikmek
-Climb|tırmanmak
-Surge|fırlamak
+Climb|tırmanmak, yükselmek
+Surge|aniden artmak, fırlamak
 Soar|hızla yükselmek
 Go up|artmak
 Amplify|güçlendirmek, yükseltmek
-Escalate|tırmanmak
+Escalate|tırmanmak, kızışmak
 Ascend|yükselmek
 Foster|desteklemek, beslemek
 Augment|artırmak
@@ -454,7 +454,7 @@ Revise|gözden geçirmek
 Evolve into|-e evrilmek
 Transform into|-e dönüştürmek
 Revolutionize|devrim yaratmak
-Reform|yeniden düzenlemek
+Reform|yeniden düzenlemek, iyileştirmek
 Turn into|-e dönüşmek
 Change into|-e dönüşmek
 Convert into / to|-e dönüştürmek
@@ -465,7 +465,7 @@ Be traced back to|kökeni -e dayanmak
 Can be found (in)|-de bulunabilir
 Can be seen (in)|-de görülebilir
 # Yok olmak
-Fade|solmak
+Fade|solmak, yavaşça kaybolmak
 Fade away|yavaş yavaş kaybolmak
 Vanish|kaybolmak
 Disappear|yok olmak
@@ -486,11 +486,11 @@ Postpone|ertelemek
 Put off|ertelemek
 Delay|geciktirmek
 Retard|yavaşlatmak
-Hold up|geciktirmek
+Hold up|geciktirmek, alıkoymak
 Procrastinate|işi sürüncemede bırakmak
 # Müdahale etmek - Araya girmek
 Interrupt|sözünü kesmek
-Interfere|karışmak
+Interfere|karışmak, engel olmak
 Intervene|müdahale etmek
 Step in|araya girmek`,
 
@@ -518,7 +518,7 @@ Omit|atlamak, çıkarmak
 Leave out|dışarıda bırakmak
 # İçermek - -den oluşmak
 Include|içermek
-Comprise|kapsamak, oluşmak
+Comprise|-den oluşmak, kapsamak
 Encompass|kapsamak
 Incorporate|dahil etmek
 Consist of|-den oluşmak
@@ -533,16 +533,16 @@ Comply with|-e uymak
 Stick to|-e bağlı kalmak
 Adhere to|-e uymak, bağlı kalmak
 # Anlamına gelmek - Temsil etmek
-Refer to|-e atıfta bulunmak
+Refer to|-i ifade etmek, -e atıfta bulunmak
 Mean|anlamına gelmek
 Signify|ifade etmek
 Stand for|temsil etmek, kısaltması olmak
 Symbolize|simgelemek
-Embody|somutlaştırmak
+Embody|somutlaştırmak, temsil etmek
 # Bakmak
 Look at|bakmak
 Stare at|gözünü dikip bakmak
-Gaze at|dalgın dalgın bakmak
+Gaze at|uzun uzun, dalıp bakmak
 Glance at|göz atmak
 Glimpse at|bir anlığına görmek
 # Ayrılmak
@@ -551,7 +551,7 @@ Break apart / up|parçalanmak
 Diverge|ayrışmak
 Deviate|sapmak
 Differ|farklı olmak
-Set apart|ayırt etmek
+Set apart|farklı kılmak, ayırt etmek
 Split (up)|bölünmek, ayrılmak
 Break up|(ilişki) bitirmek
 Divorce|boşanmak
@@ -575,7 +575,7 @@ Spot|fark etmek
 Locate|yerini belirlemek
 Diagnose|teşhis koymak
 Find|bulmak
-Identify|tanımlamak, belirlemek
+Identify|belirlemek, kimliğini saptamak
 Recognize|tanımak
 # Fark etmek
 Recognize|fark etmek
@@ -585,7 +585,7 @@ Notice|fark etmek
 Describe|tarif etmek
 Depict|betimlemek
 Portray|tasvir etmek, canlandırmak
-Picture|resmetmek
+Picture|zihninde canlandırmak, resmetmek
 Characterize|nitelendirmek
 # Destek olmak
 Help|yardım etmek
@@ -594,7 +594,7 @@ Assist|yardımcı olmak
 Support|desteklemek
 Back (up)|desteklemek
 Cooperate|işbirliği yapmak
-Contribute to|katkıda bulunmak
+Contribute to|-e katkıda bulunmak, payı olmak
 # Kabul etmek - Razı olmak
 Accept|kabul etmek
 Acknowledge|kabul etmek, onaylamak
@@ -616,7 +616,7 @@ Endorse|desteklemek, onaylamak
 # Etkilemek
 Affect|etkilemek
 Impress|etkilemek (olumlu)
-Appeal to|-in hoşuna gitmek
+Appeal to|-in hoşuna gitmek, -e hitap etmek
 Influence|etkilemek
 Manipulate|manipüle etmek
 Astonish|hayrete düşürmek
@@ -629,7 +629,7 @@ Carry on|devam etmek
 Proceed|ilerlemek, devam etmek
 # Beğenmek - Saygı duymak
 Like|beğenmek
-Appreciate|takdir etmek
+Appreciate|değerini bilmek, takdir etmek
 Admire|hayranlık duymak
 Respect|saygı duymak
 Look up to|örnek almak, saygı duymak`,
@@ -743,9 +743,9 @@ Attend|katılmak
 Join|katılmak
 # Açığa çıkarmak
 Reveal|açığa çıkarmak
-Unravel|çözmek
+Unravel|(gizemi) çözmek, aydınlatmak
 Disclose|ifşa etmek
-Unveil|perdesini açmak
+Unveil|gözler önüne sermek, ortaya çıkarmak
 Unearth|gün yüzüne çıkarmak
 Uncover|ortaya çıkarmak
 Unmask|maskesini düşürmek
@@ -794,13 +794,13 @@ Accuse sb of|-le suçlamak
 Charge sb with|-le itham etmek
 Blame sb for|-den sorumlu tutmak
 Convict (of)|mahkûm etmek
-Sue sb for|-e dava açmak
+Sue sb for|birine -den dolayı dava açmak
 Prosecute|kovuşturmak
 # Kaçmak - Kurtulmak
 Escape|kaçmak
 Flee|kaçmak
 Run away (from)|-den kaçmak
-Get away with|paçayı kurtarmak
+Get away with|paçayı kurtarmak, yanına kâr kalmak
 # Benimsemek
 Adopt|benimsemek
 Accept|kabul etmek
@@ -849,7 +849,7 @@ Abbreviate|(kelime) kısaltmak
 Produce|üretmek
 Manufacture|imal etmek
 Generate|üretmek
-Yield|vermek, getirmek (ürün)
+Yield|(ürün, sonuç) vermek, sağlamak
 # Meyletmek - Niyet etmek
 Tend to do|-me eğiliminde olmak
 Incline to do|-e meyletmek
@@ -895,7 +895,7 @@ Praise|övmek
 Acclaim|alkışlamak, övmek
 Applaud|alkışlamak
 Compliment|iltifat etmek
-Credit|takdir etmek
+Credit|(başarıyı) -e atfetmek, takdir etmek
 Acknowledge|takdir etmek
 Hail|selamlamak, övmek
 # İncelemek - Soruşturmak
@@ -945,7 +945,7 @@ Connect (with / to)|bağlamak
 Attribute (to)|atfetmek
 Tie|bağlamak
 Bond|bağ kurmak
-Refer to|-e atıfta bulunmak
+Refer to|-i ifade etmek, -e atıfta bulunmak
 # Önem vermek - Altını çizmek
 Highlight|vurgulamak
 Emphasize|vurgulamak
@@ -978,7 +978,7 @@ Assault|saldırmak
 Strike|vurmak
 Hit|vurmak
 # Örneklemek - Değinmek
-Illustrate|örneklemek
+Illustrate|örneklerle açıklamak
 Exemplify|örnek teşkil etmek
 Cite|alıntılamak, örnek göstermek
 Mention|değinmek
@@ -993,7 +993,7 @@ Keep|korumak
 Uphold|savunmak, desteklemek
 Defend|savunmak
 Shield|kalkan olmak, korumak
-Shelter|barındırmak
+Shelter|barındırmak, korumak
 Guard|korumak
 Safeguard|güvenceye almak
 # Büyütmek - Genişletmek
