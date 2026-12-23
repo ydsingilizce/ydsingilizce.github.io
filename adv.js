@@ -13,7 +13,7 @@ Inclusively|kapsayıcı şekilde
 Significantly|önemli ölçüde
 Substantially|büyük ölçüde
 Considerably|hatırı sayılır ölçüde
-Monumentally|muazzam ölçüde
+Monumentally|çok büyük ölçüde
 Overwhelmingly|ezici şekilde
 Heavily|yoğun şekilde, büyük ölçüde
 Largely|büyük ölçüde
@@ -312,7 +312,7 @@ Disobediently|itaatsizce
 # Aşırı derecede
 Extremely|son derece
 Exceedingly|fazlasıyla
-Enormously|muazzam derecede
+Enormously|son derece, çok büyük ölçüde
 Incredibly|inanılmaz derecede
 Severely|ciddi şekilde
 # Sert, baskıcı bir şekilde

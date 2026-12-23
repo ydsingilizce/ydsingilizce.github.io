@@ -29,15 +29,15 @@ Abnormal|anormal
 Uncommon|nadir, alışılmadık
 Peculiar|kendine özgü, tuhaf
 # Büyük - Dev - Devasa
-Massive|devasa
-Huge|kocaman
-Vast|engin, uçsuz bucaksız
-Immense|muazzam
-Giant|dev
-Gigantic|dev gibi
-Enormous|kocaman, muazzam
-Tremendous|muazzam, müthiş
-Colossal|devasa
+Massive|devasa, çok büyük
+Huge|çok büyük, devasa
+Vast|çok geniş, uçsuz bucaksız
+Immense|çok büyük, muazzam
+Giant|dev, devasa
+Gigantic|dev gibi, devasa
+Enormous|çok büyük, devasa
+Tremendous|çok büyük, müthiş
+Colossal|devasa, çok büyük
 Mighty|kudretli, güçlü
 # Zorunlu - Mecburi
 Compulsory|zorunlu

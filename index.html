@@ -505,45 +505,45 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <div id="gMsg" hidden><p id="gMsgText" style="color:var(--ink)"></p><button class="btn ghost" style="width:100%" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261223j"></script>
-<script src="vendor/firebase-app-compat.js?v=20261223j"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261223j"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261223j"></script>
-<script src="backend.js?v=20261223j"></script>
-<script src="data.js?v=20261223j"></script>
-<script src="reading.js?v=20261223j"></script>
-<script src="dict.js?v=20261223j"></script>
-<script src="dict2.js?v=20261223j"></script>
-<script src="ext.js?v=20261223j"></script>
-<script src="mixreads.js?v=20261223j"></script>
-<script src="questions.js?v=20261223j"></script>
-<script src="col2.js?v=20261223j"></script>
-<script src="q2.js?v=20261223j"></script>
-<script src="q3.js?v=20261223j"></script>
-<script src="q4.js?v=20261223j"></script>
-<script src="q5.js?v=20261223j"></script>
-<script src="verb.js?v=20261223j"></script>
-<script src="vcol.js?v=20261223j"></script>
-<script src="vreads.js?v=20261223j"></script>
-<script src="vmix.js?v=20261223j"></script>
-<script src="dictv.js?v=20261223j"></script>
-<script src="pp.js?v=20261223j"></script>
-<script src="prep.js?v=20261223j"></script>
-<script src="pv.js?v=20261223j"></script>
-<script src="adv.js?v=20261223j"></script>
-<script src="ppreads.js?v=20261223j"></script>
-<script src="prepreads.js?v=20261223j"></script>
-<script src="pvreads.js?v=20261223j"></script>
-<script src="advreads.js?v=20261223j"></script>
-<script src="newmix.js?v=20261223j"></script>
-<script src="dictn.js?v=20261223j"></script>
-<script src="dictr.js?v=20261223j"></script>
-<script src="dictx.js?v=20261223j"></script>
-<script src="dictq.js?v=20261223j"></script>
-<script src="vext.js?v=20261223j"></script>
-<script src="newext.js?v=20261223j"></script>
-<script src="rpacks.js?v=20261223j"></script>
-<script src="dictm.js?v=20261223j"></script>
+<script src="config.js?v=20261223k"></script>
+<script src="vendor/firebase-app-compat.js?v=20261223k"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261223k"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261223k"></script>
+<script src="backend.js?v=20261223k"></script>
+<script src="data.js?v=20261223k"></script>
+<script src="reading.js?v=20261223k"></script>
+<script src="dict.js?v=20261223k"></script>
+<script src="dict2.js?v=20261223k"></script>
+<script src="ext.js?v=20261223k"></script>
+<script src="mixreads.js?v=20261223k"></script>
+<script src="questions.js?v=20261223k"></script>
+<script src="col2.js?v=20261223k"></script>
+<script src="q2.js?v=20261223k"></script>
+<script src="q3.js?v=20261223k"></script>
+<script src="q4.js?v=20261223k"></script>
+<script src="q5.js?v=20261223k"></script>
+<script src="verb.js?v=20261223k"></script>
+<script src="vcol.js?v=20261223k"></script>
+<script src="vreads.js?v=20261223k"></script>
+<script src="vmix.js?v=20261223k"></script>
+<script src="dictv.js?v=20261223k"></script>
+<script src="pp.js?v=20261223k"></script>
+<script src="prep.js?v=20261223k"></script>
+<script src="pv.js?v=20261223k"></script>
+<script src="adv.js?v=20261223k"></script>
+<script src="ppreads.js?v=20261223k"></script>
+<script src="prepreads.js?v=20261223k"></script>
+<script src="pvreads.js?v=20261223k"></script>
+<script src="advreads.js?v=20261223k"></script>
+<script src="newmix.js?v=20261223k"></script>
+<script src="dictn.js?v=20261223k"></script>
+<script src="dictr.js?v=20261223k"></script>
+<script src="dictx.js?v=20261223k"></script>
+<script src="dictq.js?v=20261223k"></script>
+<script src="vext.js?v=20261223k"></script>
+<script src="newext.js?v=20261223k"></script>
+<script src="rpacks.js?v=20261223k"></script>
+<script src="dictm.js?v=20261223k"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -715,11 +715,14 @@ const uniqW=ws=>[...new Map(ws.map(w=>[norm(w.w)+'|'+w.g.key,w])).values()];
 const L='ABCDE';
 let ONLY=null;/* Eksikler testinde: şıkların öncelikle seçileceği eksik kelimeler */
 const prefer=a=>{const s=shuffle(a.slice());if(!ONLY)return s;const k=new Set(ONLY.map(KEY));const o=shuffle(ONLY.slice());return o.concat(s.filter(x=>!k.has(KEY(x))))};
-function qMean(w,src){const p=prefer(src).filter(x=>x.k!==w.k&&x.t!==w.t&&norm(x.w)!==norm(w.w));const o=[];for(const x of p){if(!o.some(y=>y.t===x.t))o.push(x);if(o.length===3)break}if(o.length<3)return null;return{type:'mean',w,opts:shuffle([w,...o]).map(x=>({txt:x.t,ok:x===w}))}}
+function qMean(w,src){const o=pickBad(w,src,3,x=>closeTr(w,x),(y,x)=>meet(concOf(y.t),concOf(x.t)));if(o.length<3)return null;return{type:'mean',w,opts:shuffle([w,...o]).map(x=>({txt:x.t,ok:x===w}))}}
 function synMates(w){return (w.k.startsWith('syn#')?w.g.cat.groups.flatMap(g=>g.words):w.g.words).filter(x=>x.k===w.k)}
 function synOK(ws){return ws.filter(w=>synMates(w).some(x=>norm(x.w)!==norm(w.w))).length>=4}
-function qSyn(w,src){const same=synMates(w);const names=new Set(same.map(x=>norm(x.w)));let syn=shuffle(uniqW(same.filter(x=>norm(x.w)!==norm(w.w))));if(ONLY){const k=new Set(ONLY.map(x=>norm(x.w)));syn=syn.filter(x=>k.has(norm(x.w))).concat(syn.filter(x=>!k.has(norm(x.w))))}if(!syn.length)return null;const good=syn.slice(0,Math.min(syn.length,2+Math.floor(Math.random()*2)));const bad=[];for(const x of prefer(src)){const n=norm(x.w);if(names.has(n)||x.k===w.k||bad.some(y=>norm(y.w)===n)||relatedTo(n,names,w))continue;bad.push(x);if(good.length+bad.length===5)break}if(good.length+bad.length<4)return null;return{type:'syn',w,multi:1,opts:shuffle([...good.map(x=>({txt:norm(x.w),ok:1,x})),...bad.map(x=>({txt:norm(x.w),ok:0,x}))])}}
-function qCol(c){const w=findCol(c);let d=Math.random()<.5?c.d:null;if(ONLY&&w){const nm=new Set([norm(w.w),norm(c.w)]);const cs=ONLY.filter(x=>x.g.cat===c.g.cat&&x.k!==w.k&&!nm.has(norm(x.w))&&!relatedTo(norm(x.w),nm,w));if(cs.length>2)d=norm(cs[Math.floor(Math.random()*cs.length)].w);else if(c.d)d=c.d}if(!d){const cs=shuffle(c.g.words.filter(x=>!w||(x.k!==w.k&&norm(x.w)!==norm(w.w))));d=cs.length?norm(cs[0].w):null}if(!d)return null;return{type:'col',w,phrase:c.p.includes('a/an')?c.p:c.p.replace(/\b(a|an) ----/,'a/an ----'),opts:shuffle([{txt:norm(c.w),ok:1},{txt:d,ok:0}])}}
+function qSyn(w,src){const same=synMates(w);const names=new Set(same.map(x=>norm(x.w)));let syn=shuffle(uniqW(same.filter(x=>norm(x.w)!==norm(w.w))));if(ONLY){const k=new Set(ONLY.map(x=>norm(x.w)));syn=syn.filter(x=>k.has(norm(x.w))).concat(syn.filter(x=>!k.has(norm(x.w))))}if(!syn.length)return null;const good=syn.slice(0,Math.min(syn.length,2+Math.floor(Math.random()*2)));const bad=pickBad(w,src,5-good.length,x=>names.has(norm(x.w))||x.k===w.k||good.some(y=>closeW(y,x))||closeW(w,x),(y,x)=>norm(y.w)===norm(x.w));if(good.length+bad.length<4)return null;return{type:'syn',w,multi:1,opts:shuffle([...good.map(x=>({txt:norm(x.w),ok:1,x})),...bad.map(x=>({txt:norm(x.w),ok:0,x}))])}}
+function qCol(c){const w=findCol(c);const cn=norm(c.w);const far=x=>norm(x.w)!==cn&&(w?!closeW(w,x):x.g===c.g);
+ const own=c.d&&!(w&&(indexN().get(norm(c.d))||[]).some(x=>closeW(w,x)))?c.d:null;let d=Math.random()<.5?own:null;
+ if(ONLY){const cs=ONLY.filter(x=>x.g.cat===c.g.cat&&far(x));if(cs.length>2)d=norm(cs[Math.floor(Math.random()*cs.length)].w);else if(own)d=own}
+ if(!d){const cs=shuffle(c.g.words.filter(far));d=cs.length?norm(cs[0].w):own||(c.d||null)}if(!d)return null;return{type:'col',w,phrase:c.p.includes('a/an')?c.p:c.p.replace(/\b(a|an) ----/,'a/an ----'),opts:shuffle([{txt:norm(c.w),ok:1},{txt:d,ok:0}])}}
 /* Akıllı seçim: testin yaklaşık yarısı hiç sorulmamış kelimeler, %30'u zayıf/eksik kelimeler, kalanı öğreniliyor ve öğrenilmiş kelimelerden tekrar. */
 function smartPick(ws,n){const L=uniqW(ws.slice());const c={u:[],w:[],m:[],l:[]};
  L.forEach(w=>{const i=wInfo(w);const k=KEY(w);if(i.state===2)c.l.push(w);else if(miss[k])c.w.push(w);else if(i.state===0)c.u.push(w);else if(i.p<50)c.w.push(w);else c.m.push(w)});
@@ -729,8 +732,27 @@ function smartPick(ws,n){const L=uniqW(ws.slice());const c={u:[],w:[],m:[],l:[]}
  return shuffle(first).concat(shuffle([...c.u,...c.w,...c.m,...c.l]))}
 let CLUS=null;
 function clusters(){if(CLUS)return CLUS;const byW=new Map(),mem=new Map();CATS.forEach(c=>c.groups.forEach(g=>g.words.forEach(w=>{const id=w.k.startsWith('syn#')?w.k:g.key+'|'+w.k;const n=norm(w.w);if(!byW.has(n))byW.set(n,new Set());byW.get(n).add(id);if(!mem.has(id))mem.set(id,new Set());mem.get(id).add(n)})));CLUS={byW,mem};return CLUS}
-const trTok=t=>String(t||'').toLocaleLowerCase('tr-TR').split(/[^a-zçğıöşü]+/).filter(x=>x.length>=4&&!['etmek','olmak','yapmak','şekilde','olarak','vermek'].includes(x));
-function relatedTo(n,names,w){const C=clusters();for(const id of (C.byW.get(n)||[])){const m=C.mem.get(id);for(const x of names)if(m.has(x))return true}const tw=trTok(w.t);const xs=(INDEXN.get(n)||[]).flatMap(x=>trTok(x.t));return tw.some(t=>xs.includes(t))}
+/* --- anlam yakınlığı: "devasa" ile "muazzam" gibi yazımı farklı, anlamı aynı şıklar birlikte gelmesin --- */
+const TRSETS=(window.TRSET||'').split('\n').map(l=>l.split('|').filter(Boolean));
+const TRSTOP=new Set('etmek olmak yapmak vermek kılmak getirmek almak şekilde olarak derece derecede biçimde çok bir daha olan eden veren gibi için veya göre sonra önce kadar ile bir şey şeyi birine -mek -mak'.split(' '));
+const CONC=new Map();
+/* bir Türkçe metnin kavramları: yakın anlam gruplarının numaraları + kelime kökleri (ilk 5 harf) */
+function concOf(t){t=String(t||'');if(CONC.has(t))return CONC.get(t);const o=new Set();
+ t.toLocaleLowerCase('tr-TR').replace(/\([^)]*\)/g,' ').split(/[,;/]| - /).forEach(x=>{x=x.replace(/\s+/g,' ').trim();if(!x)return;o.add('='+x);const y=' '+x+' ';
+  TRSETS.forEach((g,i)=>{if(g.some(k=>k.endsWith('=')?y.includes(' '+k.slice(0,-1)+' '):y.includes(' '+k)))o.add(i)});
+  x.split(/[^a-zçğıöşüâîû]+/).forEach(r=>{if(r.length>=3&&!TRSTOP.has(r))o.add('~'+r.slice(0,5))})});CONC.set(t,o);return o}
+/* bir İngilizce kelimenin bütün anlamları: bütün listelerdeki karşılıkları, bölüm başlıkları ve çok anlamlı sözlük */
+const WCONC=new Map();
+function concW(w){const n=norm(w.w);if(WCONC.has(n))return WCONC.get(n);const o=new Set();const add=t=>concOf(t).forEach(x=>o.add(x));(indexN().get(n)||[w]).concat(w).forEach(x=>{add(x.t);if(x.h&&!/^(Tablo|Diğer)/.test(x.h))add(x.h);const sub=x.k.startsWith('syn#')?'':x.k.slice(x.h.length+1);if(sub&&sub!==x.w)add(sub)});if(MULTI[n])add(MULTI[n]);WCONC.set(n,o);return o}
+const meet=(a,b)=>{const[x,y]=a.size<b.size?[a,b]:[b,a];for(const v of x)if(y.has(v))return true;return false};
+function sameClus(a,b){const C=clusters(),A=C.byW.get(norm(a.w)),B=C.byW.get(norm(b.w));if(!A||!B)return false;for(const v of A)if(B.has(v))return true;return false}
+/* x'in Türkçesi, w'nin doğru karşılığı sayılabilir mi? */
+const closeTr=(w,x)=>norm(w.w)===norm(x.w)||sameClus(w,x)||meet(concW(w),concOf(x.t));
+/* x kelimesi, w ile yakın anlamlı mı? */
+const closeW=(w,x)=>norm(w.w)===norm(x.w)||sameClus(w,x)||meet(concW(w),concW(x));
+/* şık adaylarını sırayla dener: önce listedekiler, yetmezse aynı kategori, yetmezse bütün kelimeler; şıklar kendi aralarında da farklı olur */
+function pickBad(w,src,n,bad,mutual){const o=[];const pools=[prefer(src),()=>shuffle(w.g.cat.groups.flatMap(g=>g.words)),()=>shuffle(allWords())];
+ for(const P of pools){for(const x of (typeof P==='function'?P():P)){if(o.length===n)return o;if(bad(x)||o.some(y=>mutual(y,x)))continue;o.push(x)}if(o.length===n)return o}return o}
 let INDEXN=null;function indexN(){if(INDEXN)return INDEXN;INDEXN=new Map();allWords().forEach(w=>{const n=norm(w.w);if(!INDEXN.has(n))INDEXN.set(n,[]);INDEXN.get(n).push(w)});return INDEXN}
 function build(type,ws,cols,n){indexN();const src=ws.length>=8?ws:allWords();const N=n||20;const W=smartPick(ws,N);const out=[];
  if(type==='mean'){for(let pass=0;pass<(ONLY?1:3)&&out.length<(n||20);pass++){for(const w of (pass?shuffle(W.slice()):W)){const q=qMean(w,src);if(q)out.push(q);if(out.length===(n||20))break}if(W.length<4)break}}
@@ -1172,6 +1194,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261223j';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261223k';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
