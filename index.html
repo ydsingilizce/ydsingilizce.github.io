@@ -507,45 +507,45 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <div id="gMsg" hidden><p id="gMsgText" style="color:var(--ink)"></p><button class="btn ghost" style="width:100%" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261223n"></script>
-<script src="vendor/firebase-app-compat.js?v=20261223n"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261223n"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261223n"></script>
-<script src="backend.js?v=20261223n"></script>
-<script src="data.js?v=20261223n"></script>
-<script src="reading.js?v=20261223n"></script>
-<script src="dict.js?v=20261223n"></script>
-<script src="dict2.js?v=20261223n"></script>
-<script src="ext.js?v=20261223n"></script>
-<script src="mixreads.js?v=20261223n"></script>
-<script src="questions.js?v=20261223n"></script>
-<script src="col2.js?v=20261223n"></script>
-<script src="q2.js?v=20261223n"></script>
-<script src="q3.js?v=20261223n"></script>
-<script src="q4.js?v=20261223n"></script>
-<script src="q5.js?v=20261223n"></script>
-<script src="verb.js?v=20261223n"></script>
-<script src="vcol.js?v=20261223n"></script>
-<script src="vreads.js?v=20261223n"></script>
-<script src="vmix.js?v=20261223n"></script>
-<script src="dictv.js?v=20261223n"></script>
-<script src="pp.js?v=20261223n"></script>
-<script src="prep.js?v=20261223n"></script>
-<script src="pv.js?v=20261223n"></script>
-<script src="adv.js?v=20261223n"></script>
-<script src="ppreads.js?v=20261223n"></script>
-<script src="prepreads.js?v=20261223n"></script>
-<script src="pvreads.js?v=20261223n"></script>
-<script src="advreads.js?v=20261223n"></script>
-<script src="newmix.js?v=20261223n"></script>
-<script src="dictn.js?v=20261223n"></script>
-<script src="dictr.js?v=20261223n"></script>
-<script src="dictx.js?v=20261223n"></script>
-<script src="dictq.js?v=20261223n"></script>
-<script src="vext.js?v=20261223n"></script>
-<script src="newext.js?v=20261223n"></script>
-<script src="rpacks.js?v=20261223n"></script>
-<script src="dictm.js?v=20261223n"></script>
+<script src="config.js?v=20261223o"></script>
+<script src="vendor/firebase-app-compat.js?v=20261223o"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261223o"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261223o"></script>
+<script src="backend.js?v=20261223o"></script>
+<script src="data.js?v=20261223o"></script>
+<script src="reading.js?v=20261223o"></script>
+<script src="dict.js?v=20261223o"></script>
+<script src="dict2.js?v=20261223o"></script>
+<script src="ext.js?v=20261223o"></script>
+<script src="mixreads.js?v=20261223o"></script>
+<script src="questions.js?v=20261223o"></script>
+<script src="col2.js?v=20261223o"></script>
+<script src="q2.js?v=20261223o"></script>
+<script src="q3.js?v=20261223o"></script>
+<script src="q4.js?v=20261223o"></script>
+<script src="q5.js?v=20261223o"></script>
+<script src="verb.js?v=20261223o"></script>
+<script src="vcol.js?v=20261223o"></script>
+<script src="vreads.js?v=20261223o"></script>
+<script src="vmix.js?v=20261223o"></script>
+<script src="dictv.js?v=20261223o"></script>
+<script src="pp.js?v=20261223o"></script>
+<script src="prep.js?v=20261223o"></script>
+<script src="pv.js?v=20261223o"></script>
+<script src="adv.js?v=20261223o"></script>
+<script src="ppreads.js?v=20261223o"></script>
+<script src="prepreads.js?v=20261223o"></script>
+<script src="pvreads.js?v=20261223o"></script>
+<script src="advreads.js?v=20261223o"></script>
+<script src="newmix.js?v=20261223o"></script>
+<script src="dictn.js?v=20261223o"></script>
+<script src="dictr.js?v=20261223o"></script>
+<script src="dictx.js?v=20261223o"></script>
+<script src="dictq.js?v=20261223o"></script>
+<script src="vext.js?v=20261223o"></script>
+<script src="newext.js?v=20261223o"></script>
+<script src="rpacks.js?v=20261223o"></script>
+<script src="dictm.js?v=20261223o"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -942,7 +942,7 @@ $('rDone').onclick=()=>{const r=curRead;const on=!readDone[r.id];if(on){readDone
 function hidePop(){$('pop').hidden=true;document.querySelectorAll('.t.on,.opt.on').forEach(x=>x.classList.remove('on'))}
 function showGloss(sp,gs){const was=sp.classList.contains('on');hidePop();if(was)return;sp.classList.add('on');const phw=sp.dataset.p&&INDEX[sp.dataset.p];const gl=sp.dataset.tr!==undefined?{t:sp.dataset.tr}:phw?{t:phw.t,w:phw}:glossAny(sp.dataset.w,gs||[]);popWord=gl.w||null;
  $('popW').textContent=sp.dataset.w;$('popT').textContent=gl.t;$('popStar').hidden=!popWord;if(popWord)$('popStar').setAttribute('aria-pressed',!!miss[KEY(popWord)]);
- const pop=$('pop');pop.hidden=false;const r=sp.getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight;let x=r.left+r.width/2-pw/2;x=Math.max(8,Math.min(innerWidth-pw-8,x));let y=r.top-ph-8;if(y<110)y=r.bottom+8;pop.style.left=x+'px';pop.style.top=y+'px';$('popSay').onclick=e=>{e.stopPropagation();say(sp.dataset.w)};if(cur()==='read'&&LP.st!=='play')say(sp.dataset.w)}
+ const pop=$('pop');pop.hidden=false;const r=sp.getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight;let x=r.left+r.width/2-pw/2;x=Math.max(8,Math.min(innerWidth-pw-8,x));let y=r.top-ph-8;if(y<110)y=r.bottom+8;pop.style.left=x+'px';pop.style.top=y+'px';$('popSay').onclick=e=>{e.stopPropagation();say(sp.dataset.w)};}
 $('rText').addEventListener('click',e=>{const sp=e.target.closest('.t');if(sp)showGloss(sp,curRead.gs)});
 document.addEventListener('click',e=>{if(!$('pop').hidden&&!e.target.closest('.t')&&!e.target.closest('#pop')&&!e.target.closest('.opt.on'))hidePop()});
 $('popStar').onclick=e=>{e.stopPropagation();if(!popWord)return;const on=!miss[KEY(popWord)];setMiss(popWord,on);$('popStar').setAttribute('aria-pressed',on)};
@@ -1216,6 +1216,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261223n';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261223o';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
