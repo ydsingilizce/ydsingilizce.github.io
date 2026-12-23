@@ -403,6 +403,8 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 .hd{position:relative}
 .qhelp{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);background:var(--sf);color:var(--pri);font:800 15px Manrope,sans-serif;display:grid;place-items:center;margin-left:4px}
 .qhelp[aria-expanded=true]{background:var(--pri);color:var(--pri-ink);border-color:var(--pri)}
+.updbar{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 14px);z-index:80;display:flex;align-items:center;gap:10px;padding:10px 12px 10px 16px;border-radius:16px;background:var(--ink);color:var(--bg);box-shadow:0 10px 30px rgba(0,0,0,.3);font-weight:600;font-size:14.5px;max-width:520px;margin:0 auto}
+.updbar[hidden]{display:none}.updbar span{flex:1}.updbar button{min-height:38px;border-radius:11px;padding:0 14px;font-weight:700;background:rgba(127,127,127,.28);color:inherit}.updbar #updGo{background:var(--acc);color:var(--acc-ink)}
 .hbub{position:absolute;top:calc(100% + 8px);left:0;right:0;z-index:30;background:var(--sf);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:14px 16px;font-size:14px;line-height:1.5;color:var(--ink)}
 .hbub[hidden]{display:none}.hbub>*{margin:0 0 10px!important}.hbub>*:last-child{margin-bottom:0!important}
 .ic.gn{font:800 16px Manrope,sans-serif}
@@ -505,45 +507,45 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <div id="gMsg" hidden><p id="gMsgText" style="color:var(--ink)"></p><button class="btn ghost" style="width:100%" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261223k"></script>
-<script src="vendor/firebase-app-compat.js?v=20261223k"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261223k"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261223k"></script>
-<script src="backend.js?v=20261223k"></script>
-<script src="data.js?v=20261223k"></script>
-<script src="reading.js?v=20261223k"></script>
-<script src="dict.js?v=20261223k"></script>
-<script src="dict2.js?v=20261223k"></script>
-<script src="ext.js?v=20261223k"></script>
-<script src="mixreads.js?v=20261223k"></script>
-<script src="questions.js?v=20261223k"></script>
-<script src="col2.js?v=20261223k"></script>
-<script src="q2.js?v=20261223k"></script>
-<script src="q3.js?v=20261223k"></script>
-<script src="q4.js?v=20261223k"></script>
-<script src="q5.js?v=20261223k"></script>
-<script src="verb.js?v=20261223k"></script>
-<script src="vcol.js?v=20261223k"></script>
-<script src="vreads.js?v=20261223k"></script>
-<script src="vmix.js?v=20261223k"></script>
-<script src="dictv.js?v=20261223k"></script>
-<script src="pp.js?v=20261223k"></script>
-<script src="prep.js?v=20261223k"></script>
-<script src="pv.js?v=20261223k"></script>
-<script src="adv.js?v=20261223k"></script>
-<script src="ppreads.js?v=20261223k"></script>
-<script src="prepreads.js?v=20261223k"></script>
-<script src="pvreads.js?v=20261223k"></script>
-<script src="advreads.js?v=20261223k"></script>
-<script src="newmix.js?v=20261223k"></script>
-<script src="dictn.js?v=20261223k"></script>
-<script src="dictr.js?v=20261223k"></script>
-<script src="dictx.js?v=20261223k"></script>
-<script src="dictq.js?v=20261223k"></script>
-<script src="vext.js?v=20261223k"></script>
-<script src="newext.js?v=20261223k"></script>
-<script src="rpacks.js?v=20261223k"></script>
-<script src="dictm.js?v=20261223k"></script>
+<script src="config.js?v=20261223m"></script>
+<script src="vendor/firebase-app-compat.js?v=20261223m"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261223m"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261223m"></script>
+<script src="backend.js?v=20261223m"></script>
+<script src="data.js?v=20261223m"></script>
+<script src="reading.js?v=20261223m"></script>
+<script src="dict.js?v=20261223m"></script>
+<script src="dict2.js?v=20261223m"></script>
+<script src="ext.js?v=20261223m"></script>
+<script src="mixreads.js?v=20261223m"></script>
+<script src="questions.js?v=20261223m"></script>
+<script src="col2.js?v=20261223m"></script>
+<script src="q2.js?v=20261223m"></script>
+<script src="q3.js?v=20261223m"></script>
+<script src="q4.js?v=20261223m"></script>
+<script src="q5.js?v=20261223m"></script>
+<script src="verb.js?v=20261223m"></script>
+<script src="vcol.js?v=20261223m"></script>
+<script src="vreads.js?v=20261223m"></script>
+<script src="vmix.js?v=20261223m"></script>
+<script src="dictv.js?v=20261223m"></script>
+<script src="pp.js?v=20261223m"></script>
+<script src="prep.js?v=20261223m"></script>
+<script src="pv.js?v=20261223m"></script>
+<script src="adv.js?v=20261223m"></script>
+<script src="ppreads.js?v=20261223m"></script>
+<script src="prepreads.js?v=20261223m"></script>
+<script src="pvreads.js?v=20261223m"></script>
+<script src="advreads.js?v=20261223m"></script>
+<script src="newmix.js?v=20261223m"></script>
+<script src="dictn.js?v=20261223m"></script>
+<script src="dictr.js?v=20261223m"></script>
+<script src="dictx.js?v=20261223m"></script>
+<script src="dictq.js?v=20261223m"></script>
+<script src="vext.js?v=20261223m"></script>
+<script src="newext.js?v=20261223m"></script>
+<script src="rpacks.js?v=20261223m"></script>
+<script src="dictm.js?v=20261223m"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -737,8 +739,10 @@ const TRSETS=(window.TRSET||'').split('\n').map(l=>l.split('|').filter(Boolean))
 const TRSTOP=new Set('etmek olmak yapmak vermek kılmak getirmek almak şekilde olarak derece derecede biçimde çok bir daha olan eden veren gibi için veya göre sonra önce kadar ile bir şey şeyi birine -mek -mak'.split(' '));
 const CONC=new Map();
 /* bir Türkçe metnin kavramları: yakın anlam gruplarının numaraları + kelime kökleri (ilk 5 harf) */
+let HSET=null;const senses=t=>String(t||'').toLocaleLowerCase('tr-TR').replace(/\([^)]*\)/g,' ').split(/[,;/]| - /).map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean);
+function hset(){if(HSET)return HSET;HSET=new Map();CATS.forEach(c=>c.groups.forEach(g=>g.words.forEach(w=>{if(/^(Tablo|Diğer)/.test(w.h))return;senses(w.t).forEach(x=>{if(!HSET.has(x))HSET.set(x,new Set());HSET.get(x).add(g.key+'|'+w.k)})})));return HSET}
 function concOf(t){t=String(t||'');if(CONC.has(t))return CONC.get(t);const o=new Set();
- t.toLocaleLowerCase('tr-TR').replace(/\([^)]*\)/g,' ').split(/[,;/]| - /).forEach(x=>{x=x.replace(/\s+/g,' ').trim();if(!x)return;o.add('='+x);const y=' '+x+' ';
+ t.toLocaleLowerCase('tr-TR').replace(/\([^)]*\)/g,' ').split(/[,;/]| - /).forEach(x=>{x=x.replace(/\s+/g,' ').trim();if(!x)return;o.add('='+x);(hset().get(x)||[]).forEach(h=>o.add(h));const y=' '+x+' ';
   TRSETS.forEach((g,i)=>{if(g.some(k=>k.endsWith('=')?y.includes(' '+k.slice(0,-1)+' '):y.includes(' '+k)))o.add(i)});
   x.split(/[^a-zçğıöşüâîû]+/).forEach(r=>{if(r.length>=3&&!TRSTOP.has(r))o.add('~'+r.slice(0,5))})});CONC.set(t,o);return o}
 /* bir İngilizce kelimenin bütün anlamları: bütün listelerdeki karşılıkları, bölüm başlıkları ve çok anlamlı sözlük */
@@ -1097,6 +1101,22 @@ DRAW.decoprev=()=>{const all={emoji:1,deco:1,top3:1,m:0};const ex=EMOJIS;
  $('dpBody').innerHTML=`<div class="lbl">SEVİYELERE GÖRE RUMUZ</div><div class="card">${LEVELS.map(([sc,n],i)=>`<div class="pvrow"><span class="lvn">${i+1}. ${esc(n)}</span><b>${nickHTML(nick||'Rumuz',sc,ex[i*3%ex.length],'',all)}</b></div>`).join('')}</div>
  <div class="lbl">SIRALAMADA İLK 3</div><div class="card">${[1,2,3].map(m=>`<div class="rk-row top${m}"><span class="n">${m}</span><span><b>${nickHTML(['Kelimeci','Whereas','Paragrafçı'][m-1],[9000,4400,1700][m-1],['🦉','🦊','🐸'][m-1],'',Object.assign({},all,{m}))}</b><small>${esc(lvName([9000,4400,1700][m-1]))}</small></span><span class="p">${[9000,4400,1700][m-1].toLocaleString('tr-TR')}</span></div>`).join('')}</div>
  <p class="sub" style="margin-top:12px">Emojiyi her üye kendisi seçer; seçmeyenlerde emoji görünmez. Süsler her iki seviyede bir güçlenir; son iki seviyede taç ve parıltı gelir.</p>`};
+/* ================= güncelleme =================
+   GitHub'a yeni dosya yüklenince açık uygulama bunu fark eder: ana sayfadaysa kendisi yenilenir, çalışma sırasında alttan haber verir. */
+let updAt=0,updV='';
+async function checkUpdate(manual){if(window.claude||!window.APP_VERSION||(!manual&&Date.now()-updAt<60000))return;updAt=Date.now();
+ try{const r=await fetch('sw.js?t='+Date.now(),{cache:'no-store'});const v=((await r.text()).match(/const V='yds-([0-9a-z]+)'/)||[])[1];
+  if(!v||v<=window.APP_VERSION){if(manual)toast(v?'En son sürümü kullanıyorsun':'Şu an denetlenemedi');return}
+  updV=v;let tried='';try{tried=sessionStorage.getItem('yds_upd')||''}catch(e){}
+  const ae=document.activeElement,typing=ae&&/INPUT|TEXTAREA/.test(ae.tagName);const modal=[...document.querySelectorAll('.modal')].some(m=>!m.hidden);
+  if(manual||(tried!==v&&cur()==='home'&&!typing&&!modal))return applyUpdate();
+  if(tried!==v)$('updBar').hidden=false}catch(e){if(manual)toast('Şu an denetlenemedi. İnternetini kontrol et.')}}
+async function applyUpdate(){try{sessionStorage.setItem('yds_upd',updV)}catch(e){}try{if(ME)await Promise.race([cloudPush(),new Promise(r=>setTimeout(r,1500))])}catch(e){}location.replace(location.pathname+'?s='+updV)}
+{const b=document.createElement('div');b.id='updBar';b.hidden=true;b.className='updbar';b.innerHTML='<span>Yeni sürüm hazır</span><button type="button" id="updGo">Güncelle</button><button type="button" id="updNo" aria-label="Kapat">✕</button>';document.body.appendChild(b);$('updGo').onclick=applyUpdate;$('updNo').onclick=()=>{b.hidden=true}}
+if(/[?&]s=/.test(location.search))try{history.replaceState(history.state,'',location.pathname)}catch(e){}
+setTimeout(()=>checkUpdate(),1500);setInterval(()=>{if(!document.hidden)checkUpdate()},600000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});
+
 /* ================= onay penceresi ================= */
 function confirmBox({title,text,ok='Tamam',danger=false,input=null}){return new Promise(res=>{$('cfTitle').textContent=title;$('cfText').innerHTML=text;$('cfErr').textContent='';const inp=$('cfIn');inp.hidden=!input;if(input){inp.type=input.type||'text';inp.value=input.value||'';inp.placeholder=input.placeholder||'';inp.maxLength=input.max||100}
  const y=$('cfYes');y.textContent=ok;y.className='btn'+(danger?' danger':'');$('cfModal').hidden=false;if(input)setTimeout(()=>inp.focus(),50);
@@ -1148,9 +1168,11 @@ DRAW.account=()=>{const p=PROFILE||{};const adm=isAdmin();
  $('acBody').innerHTML=`<div class="card">${[['Ad Soyad',(p.ad||'')+' '+(p.soyad||'')],['Rumuz',{h:nickHTML(nick,score,myEmoji,ME&&ME.uid)}],['Giriş adı',ME?ME.login:''],['Üyelik tarihi',fmtDate(p.createdAt)],['Hesap türü',adm?'Yönetici':'Üye'],['Puan',Math.floor(score).toLocaleString('tr-TR')],['Seviye',lvName(score)],['Öğrenilen kelime',learnedIn(wst)],['Okunan metin',Object.keys(readDone).length],['Doğru çözülen soru',Object.keys(qdone).length]].map(([k,v])=>`<div class="kv"><span>${k}</span><b>${v&&v.h?v.h:esc(String(v).trim()||'—')}</b></div>`).join('')}</div>
  ${adm?`<button class="tile card" id="toAdmin" style="margin-top:14px;background:var(--pri);border-color:var(--pri);color:var(--pri-ink)"><span class="ic" style="background:rgba(255,255,255,.2);color:inherit">${IC.layers}</span><span><h3>Yönetim paneli</h3><small style="color:inherit;opacity:.85" id="adSub">Üyeler ve onaylar</small></span><span class="go" style="color:inherit">${IC.go}</span></button>`:''}
  <div class="acts"><button class="btn ghost" id="acNick">Rumuzu değiştir</button>${FEAT.emoji?'<button class="btn ghost" id="acEmo">'+(myEmoji?esc(myEmoji)+' Emojimi değiştir':'🙂 Emoji seç')+'</button>':''}<button class="btn ghost" id="acReset">Çalışmalarımı sıfırla</button><button class="btn ghost" id="acOut">Çıkış yap</button><button class="btn ghost danger" id="acClose">Hesabımı kapat</button></div>
+ <div class="card kv" style="margin-top:14px;padding:12px 14px;display:flex;align-items:center;gap:10px"><span>Uygulama sürümü<br><b style="font-size:14px">${esc(window.APP_VERSION||'')}</b></span><button class="btn ghost" id="acUpd" style="margin-left:auto;min-height:42px;padding:0 14px;font-size:14px">Güncellemeyi denetle</button></div>
  <p class="sub" style="margin-top:14px">Giriş adın üyelik sırasında yazdığın rumuzdur ve değişmez. "Rumuzu değiştir" sıralamada görünen adını değiştirir.</p>`;
  if($('acEmo'))$('acEmo').onclick=async()=>{const e=await pickEmoji(myEmoji);if(e===null||e===myEmoji)return;try{await Backend.set('users/'+ME.uid,{emoji:e},true);myEmoji=e;await Backend.set('scores/'+ME.uid,{rumuz:nick,emoji:e,score:Math.floor(score),at:Date.now()},true);hdr();DRAW.account();toast(e?'Emojin güncellendi':'Emoji kaldırıldı')}catch(err){toast(Backend.errText(err))}};
  if(adm){$('toAdmin').onclick=()=>go('admin');refreshPending().then(us=>{if(us&&$('adSub'))$('adSub').textContent=`${us.length} üye · ${us.filter(x=>x.status==='pending').length} onay bekliyor`})}
+ $('acUpd').onclick=()=>checkUpdate(true);
  $('acNick').onclick=async()=>{let others=[];try{others=(await Backend.list('scores')).filter(r=>r.id!==ME.uid).map(r=>String(r.rumuz||'').toLocaleLowerCase('tr-TR'))}catch(e){}
   const v=await confirmBox({title:'Rumuzu değiştir',text:'Sıralamada görünecek yeni rumuzunu yaz.',ok:'Kaydet',input:{value:nick,max:20,check:v=>v.length<2?'Rumuz en az 2 karakter olmalı.':others.includes(v.toLocaleLowerCase('tr-TR'))?'Bu rumuzu başka bir üye kullanıyor.':''}});
   if(!v||v===nick)return;try{await Backend.set('users/'+ME.uid,{rumuz:v},true);nick=v;await Backend.set('scores/'+ME.uid,{rumuz:v,emoji:myEmoji||'',score:Math.floor(score),at:Date.now()},true);hdr();DRAW.account();toast('Rumuz değiştirildi')}catch(e){toast(Backend.errText(e))}};
@@ -1194,6 +1216,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261223k';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261223m';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>

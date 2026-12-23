@@ -1063,4 +1063,17 @@ piyasaya|üretmek|ortaya çıkar|yayımla
 yola|havalan|başla|ayrıl|hareket
 giymek|araca bin|denemek
 açmak=|çalıştır|başlat|kapat
-piyasaya|ortaya çık|getirmek|yayımla`;
+piyasaya|ortaya çık|getirmek|yayımla
+temel|esas|derin|köklü
+harika|harikulade|müthiş|muhteşem|olağanüstü|çok büyük
+önemli miktarda|zengin|varlıklı|sağlam|güçlü
+kötü=|fena|şiddetli|korkunç|berbat|yaramaz|vahim|sert
+önde gelen|olağanüstü|muhteşem|büyük|harika|fırlayan|seçkin
+ünlü|dikkat çek|seçkin|önde gelen|olağanüstü
+sade=|belli=|açık=|görünür|net=
+hafifçe|aşağı yukarı|biraz=|bir ölçüde|yaklaşık
+zeki|parlak|taze|bilge|akıllı|umut verici
+çeşitli|geniş kapsamlı|geniş=|değişken
+pratik=|sanal|fiilî|kullanışlı|yararlı
+çok yönlü|yetenekli|esnek
+tam olarak|sadece|düzgünce|doğru`;
