@@ -507,45 +507,45 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <div id="gMsg" hidden><p id="gMsgText" style="color:var(--ink)"></p><button class="btn ghost" style="width:100%" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261223m"></script>
-<script src="vendor/firebase-app-compat.js?v=20261223m"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261223m"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261223m"></script>
-<script src="backend.js?v=20261223m"></script>
-<script src="data.js?v=20261223m"></script>
-<script src="reading.js?v=20261223m"></script>
-<script src="dict.js?v=20261223m"></script>
-<script src="dict2.js?v=20261223m"></script>
-<script src="ext.js?v=20261223m"></script>
-<script src="mixreads.js?v=20261223m"></script>
-<script src="questions.js?v=20261223m"></script>
-<script src="col2.js?v=20261223m"></script>
-<script src="q2.js?v=20261223m"></script>
-<script src="q3.js?v=20261223m"></script>
-<script src="q4.js?v=20261223m"></script>
-<script src="q5.js?v=20261223m"></script>
-<script src="verb.js?v=20261223m"></script>
-<script src="vcol.js?v=20261223m"></script>
-<script src="vreads.js?v=20261223m"></script>
-<script src="vmix.js?v=20261223m"></script>
-<script src="dictv.js?v=20261223m"></script>
-<script src="pp.js?v=20261223m"></script>
-<script src="prep.js?v=20261223m"></script>
-<script src="pv.js?v=20261223m"></script>
-<script src="adv.js?v=20261223m"></script>
-<script src="ppreads.js?v=20261223m"></script>
-<script src="prepreads.js?v=20261223m"></script>
-<script src="pvreads.js?v=20261223m"></script>
-<script src="advreads.js?v=20261223m"></script>
-<script src="newmix.js?v=20261223m"></script>
-<script src="dictn.js?v=20261223m"></script>
-<script src="dictr.js?v=20261223m"></script>
-<script src="dictx.js?v=20261223m"></script>
-<script src="dictq.js?v=20261223m"></script>
-<script src="vext.js?v=20261223m"></script>
-<script src="newext.js?v=20261223m"></script>
-<script src="rpacks.js?v=20261223m"></script>
-<script src="dictm.js?v=20261223m"></script>
+<script src="config.js?v=20261223n"></script>
+<script src="vendor/firebase-app-compat.js?v=20261223n"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261223n"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261223n"></script>
+<script src="backend.js?v=20261223n"></script>
+<script src="data.js?v=20261223n"></script>
+<script src="reading.js?v=20261223n"></script>
+<script src="dict.js?v=20261223n"></script>
+<script src="dict2.js?v=20261223n"></script>
+<script src="ext.js?v=20261223n"></script>
+<script src="mixreads.js?v=20261223n"></script>
+<script src="questions.js?v=20261223n"></script>
+<script src="col2.js?v=20261223n"></script>
+<script src="q2.js?v=20261223n"></script>
+<script src="q3.js?v=20261223n"></script>
+<script src="q4.js?v=20261223n"></script>
+<script src="q5.js?v=20261223n"></script>
+<script src="verb.js?v=20261223n"></script>
+<script src="vcol.js?v=20261223n"></script>
+<script src="vreads.js?v=20261223n"></script>
+<script src="vmix.js?v=20261223n"></script>
+<script src="dictv.js?v=20261223n"></script>
+<script src="pp.js?v=20261223n"></script>
+<script src="prep.js?v=20261223n"></script>
+<script src="pv.js?v=20261223n"></script>
+<script src="adv.js?v=20261223n"></script>
+<script src="ppreads.js?v=20261223n"></script>
+<script src="prepreads.js?v=20261223n"></script>
+<script src="pvreads.js?v=20261223n"></script>
+<script src="advreads.js?v=20261223n"></script>
+<script src="newmix.js?v=20261223n"></script>
+<script src="dictn.js?v=20261223n"></script>
+<script src="dictr.js?v=20261223n"></script>
+<script src="dictx.js?v=20261223n"></script>
+<script src="dictq.js?v=20261223n"></script>
+<script src="vext.js?v=20261223n"></script>
+<script src="newext.js?v=20261223n"></script>
+<script src="rpacks.js?v=20261223n"></script>
+<script src="dictm.js?v=20261223n"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -1048,7 +1048,7 @@ DRAW.word=()=>{const e=sIndex().find(x=>x.n===wordSel);if(!e){back();return}
   return `<div class="card occ"><div class="path">${esc(occPath(w))}</div><div class="mn">${esc(w.t)}</div>${syn.length?`<div class="sub" style="margin:0 0 8px">Yakın anlamlılar</div><div class="chips">${syn.map(x=>`<button data-sn="${esc(norm(x.w))}">${esc(x.w)}</button>`).join('')}</div>`:'<div class="sub" style="margin:0">Bu listede yakın anlamlısı yok.</div>'}
   <div class="pbar"><i style="width:${pc}%"></i></div><div class="sub" style="margin:0">${i.state===2?'Öğrenildi':i.state===1?'Öğreniliyor':'Henüz çalışılmadı'} · %${pc}</div>
   <div class="acts2"><button class="btn ghost" data-wl="${esc(k)}">${i.state===2?'Öğrenildi ✓':'Öğrendim'}</button><button class="btn ghost" data-ws="${esc(k)}">${miss[k]?'Eksiklerde ★':'Eksiklere ekle'}</button></div></div>`}).join('');
- $('wdSay').onclick=()=>say(e.label);say(e.label)};
+ $('wdSay').onclick=()=>say(e.label)};
 $('wdBody').addEventListener('click',e=>{const sn=e.target.closest('[data-sn]');if(sn){wordSel=sn.dataset.sn;DRAW.word();window.scrollTo(0,0);return}
  const l=e.target.closest('[data-wl]');if(l){const w=INDEX[l.dataset.wl];setLearned(w,!isLearned(w));DRAW.word();return}
  const st2=e.target.closest('[data-ws]');if(st2){const w=INDEX[st2.dataset.ws];setMiss(w,!miss[st2.dataset.ws]);DRAW.word()}});
@@ -1216,6 +1216,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261223m';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261223n';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
