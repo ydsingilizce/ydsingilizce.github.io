@@ -22,6 +22,11 @@ service cloud.firestore {
     match /progress/{uid} {
       allow read, write: if isAdmin() || (isMe(uid) && isActive());
     }
+    // Görünüm ayarları (emoji, seviye süsleri, ilk 3): herkes okur, yalnız yönetici değiştirir.
+    match /settings/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
     // Sıralama: onaylı tüm üyeler okuyabilir, herkes yalnız kendi puanını yazar.
     match /scores/{uid} {
       allow read: if isAdmin() || isActive();
