@@ -124,6 +124,7 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 <style>
 .stats3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
 .st{padding:12px;text-align:center}.st b{display:block;font:800 24px/1.1 Manrope,sans-serif}.st span{font-size:12px;color:var(--soft)}
+.st{padding:12px 4px}.st span{white-space:nowrap}.st span svg{width:13px;height:13px;margin:0 -4px 0 1px;vertical-align:-2.5px}.st:enabled:active{background:var(--sf2)}.st:disabled{opacity:.55;cursor:default}
 .st.m b{color:var(--acc)}.st.l b{color:var(--amb)}.st.o b{color:var(--ok)}
 </style>
 <section class="view" id="v-review" hidden>
@@ -507,45 +508,45 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
  <div id="gMsg" hidden><p id="gMsgText" style="color:var(--ink)"></p><button class="btn ghost" style="width:100%" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261223o"></script>
-<script src="vendor/firebase-app-compat.js?v=20261223o"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261223o"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261223o"></script>
-<script src="backend.js?v=20261223o"></script>
-<script src="data.js?v=20261223o"></script>
-<script src="reading.js?v=20261223o"></script>
-<script src="dict.js?v=20261223o"></script>
-<script src="dict2.js?v=20261223o"></script>
-<script src="ext.js?v=20261223o"></script>
-<script src="mixreads.js?v=20261223o"></script>
-<script src="questions.js?v=20261223o"></script>
-<script src="col2.js?v=20261223o"></script>
-<script src="q2.js?v=20261223o"></script>
-<script src="q3.js?v=20261223o"></script>
-<script src="q4.js?v=20261223o"></script>
-<script src="q5.js?v=20261223o"></script>
-<script src="verb.js?v=20261223o"></script>
-<script src="vcol.js?v=20261223o"></script>
-<script src="vreads.js?v=20261223o"></script>
-<script src="vmix.js?v=20261223o"></script>
-<script src="dictv.js?v=20261223o"></script>
-<script src="pp.js?v=20261223o"></script>
-<script src="prep.js?v=20261223o"></script>
-<script src="pv.js?v=20261223o"></script>
-<script src="adv.js?v=20261223o"></script>
-<script src="ppreads.js?v=20261223o"></script>
-<script src="prepreads.js?v=20261223o"></script>
-<script src="pvreads.js?v=20261223o"></script>
-<script src="advreads.js?v=20261223o"></script>
-<script src="newmix.js?v=20261223o"></script>
-<script src="dictn.js?v=20261223o"></script>
-<script src="dictr.js?v=20261223o"></script>
-<script src="dictx.js?v=20261223o"></script>
-<script src="dictq.js?v=20261223o"></script>
-<script src="vext.js?v=20261223o"></script>
-<script src="newext.js?v=20261223o"></script>
-<script src="rpacks.js?v=20261223o"></script>
-<script src="dictm.js?v=20261223o"></script>
+<script src="config.js?v=20261224a"></script>
+<script src="vendor/firebase-app-compat.js?v=20261224a"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261224a"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261224a"></script>
+<script src="backend.js?v=20261224a"></script>
+<script src="data.js?v=20261224a"></script>
+<script src="reading.js?v=20261224a"></script>
+<script src="dict.js?v=20261224a"></script>
+<script src="dict2.js?v=20261224a"></script>
+<script src="ext.js?v=20261224a"></script>
+<script src="mixreads.js?v=20261224a"></script>
+<script src="questions.js?v=20261224a"></script>
+<script src="col2.js?v=20261224a"></script>
+<script src="q2.js?v=20261224a"></script>
+<script src="q3.js?v=20261224a"></script>
+<script src="q4.js?v=20261224a"></script>
+<script src="q5.js?v=20261224a"></script>
+<script src="verb.js?v=20261224a"></script>
+<script src="vcol.js?v=20261224a"></script>
+<script src="vreads.js?v=20261224a"></script>
+<script src="vmix.js?v=20261224a"></script>
+<script src="dictv.js?v=20261224a"></script>
+<script src="pp.js?v=20261224a"></script>
+<script src="prep.js?v=20261224a"></script>
+<script src="pv.js?v=20261224a"></script>
+<script src="adv.js?v=20261224a"></script>
+<script src="ppreads.js?v=20261224a"></script>
+<script src="prepreads.js?v=20261224a"></script>
+<script src="pvreads.js?v=20261224a"></script>
+<script src="advreads.js?v=20261224a"></script>
+<script src="newmix.js?v=20261224a"></script>
+<script src="dictn.js?v=20261224a"></script>
+<script src="dictr.js?v=20261224a"></script>
+<script src="dictx.js?v=20261224a"></script>
+<script src="dictq.js?v=20261224a"></script>
+<script src="vext.js?v=20261224a"></script>
+<script src="newext.js?v=20261224a"></script>
+<script src="rpacks.js?v=20261224a"></script>
+<script src="dictm.js?v=20261224a"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -594,27 +595,40 @@ function cloudSave(){clearTimeout(cloudT);cloudT=setTimeout(cloudPush,2500)}
 async function cloudPush(){clearTimeout(cloudT);if(!ME||!PROFILE||PROFILE.status!=='active')return;if(cloudBusy){cloudAgain=true;return}cloudBusy=true;const at=Date.now();try{await Backend.set('progress/'+ME.uid,{blob:JSON.stringify(stateObj()),score:Math.floor(score),at});await Backend.set('scores/'+ME.uid,{rumuz:nick,emoji:myEmoji||'',score:Math.floor(score),at},true)}catch(e){}cloudBusy=false;if(cloudAgain){cloudAgain=false;cloudPush()}}
 
 /* ================= öğrenme aklı =================
-   Bir kelime şu koşullarda "öğrenildi" sayılır:
-   en az 4 test cevabı, son 5 cevabın en az %80'i doğru, son cevap doğru,
-   ve en az 2 farklı test türünde doğru bilinmiş olması. */
+   Her kelimenin %0-100 ilerlemesi vardır: anlam ve collocation sorusunda doğru +20, yanlış -20; eş anlam sorusunda doğru +10, yanlış -10.
+   Eş anlam sorusunda doğru seçilen şık kelimesi +5, yanlış seçilen şık kelimesi -5. %100 olunca, yani 5 doğruda, kelime öğrenilmiş sayılır.
+   Eksik kuralı: yanlış yapılan ya da yıldızlanan kelime o andan sonra 6 doğru ister, aynı kelimede yeniden yanlış yapılırsa 7.
+   Kalan doğru sayısı yanlışta wst kaydındaki d'dedir ve kelime Eksikler'den çıksa da sürer; yıldızda miss kaydındaki d'dedir ve yıldız kalkınca biter.
+   Kalan her doğru, yüzdenin üst sınırını 10 indirir: 6 doğru kaldıysa en çok %40, 1 doğru kaldıysa en çok %90. Eş anlam doğrusu yarım sayılır. */
 const wkey=w=>KEY(w);
-/* Öğrenme ilerlemesi %0-100: anlam ve collocation sorusunda doğru +20, yanlış -20; eş anlam sorusunda doğru +10, yanlış -10.
-   Eş anlam sorusunda doğru seçilen şık kelimesi +5, yanlış seçilen şık kelimesi -5. %100 (5 doğru) olunca kelime öğrenilmiş sayılır. */
+const OWE=6,OWE2=7;
 function progOf(s){if(!s)return 0;if(typeof s.p==='number')return s.p;let p=0;for(const c of (s.h||''))p=Math.max(0,Math.min(100,p+(c==='1'?20:-20)));return p}
-function wInfo(w){const s=wst[wkey(w)];if(!s)return{state:0,p:0,n:0,acc:0};const p=progOf(s);return{state:p>=100?2:(s.n||p)?1:0,p,n:s.n||0,acc:p/100}}
+const byHand=s=>!!s&&typeof s.pb==='number';/* ✓ ile elle öğrendim denmiş */
+/* s: wst kaydı, m: miss kaydı. Kaydında d olmayan eksik kelime bu kuraldan önce düşmüştür: 6'dan, o günden beri yaptığı doğru çıkarılır. */
+function oweFall(s,m){if(byHand(s))return 0;const d=(s&&s.d)||0;if(d||!m||m.src==='mark')return d;return s&&s.d===0&&progOf(s)>=100?0:OWE-(m.c||0)}
+const oweStar=(s,m)=>m&&m.src==='mark'?m.d||(progOf(s)<100?OWE:0):0;
+const pctOf=(s,m)=>Math.min(progOf(s),100-10*Math.max(oweFall(s,m),oweStar(s,m)));
+function wInfo(w){const k=wkey(w),s=wst[k];if(!s)return{state:0,p:0,n:0,acc:0};const p=pctOf(s,miss[k]);return{state:p>=100?2:(s.n||p)?1:0,p,n:s.n||0,acc:p/100}}
 const isLearned=w=>wInfo(w).state===2;
 const learned=ws=>ws.filter(isLearned).length;
 const studied=ws=>ws.filter(w=>wInfo(w).state===1).length;
-function nudge(w,d){if(!w)return;const k=wkey(w);const s=wst[k]||{h:'',t:'',n:0};const before=isLearned(w);s.p=Math.max(0,Math.min(100,progOf(s)+d));delete s.pb;wst[k]=s;if(!before&&isLearned(w)&&!aw['L'+k]){aw['L'+k]=1;addPts(5);toast(`“${w.w}” artık öğrenildi! +5`)}}
-function record(w,type,ok){const k=wkey(w);const s=wst[k]||{h:'',t:'',n:0};const before=isLearned(w);const p0=progOf(s);const firstT=ok&&!s.t.includes(type[0]);const step=type==='syn'?10:20;
- s.h=(s.h+(ok?'1':'0')).slice(-8);s.n++;if(firstT)s.t+=type[0];s.p=Math.max(0,Math.min(100,p0+(ok?step:-step)));delete s.pb;wst[k]=s;
+/* ilerlemeyi u doğru kadar değiştirir (tam soru 1, eş anlam .5, seçilen şık .25; yanlışta eksi) ve kalan doğru sayısını günceller */
+function move(k,s,u){const m=miss[k],a=oweFall(s,m),b=oweStar(s,m);const pay=(d,top)=>d?Math.max(0,Math.min(top,d-u)):0;s.p=Math.max(0,Math.min(100,progOf(s)+20*u));delete s.pb;s.d=pay(a,OWE2);if(m&&m.src==='mark')m.d=pay(b,OWE);wst[k]=s}
+/* öğrenilen kelime Eksikler'de kalmaz (yıldızlılar elle çıkarılır); biten sayaç kayıttan silinir */
+function tidy(w){const k=wkey(w),s=wst[k],fell=()=>miss[k]&&miss[k].src!=='mark';if(fell()&&isLearned(w))delete miss[k];if(!s.d&&!fell())delete s.d}
+function nudge(w,d){if(!w)return;const k=wkey(w);const s=wst[k]||{h:'',t:'',n:0};const before=isLearned(w);move(k,s,d/20);tidy(w);if(!before&&isLearned(w)&&!aw['L'+k]){aw['L'+k]=1;addPts(5);toast(`“${w.w}” artık öğrenildi! +5`)}}
+function record(w,type,ok){const k=wkey(w);const s=wst[k]||{h:'',t:'',n:0};const before=isLearned(w);const firstT=ok&&!s.t.includes(type[0]);const u=type==='syn'?.5:1;
+ const again=oweFall(s,miss[k])>0||(s.h||'').includes('0');move(k,s,ok?u:-u);if(!ok)s.d=again?OWE2:OWE;
+ s.h=(s.h+(ok?'1':'0')).slice(-8);s.n++;if(firstT)s.t+=type[0];
  let p=0;if(ok&&!before)p=1;
  if(!ok){if(!miss[k])miss[k]={src:'test',c:0};else miss[k].c=0}
  else if(miss[k]&&miss[k].src!=='mark'){miss[k].c=(miss[k].c||0)+1;if(miss[k].c>=2)delete miss[k]}
+ tidy(w);
  if(!before&&isLearned(w)&&!aw['L'+k]){aw['L'+k]=1;p+=5;toast(`“${w.w}” artık öğrenildi! +5`)}
  addPts(p);badge();return p}
-function setLearned(w,on){const k=wkey(w);const s=wst[k]||{h:'',t:'',n:0};if(on){s.pb=progOf(s);s.p=100;aw['L'+k]=1}else{s.p=typeof s.pb==='number'?s.pb:80;delete s.pb}wst[k]=s;save();hdr()}
-function setMiss(w,on){const k=wkey(w);if(on)miss[k]={src:'mark',c:0};else delete miss[k];save();badge()}
+/* ✓ konunca yüzde ve kalan doğru saklanır, ✓ kalkınca aynen geri gelir */
+function setLearned(w,on){const k=wkey(w);const s=wst[k]||{h:'',t:'',n:0};const m=miss[k]&&miss[k].src==='mark'?miss[k]:null;if(on){if(!byHand(s))s.pb=progOf(s);s.p=100;aw['L'+k]=1;if(m){m.dp=m.d;m.d=0}}else{s.p=byHand(s)?s.pb:80;delete s.pb;if(m&&m.dp!==undefined){m.d=m.dp;delete m.dp}}wst[k]=s;save();hdr()}
+function setMiss(w,on){const k=wkey(w),s=wst[k],m=miss[k];if(on)miss[k]={src:'mark',c:0,d:OWE};else{if(s&&m&&m.src!=='mark'&&s.d===undefined&&!byHand(s))s.d=oweFall(s,m);delete miss[k]}save();badge();hdr()}
 const missWords=()=>Object.keys(miss).map(k=>INDEX[k]).filter(Boolean);
 function badge(){const n=missWords().length;$('missBadge').textContent=n;$('missBadge').hidden=!n}
 
@@ -694,21 +708,24 @@ $('toWords').onclick=()=>go('words');
 /* --- kelime listesi --- */
 const wcls=x=>{const s=wInfo(x).state;return s===2?' known':s===1?' lrn':''};
 const row=x=>{const i=wInfo(x),pc=Math.round(i.p);return `<div class="w wp${wcls(x)}" style="--pv:${pc/100}"><button class="say2" data-k="${esc(KEY(x))}"><b>${esc(x.w)}</b><span>${esc(x.t)}</span></button><span class="pc">%${pc}</span><button class="lrb" data-lr="${esc(KEY(x))}" aria-pressed="${i.state===2}" aria-label="Öğrendim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button><button class="star" data-st="${esc(KEY(x))}" aria-pressed="${!!miss[KEY(x)]}" aria-label="Eksiklere ekle">${IC.star}</button></div>`};
-DRAW.words=()=>{const ws=pool.words;$('wTitle').textContent=pool.title;$('wSub').textContent=ws.length+' kelime · '+learned(ws)+' öğrenildi';$('toCards').disabled=!ws.length;
+const starRow=b=>{const w=INDEX[b.dataset.st];setMiss(w,!miss[b.dataset.st]);b.closest('.w').outerHTML=row(w)};
+DRAW.words=()=>{const ws=pool.words;$('wTitle').textContent=pool.title;$('wSub').textContent=pool.box?pool.box+' · '+ws.length+' kelime':ws.length+' kelime · '+learned(ws)+' öğrenildi';$('toCards').disabled=!ws.length;
+ if(pool.box){$('wList').innerHTML=byGroup(ws).flatMap(x=>x.gs).map(x=>(pool.heads?`<div class="gl">${esc(x.g.name)}</div>`:'')+`<div class="sec card">${x.ws.map(row).join('')}</div>`).join('');return}
  if(pool.flat){$('wList').innerHTML=ws.length?`<div class="sec card">${ws.map(row).join('')}</div>`:'<div class="empty">Liste boş.</div>';return}
  $('wList').innerHTML=pool.gs.map(g=>(pool.gs.length>1?`<div class="gl">${esc(g.name)}</div>`:'')+g.secs.map(s=>`<div class="sec card"><h3>${esc(s.h)}</h3>${s.items.map(x=>x.sub?`<h4>${esc(x.sub)}</h4>`:row(x)).join('')}</div>`).join('')).join('')};
-$('wList').addEventListener('click',e=>{const lr=e.target.closest('[data-lr]');if(lr){const w=INDEX[lr.dataset.lr];const on=!isLearned(w);setLearned(w,on);DRAW.words();toast(on?'Öğrenildi olarak işaretlendi':'Öğrenildi işareti kaldırıldı');return}const s=e.target.closest('[data-st]');if(s){const w=INDEX[s.dataset.st];const on=!miss[s.dataset.st];setMiss(w,on);s.setAttribute('aria-pressed',on);return}const k=e.target.closest('[data-k]');if(k)say(INDEX[k.dataset.k].w)});
+$('wList').addEventListener('click',e=>{const lr=e.target.closest('[data-lr]');if(lr){const w=INDEX[lr.dataset.lr];const on=!isLearned(w);setLearned(w,on);DRAW.words();toast(on?'Öğrenildi olarak işaretlendi':'Öğrenildi işareti kaldırıldı');return}const s=e.target.closest('[data-st]');if(s){starRow(s);return}const k=e.target.closest('[data-k]');if(k)say(INDEX[k.dataset.k].w)});
 $('toCards').onclick=()=>go('cards');
 
 /* --- kartlar --- */
 let deck=[],di=0;
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 DRAW.cards=()=>{$('cTitle').textContent=pool.title;const cw=pool.learnedOnly?pool.words.slice():pool.words.filter(w=>!isLearned(w));if(!cw.length){toast(pool.words.length?'Bu listedeki kelimelerin hepsini öğrendin. Tekrar → Öğrendiklerim\'den çalışabilirsin.':'Liste boş.');back();return}deck=pool.ordered?cw:shuffle(cw).sort((a,b)=>wInfo(a).state-wInfo(b).state);di=0;showCard()};
-function showCard(){if(!deck.length){back();return}const w=deck[di];$('fc').classList.remove('flip');setTimeout(()=>{$('fW').textContent=w.w;$('fT').textContent=w.t;$('fC').textContent=w.g.name+' · '+w.h;const i=wInfo(w);$('fM').textContent=i.state===2?'Öğrenildi':i.state===1?'Öğreniliyor · %'+Math.round(i.acc*100):'Yeni';$('cStar').setAttribute('aria-pressed',!!miss[KEY(w)])},160);$('cPrev').disabled=di===0;$('cNum').textContent=(di+1)+' / '+deck.length;$('cPos').textContent='Kart '+(di+1)+' / '+deck.length}
+function cardSt(w){const i=wInfo(w);$('fM').textContent=i.state===2?'Öğrenildi':i.state===1?'Öğreniliyor · %'+Math.round(i.p):'Yeni';$('cStar').setAttribute('aria-pressed',!!miss[KEY(w)])}
+function showCard(){if(!deck.length){back();return}const w=deck[di];$('fc').classList.remove('flip');setTimeout(()=>{$('fW').textContent=w.w;$('fT').textContent=w.t;$('fC').textContent=w.g.name+' · '+w.h;cardSt(w)},160);$('cPrev').disabled=di===0;$('cNum').textContent=(di+1)+' / '+deck.length;$('cPos').textContent='Kart '+(di+1)+' / '+deck.length}
 $('fc').addEventListener('click',e=>{if(e.target.closest('.fbtn'))return;$('fc').classList.toggle('flip')});
 $('fc').addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();$('fc').classList.toggle('flip')}});
 $('sayW').addEventListener('click',e=>{e.stopPropagation();say(deck[di].w)});
-$('cStar').addEventListener('click',e=>{e.stopPropagation();const w=deck[di];const on=!miss[KEY(w)];setMiss(w,on);$('cStar').setAttribute('aria-pressed',on)});
+$('cStar').addEventListener('click',e=>{e.stopPropagation();const w=deck[di];setMiss(w,!miss[KEY(w)]);cardSt(w)});
 $('cNext').onclick=()=>{const k='C'+dayKey(new Date());aw[k]=(aw[k]||0)+1;if(aw[k]%10===0&&aw[k]<=100)addPts(1);else save();di=(di+1)%deck.length;showCard()};
 $('cPrev').onclick=()=>{if(di>0){di--;showCard()}};
 
@@ -835,11 +852,15 @@ $('mgBody').addEventListener('click',e=>{const r=e.target.closest('[data-rm]');i
 const revWords=()=>uniqW(studiedWords()).filter(w=>!isLearned(w));const lrnWords=()=>uniqW(allWords().filter(isLearned));
 const revOf=gk=>revWords().filter(w=>w.g&&w.g.key===gk);const lrnOf=gk=>lrnWords().filter(w=>w.g&&w.g.key===gk);
 const rstat=ws=>{const m=ws.filter(w=>miss[KEY(w)]).length,l=ws.filter(isLearned).length;return{m,l,s:Math.max(ws.length-m-l,0)}};
-const revBtns=(ws,lc)=>{const t=rstat(ws);if(lc!=null)t.l=lc;return `<div class="stats3"><div class="st card m"><b>${t.m}</b><span>eksik</span></div><div class="st card l"><b>${t.s}</b><span>öğreniliyor</span></div><div class="st card o"><b>${t.l}</b><span>öğrenildi</span></div></div>
+/* sayı kutuları: dokununca o kelimelerin listesi açılır */
+const BOX={m:['eksik','m','Eksik'],s:['öğreniliyor','l','Öğreniliyor'],l:['öğrenildi','o','Öğrenildi']};
+const boxBtn=(x,n)=>`<button class="st card ${BOX[x][1]}" data-box="${x}" ${n?`aria-label="${n} kelime ${BOX[x][0]}, listeyi aç"`:'disabled'}><b>${n}</b><span>${BOX[x][0]}${n?IC.go:''}</span></button>`;
+function openBox(x,src,ws,lw,heads){const L=x==='l'?lw:ws.filter(w=>!miss[KEY(w)]===(x==='s'));if(!L.length)return;pool={title:BOX[x][2],words:L.map(w=>INDEX[KEY(w)]),cols:null,flat:1,box:src,heads,learnedOnly:x==='l'?1:0};go('words')}
+const revBtns=(ws,lc)=>{const t=rstat(ws);if(lc!=null)t.l=lc;return `<div class="stats3">${boxBtn('m',t.m)}${boxBtn('s',t.s)}${boxBtn('l',t.l)}</div>
  <button class="tile card" data-rv="test" style="background:var(--acc);border-color:var(--acc);color:var(--acc-ink)"><span class="ic" style="background:rgba(255,255,255,.35);color:inherit">${IC.mix}</span><span><h3>Tekrar testi</h3><small style="color:inherit;opacity:.8">20 soru · eksiklerin ağırlıklı</small></span><span class="go" style="color:inherit">${IC.go}</span></button>
  <button class="tile card" data-rv="cards"><span class="ic">${IC.cards}</span><span><h3>Tekrar kartları</h3><small>30 kart · aynı ağırlıkla seçilir</small></span><span class="go">${IC.go}</span></button>`};
 function revGo(kind,title,getW,lo){if(kind==='test'){pool={title,get words(){return getW()},cols:[],learnedOnly:lo?1:0};testType='rev';go('test')}else{const pk=weightedPick(getW(),30);pool={title:title+' kartları',get words(){return pk},ordered:1,flat:1,learnedOnly:lo?1:0};go('cards')}}
-const lrnBtns=n=>`<div class="tip" style="margin-top:0">${n} öğrenilmiş kelime. Burada yanlış yaptığın kelime öğrenildi durumundan çıkar ve yeniden normal çalışmalara döner.</div><button class="tile card" data-rv="test" style="background:var(--ok);border-color:var(--ok);color:#fff"><span class="ic" style="background:rgba(255,255,255,.25);color:inherit">${IC.mix}</span><span><h3>Öğrendiklerimden test</h3><small style="color:inherit;opacity:.85">20 soru · karışık soru türleri</small></span><span class="go" style="color:inherit">${IC.go}</span></button><button class="tile card" data-rv="cards"><span class="ic">${IC.cards}</span><span><h3>Öğrendiklerim kartları</h3><small>30 kart</small></span><span class="go">${IC.go}</span></button>`;
+const lrnBtns=n=>`<div class="tip" style="margin-top:0">${n} öğrenilmiş kelime. Burada yanlış yaptığın kelime öğrenildi durumundan çıkar ve Eksikler'e düşer.</div><button class="tile card" data-rv="test" style="background:var(--ok);border-color:var(--ok);color:#fff"><span class="ic" style="background:rgba(255,255,255,.25);color:inherit">${IC.mix}</span><span><h3>Öğrendiklerimden test</h3><small style="color:inherit;opacity:.85">20 soru · karışık soru türleri</small></span><span class="go" style="color:inherit">${IC.go}</span></button><button class="tile card" data-rv="cards"><span class="ic">${IC.cards}</span><span><h3>Öğrendiklerim kartları</h3><small>30 kart</small></span><span class="go">${IC.go}</span></button>`;
 DRAW.review=()=>{const ws=revWords(),lw=lrnWords();
  if(!ws.length&&!lw.length){$('revBody').innerHTML='<div class="empty">Henüz tekrar edilecek kelime yok. Kelimeler bölümünde bir grubun testlerini çözdükçe kelimeler buraya gelir.</div>';return}
  $('revBody').innerHTML=(ws.length?`<button class="tile card" data-rgen="1" style="background:var(--acc);border-color:var(--acc);color:var(--acc-ink)"><span class="ic" style="background:rgba(255,255,255,.35);color:inherit">${IC.mix}</span><span><h3>Genel</h3><small style="color:inherit;opacity:.8">Tüm başlıklar · ${ws.length} kelime · tekrar testi ve kartları</small></span><span class="go" style="color:inherit">${IC.go}</span></button>`:'')
@@ -848,7 +869,7 @@ DRAW.review=()=>{const ws=revWords(),lw=lrnWords();
 $('revBody').addEventListener('click',e=>{if(e.target.closest('[data-rgen]')){go('revgen');return}if(e.target.closest('[data-lrn]')){go('lrn');return}const b=e.target.closest('[data-rc]');if(b){revC=b.dataset.rc;go('revc')}});
 DRAW.revg=()=>{const g=GBYKEY()[revG];if(!g)return back();const ws=revOf(revG);$('rvTitle').textContent=g.name;$('rvSub').textContent=ws.length+' çalışılan kelime';
  $('rvBody').innerHTML=ws.length?revBtns(ws,lrnOf(revG).length):'<div class="empty">Bu başlıkta tekrar edilecek kelime yok.</div>'};
-$('rvBody').addEventListener('click',e=>{const r=e.target.closest('[data-rv]');if(!r)return;const gk=revG,g=GBYKEY()[gk];revGo(r.dataset.rv,g.name+' · tekrar',()=>revOf(gk))});
+$('rvBody').addEventListener('click',e=>{const x=e.target.closest('[data-box]');if(x){openBox(x.dataset.box,GBYKEY()[revG].name,revOf(revG),lrnOf(revG));return}const r=e.target.closest('[data-rv]');if(!r)return;const gk=revG,g=GBYKEY()[gk];revGo(r.dataset.rv,g.name+' · tekrar',()=>revOf(gk))});
 
 
 /* --- kategori ara sayfaları (Eksikler/Tekrar → Adjective → Adjective-1) --- */
@@ -868,7 +889,7 @@ DRAW.revc=()=>{const c=catOf(revC);if(!c)return back();const L=byGroup(revWords(
  $('rcBody').innerHTML=L.gs.map(x=>{const t=rstat(x.ws);return `<button class="tile card gt" data-rg="${x.g.key}"><span class="ic gn">${x.g.n}</span><span><h3>${esc(x.g.name)}</h3><small>${x.ws.length} kelime · ${t.m} eksik</small></span><span class="go">${IC.go}</span></button>`}).join('')};
 $('rcBody').addEventListener('click',e=>{const b=e.target.closest('[data-rg]');if(b){revG=b.dataset.rg;go('revg')}});
 DRAW.revgen=()=>{const ws=revWords();$('rgnTitle').textContent='Genel';$('rgnSub').textContent='Tüm başlıklardan '+ws.length+' kelime';$('rgnBody').innerHTML=ws.length?revBtns(ws,lrnWords().length):'<div class="empty">Henüz tekrar edilecek kelime yok.</div>'};
-$('rgnBody').addEventListener('click',e=>{const r=e.target.closest('[data-rv]');if(r)revGo(r.dataset.rv,'Tekrar',revWords)});
+$('rgnBody').addEventListener('click',e=>{const x=e.target.closest('[data-box]');if(x){openBox(x.dataset.box,'Tüm başlıklar',revWords(),lrnWords(),1);return}const r=e.target.closest('[data-rv]');if(r)revGo(r.dataset.rv,'Tekrar',revWords)});
 
 /* --- Öğrendiklerim (yalnız buradan tekrar) --- */
 let lrnC=null,lrnG=null;
@@ -886,7 +907,7 @@ DRAW.lrng=()=>{const g=GBYKEY()[lrnG];if(!g)return back();const ws=lrnOf(lrnG);$
  $('lgBody').innerHTML=ws.length?lrnBtns(ws.length)+`<div class="lbl">LİSTE</div><div class="card sec">${ws.map(row).join('')}</div>`:'<div class="empty">Bu başlıkta öğrenilmiş kelime kalmadı.</div>'};
 $('lgBody').addEventListener('click',e=>{const r=e.target.closest('[data-rv]');if(r){const gk=lrnG,g=GBYKEY()[gk];revGo(r.dataset.rv,g.name+' · öğrendiklerim',()=>lrnOf(gk),1);return}
  const lr=e.target.closest('[data-lr]');if(lr){const w=INDEX[lr.dataset.lr];const on=!isLearned(w);setLearned(w,on);DRAW.lrng();toast(on?'Öğrenildi olarak işaretlendi':'Öğrenildi işareti kaldırıldı');return}
- const st=e.target.closest('[data-st]');if(st){const w=INDEX[st.dataset.st];const on=!miss[st.dataset.st];setMiss(w,on);st.setAttribute('aria-pressed',on);return}const k=e.target.closest('[data-k]');if(k)say(INDEX[k.dataset.k].w)});
+ const st=e.target.closest('[data-st]');if(st){starRow(st);return}const k=e.target.closest('[data-k]');if(k)say(INDEX[k.dataset.k].w)});
 /* --- Okuma --- */
 const RD={adj:{r:window.READS||[],e:window.EXT||[],m:window.MIXREADS||[],p:'mix'},verb:{r:window.VREADS||[],e:window.VEXT||[],m:window.VMIXREADS||[],p:'vmix'},pp:{r:window.PPREADS||[],e:window.PPEXT||[],m:window.PPMIX||[],p:'ppmix'},prep:{r:window.PREPREADS||[],e:window.PREPEXT||[],m:window.PREPMIX||[],p:'prepmix'},pv:{r:window.PVREADS||[],e:window.PVEXT||[],m:window.PVMIX||[],p:'pvmix'},adv:{r:window.ADVREADS||[],e:window.ADVEXT||[],m:window.ADVMIX||[],p:'advmix'}};
 function groupReads(g){const d=RD[g.cat.id]||{r:[],e:[]};return (d.r[g.n-1]||[]).map((r,i)=>({id:g.key+'-'+i,g,gs:[g],i,n:5,title:r[0],text:r[1]+((d.e[g.n-1]||[])[i]?'\n\n'+d.e[g.n-1][i]:'')}))}
@@ -1018,7 +1039,7 @@ $('quiz').addEventListener('click',e=>{const w=e.target.closest('.t');if(!w||w.c
 function openLv(){const i=lvIndex(score),nx=LEVELS[i+1];
  $('lvNow').innerHTML=`<p class="sub" style="margin:0">Puanın <b>${Math.floor(score).toLocaleString('tr-TR')}</b> · seviyen <b>${esc(LEVELS[i][1])}</b></p>${nx?`<div class="nxt"><i style="width:${(score-LEVELS[i][0])/(nx[0]-LEVELS[i][0])*100}%"></i></div><p class="sub" style="margin:0 0 10px">Sonraki seviye <b>${esc(nx[1])}</b> için ${Math.ceil(nx[0]-score)} puan kaldı.</p>`:'<p class="sub">En üst seviyedesin!</p>'}`;
  $('lvList').innerHTML=LEVELS.map((l,j)=>`<div class="lvl${j===i?' cur':j<i?' done':''}"><span class="n">${j+1}</span><b>${esc(l[1])}</b><small>${l[0].toLocaleString('tr-TR')}${LEVELS[j+1]?' – '+(LEVELS[j+1][0]-1).toLocaleString('tr-TR'):'+'} puan</small></div>`).join('');
- $('rules').innerHTML='<b>Puan nasıl kazanılır?</b><br>Kelime testlerinde her doğru cevap 1 puan (öğrenilmiş kelimede puan yok) · Bir kelime öğrenildi sayılınca +5 · Okuma metnini bitirince her 30 kelime için 1 puan (en az 3) · Sorular bölümünde her sorunun ilk doğru cevabı 3 puan · Kart çalışmasında her 10 kart 1 puan (günde en fazla 10) · Çalıştığın her gün +3. Puanlar hep tam sayıdır.<br><b>Kelime ne zaman öğrenilir?</b><br>Her kelimenin bir ilerleme yüzdesi var: anlam ve collocation sorusunda doğru cevap %20 ekler, yanlış %20 düşürür. Eş anlam sorusunda etki daha küçüktür: doğru %10 ekler, yanlış %10 düşürür; ayrıca doğru seçtiğin şık kelimesine %5 eklenir, yanlış seçtiğin şık kelimesinden %5 düşer. %100 olunca, yani hatasız 5 doğru cevapla, kelime öğrenilmiş sayılır. Kelime listesinde ✓ işaretiyle kendin de öğrendim diyebilirsin.<br>Puanlar etkinliğe bağlı olduğu için yeni kelimeler, metinler ve sorular eklendikçe kazanılabilecek puan da kendiliğinden artar; seviye sınırları sabit kalır, kimse puan kaybetmez.';
+ $('rules').innerHTML='<b>Puan nasıl kazanılır?</b><br>Kelime testlerinde her doğru cevap 1 puan (öğrenilmiş kelimede puan yok) · Bir kelime öğrenildi sayılınca +5 · Okuma metnini bitirince her 30 kelime için 1 puan (en az 3) · Sorular bölümünde her sorunun ilk doğru cevabı 3 puan · Kart çalışmasında her 10 kart 1 puan (günde en fazla 10) · Çalıştığın her gün +3. Puanlar hep tam sayıdır.<br><b>Kelime ne zaman öğrenilir?</b><br>Her kelimenin bir ilerleme yüzdesi var: anlam ve collocation sorusunda doğru cevap %20 ekler, yanlış %20 düşürür. Eş anlam sorusunda etki daha küçüktür: doğru %10 ekler, yanlış %10 düşürür; ayrıca doğru seçtiğin şık kelimesine %5 eklenir, yanlış seçtiğin şık kelimesinden %5 düşer. %100 olunca, yani hatasız 5 doğru cevapla, kelime öğrenilmiş sayılır. Eksikler daha çok çalışma ister: yanlış yaptığın ya da yıldızladığın kelime en fazla %40\'tan başlar ve öğrenilmesi için 6 doğru gerekir; aynı kelimede yeniden yanlış yaparsan 7 doğru gerekir. Kelime listesinde ✓ işaretiyle kendin de öğrendim diyebilirsin.<br>Puanlar etkinliğe bağlı olduğu için yeni kelimeler, metinler ve sorular eklendikçe kazanılabilecek puan da kendiliğinden artar; seviye sınırları sabit kalır, kimse puan kaybetmez.';
  $('lvModal').hidden=false}
 $('lvClose').onclick=()=>$('lvModal').hidden=true;
 $('lvModal').addEventListener('click',e=>{if(e.target===$('lvModal'))$('lvModal').hidden=true});
@@ -1063,10 +1084,10 @@ function helpify(id,nodes,extra){const v=$('v-'+id);if(!v)return;const hd=v.quer
 document.addEventListener('click',e=>{if(!e.target.closest('.hbub')&&!e.target.closest('.qhelp'))closeHelp()});
 const plainSub=id=>[...($('v-'+id)?.querySelectorAll(':scope>p.sub:not([id])')||[])];
 ['home','ranges','oku','okuadj','okurng','qs','rpacks'].forEach(id=>helpify(id,plainSub(id)));
-helpify('review',plainSub('review'),'Öğrenildi durumuna gelen kelimeler testlerde, kartlarda ve buradaki tekrarlarda artık gelmez; onları Öğrendiklerim bölümünden çalışırsın.<br><br>Her kelimenin öğrenme ilerlemesi var. Anlam ve collocation sorusunda doğru cevap %20 ekler, yanlış %20 düşürür; eş anlam sorusunda etki %10\'dur. %100 olunca, yani hatasız 5 doğruyla, kelime öğrenilmiş sayılır. Yanlış yaptıkların Eksikler\'e düşer.');
-helpify('miss',plainSub('miss'),'Yanlış yaptığın kelimeler başlıklarına göre ayrılır; bir başlıkta ilk yanlışını yaptığında o başlık burada açılır. Testte yanlış yaptığın bir kelime, art arda 2 kez doğru bildiğinde buradan kendiliğinden çıkar. Yıldızla eklediklerin ✕ ile çıkarana kadar kalır.');
-helpify('words',[document.querySelector('#v-words .legend')],'Kelimeye dokununca okunuşunu dinlersin. <b>✓</b> ile öğrendim olarak işaretlersin (kaldırınca önceki yüzdesine döner), <b>★</b> ile eksiklere eklersin.<br><br>Kelimenin altındaki ince çubuk ve sağdaki yüzde öğrenme ilerlemesini gösterir: sarı öğreniliyor, yeşil öğrenildi.');
-helpify('qcats',[$('qcSub')]);helpify('missg',[],'Bu başlıkta testlerde yanlış yaptığın ve yıldızladığın kelimeler. Art arda 2 kez doğru bildiğin kelime buradan kendiliğinden çıkar; ✕ ile elle çıkarabilirsin.');helpify('lrn',[],'Öğrendim durumuna gelen kelimeler testlerde ve kartlarda artık sorulmaz; yalnız burada tekrar edilir. Burada yanlış yaptığın kelime öğrenildi durumundan çıkar ve yeniden normal çalışmalara döner.');helpify('revgen',[],'Çalıştığın bütün başlıklardaki kelimelerden karışık tekrar. Eksiklerin sık, öğrendiklerin seyrek gelir.');helpify('revc',[],'Bu kategoride çalışmaya başladığın başlıklar. Bir başlığa girip yalnız onun kelimelerini tekrar edebilirsin.');helpify('missc',[],'Bu kategoride eksiğin olan başlıklar. Eksiği kalmayan başlık kendiliğinden kalkar.');helpify('revg',[],'Bu başlıkta çalıştığın kelimelerden tekrar. Eksiklerin sık, öğrendiklerin seyrek gelir.');helpify('qtests',[$('qlSub')]);
+helpify('review',plainSub('review'),'Öğrenildi durumuna gelen kelimeler testlerde, kartlarda ve buradaki tekrarlarda artık gelmez; onları Öğrendiklerim bölümünden çalışırsın.<br><br>Her kelimenin öğrenme ilerlemesi var. Anlam ve collocation sorusunda doğru cevap %20 ekler, yanlış %20 düşürür; eş anlam sorusunda etki %10\'dur. %100 olunca, yani hatasız 5 doğruyla, kelime öğrenilmiş sayılır. Yanlış yaptıkların Eksikler\'e düşer; onların öğrenilmesi için 6 doğru, aynı kelimede yeniden yanlış yaparsan 7 doğru gerekir.');
+helpify('miss',plainSub('miss'),'Yanlış yaptığın kelimeler başlıklarına göre ayrılır; bir başlıkta ilk yanlışını yaptığında o başlık burada açılır. Testte yanlış yaptığın bir kelime, art arda 2 kez doğru bildiğinde buradan kendiliğinden çıkar. Yıldızla eklediklerin ✕ ile çıkarana kadar kalır.<br><br>Eksik kelimeler daha çok çalışma ister. Normalde 5 doğruyla öğrenilen kelime, eksiğe düşünce 6 doğru ister; aynı kelimede yeniden yanlış yaparsan 7 doğru gerekir. Kelime buradan çıktıktan sonra kalan doğruları Tekrar\'da ya da kendi başlığında tamamlarsın.');
+helpify('words',[document.querySelector('#v-words .legend')],'Kelimeye dokununca okunuşunu dinlersin. <b>✓</b> ile öğrendim olarak işaretlersin (kaldırınca önceki yüzdesine döner), <b>★</b> ile eksiklere eklersin. Eksiğe giren kelime en fazla %40\'tan başlar, çünkü öğrenilmesi için 6 doğru gerekir; yıldızı kaldırınca önceki yüzdesine döner.<br><br>Kelimenin altındaki ince çubuk ve sağdaki yüzde öğrenme ilerlemesini gösterir: sarı öğreniliyor, yeşil öğrenildi.');
+helpify('qcats',[$('qcSub')]);helpify('missg',[],'Bu başlıkta testlerde yanlış yaptığın ve yıldızladığın kelimeler. Art arda 2 kez doğru bildiğin kelime buradan kendiliğinden çıkar; ✕ ile elle çıkarabilirsin. Öğrenildi sayılması için ise 6 doğru, aynı kelimede yeniden yanlış yaparsan 7 doğru gerekir.');helpify('lrn',[],'Öğrendim durumuna gelen kelimeler testlerde ve kartlarda artık sorulmaz; yalnız burada tekrar edilir. Burada yanlış yaptığın kelime öğrenildi durumundan çıkar, Eksikler\'e düşer ve yeniden öğrenilmesi için 6 doğru gerekir.');helpify('revgen',[],'Çalıştığın bütün başlıklardaki kelimelerden karışık tekrar. Eksiklerin sık, öğrendiklerin seyrek gelir. Sayı kutularına dokununca o kelimelerin listesi açılır.');helpify('revc',[],'Bu kategoride çalışmaya başladığın başlıklar. Bir başlığa girip yalnız onun kelimelerini tekrar edebilirsin.');helpify('missc',[],'Bu kategoride eksiğin olan başlıklar. Eksiği kalmayan başlık kendiliğinden kalkar.');helpify('revg',[],'Bu başlıkta çalıştığın kelimelerden tekrar. Eksiklerin sık, öğrendiklerin seyrek gelir. Sayı kutularına dokununca o kelimelerin listesi açılır.');helpify('qtests',[$('qlSub')]);
 
 /* ================= rumuz emojisi, seviye süsleri, ilk 3 ================= */
 const EMOJIS=['🦊','🐸','🐼','🦉','🐙','🦄','🐧','🐢','🦖','🐒','🐱','🐶','🦁','🐯','🐨','🐻','🐷','🐮','🐔','🦆','🦥','🦦','🐝','🦋','🐳','🦈','🐊','🦩','🦔','🐌','🦀','🐞','🍕','🌮','🥑','🍉','🍩','☕','🧋','🌶️','🧀','🥨','🎩','🕶️','👽','🤖','👻','💀','🤠','🥸','🤓','😎','🧐','🤪','🥳','😈','🧙','🥷','🦸','🧛','🧜','🚀','🎸','🎯','🧠','💡','🔥','⚡','🌈','🍀','🎲','🏆','📚','✏️'];
@@ -1163,9 +1184,9 @@ async function refreshPending(){if(!isAdmin())return;try{const us=await Backend.
 $('acChip').onclick=()=>{if(cur()!=='account')go('account')};
 
 /* ================= hesabım ================= */
-const learnedIn=o=>Object.values(o||{}).filter(s=>progOf(s)>=100).length;
+const learnedIn=(o,ms)=>Object.entries(o||{}).filter(([k,s])=>pctOf(s,(ms||{})[k])>=100).length;
 DRAW.account=()=>{const p=PROFILE||{};const adm=isAdmin();
- $('acBody').innerHTML=`<div class="card">${[['Ad Soyad',(p.ad||'')+' '+(p.soyad||'')],['Rumuz',{h:nickHTML(nick,score,myEmoji,ME&&ME.uid)}],['Giriş adı',ME?ME.login:''],['Üyelik tarihi',fmtDate(p.createdAt)],['Hesap türü',adm?'Yönetici':'Üye'],['Puan',Math.floor(score).toLocaleString('tr-TR')],['Seviye',lvName(score)],['Öğrenilen kelime',learnedIn(wst)],['Okunan metin',Object.keys(readDone).length],['Doğru çözülen soru',Object.keys(qdone).length]].map(([k,v])=>`<div class="kv"><span>${k}</span><b>${v&&v.h?v.h:esc(String(v).trim()||'—')}</b></div>`).join('')}</div>
+ $('acBody').innerHTML=`<div class="card">${[['Ad Soyad',(p.ad||'')+' '+(p.soyad||'')],['Rumuz',{h:nickHTML(nick,score,myEmoji,ME&&ME.uid)}],['Giriş adı',ME?ME.login:''],['Üyelik tarihi',fmtDate(p.createdAt)],['Hesap türü',adm?'Yönetici':'Üye'],['Puan',Math.floor(score).toLocaleString('tr-TR')],['Seviye',lvName(score)],['Öğrenilen kelime',learnedIn(wst,miss)],['Okunan metin',Object.keys(readDone).length],['Doğru çözülen soru',Object.keys(qdone).length]].map(([k,v])=>`<div class="kv"><span>${k}</span><b>${v&&v.h?v.h:esc(String(v).trim()||'—')}</b></div>`).join('')}</div>
  ${adm?`<button class="tile card" id="toAdmin" style="margin-top:14px;background:var(--pri);border-color:var(--pri);color:var(--pri-ink)"><span class="ic" style="background:rgba(255,255,255,.2);color:inherit">${IC.layers}</span><span><h3>Yönetim paneli</h3><small style="color:inherit;opacity:.85" id="adSub">Üyeler ve onaylar</small></span><span class="go" style="color:inherit">${IC.go}</span></button>`:''}
  <div class="acts"><button class="btn ghost" id="acNick">Rumuzu değiştir</button>${FEAT.emoji?'<button class="btn ghost" id="acEmo">'+(myEmoji?esc(myEmoji)+' Emojimi değiştir':'🙂 Emoji seç')+'</button>':''}<button class="btn ghost" id="acReset">Çalışmalarımı sıfırla</button><button class="btn ghost" id="acOut">Çıkış yap</button><button class="btn ghost danger" id="acClose">Hesabımı kapat</button></div>
  <div class="card kv" style="margin-top:14px;padding:12px 14px;display:flex;align-items:center;gap:10px"><span>Uygulama sürümü<br><b style="font-size:14px">${esc(window.APP_VERSION||'')}</b></span><button class="btn ghost" id="acUpd" style="margin-left:auto;min-height:42px;padding:0 14px;font-size:14px">Güncellemeyi denetle</button></div>
@@ -1200,7 +1221,7 @@ $('adBody').addEventListener('click',async e=>{const tg=e.target.closest('[data-
 DRAW.admuser=async()=>{const u=adUsers.find(x=>x.id===adSel);if(!u){back();return}$('auTitle').textContent=u.rumuz||u.login;$('auBody').innerHTML='<div class="empty">Yükleniyor…</div>';
  let pr=null;try{pr=await Backend.get('progress/'+u.id)}catch(e){}let o={};try{o=pr&&pr.blob?JSON.parse(pr.blob):{}}catch(e){}
  const sc=Number((adScores[u.id]||{}).score)||Math.floor(Number(o.score)||0);const self=ME&&u.id===ME.uid;const days=(o.st&&o.st.days)||[];
- $('auBody').innerHTML=`<div class="card">${[['Ad Soyad',(u.ad||'')+' '+(u.soyad||'')],['Rumuz',u.rumuz],['Giriş adı',u.login],['Durum',u.role==='admin'?'Yönetici':sttLabel[u.status]||u.status],['Kayıt tarihi',fmtDate(u.createdAt)],['Son çalışma',pr&&pr.at?new Date(pr.at).toLocaleString('tr-TR'):'—'],['Puan',sc.toLocaleString('tr-TR')],['Seviye',lvName(sc)],['Öğrenilen kelime',learnedIn(o.wst)],['Çalışılan kelime',Object.keys(o.wst||{}).length],['Eksik kelime',Object.keys(o.miss||{}).length],['Okunan metin',Object.keys(o.read||{}).length],['Doğru çözülen soru',Object.keys(o.qdone||{}).length],['Çalışılan gün',days.length]].map(([k,v])=>`<div class="kv"><span>${k}</span><b>${v&&v.h?v.h:esc(String(v).trim()||'—')}</b></div>`).join('')}</div>
+ $('auBody').innerHTML=`<div class="card">${[['Ad Soyad',(u.ad||'')+' '+(u.soyad||'')],['Rumuz',u.rumuz],['Giriş adı',u.login],['Durum',u.role==='admin'?'Yönetici':sttLabel[u.status]||u.status],['Kayıt tarihi',fmtDate(u.createdAt)],['Son çalışma',pr&&pr.at?new Date(pr.at).toLocaleString('tr-TR'):'—'],['Puan',sc.toLocaleString('tr-TR')],['Seviye',lvName(sc)],['Öğrenilen kelime',learnedIn(o.wst,o.miss)],['Çalışılan kelime',Object.keys(o.wst||{}).length],['Eksik kelime',Object.keys(o.miss||{}).length],['Okunan metin',Object.keys(o.read||{}).length],['Doğru çözülen soru',Object.keys(o.qdone||{}).length],['Çalışılan gün',days.length]].map(([k,v])=>`<div class="kv"><span>${k}</span><b>${v&&v.h?v.h:esc(String(v).trim()||'—')}</b></div>`).join('')}</div>
  <div class="acts">${u.status!=='active'?'<button class="btn" id="auApprove">Üyeliği onayla</button>':''}${!self&&u.status==='active'?'<button class="btn ghost" id="auSuspend">Üyeliği askıya al (girişi kapat)</button>':''}<button class="btn ghost" id="auReset">Çalışmalarını sıfırla</button>${self?'':'<button class="btn ghost danger" id="auDel">Üyeliği sil</button>'}</div>
  <p class="sub" style="margin-top:12px">Şifreler güvenlik gereği kimse tarafından görülemez. Şifresini unutan üyenin üyeliğini silip yeniden kaydolmasını isteyebilirsin.</p>`;
  if($('auApprove'))$('auApprove').onclick=async()=>{await adSetStatus(u.id,'active');await adLoad();DRAW.admuser()};
@@ -1216,6 +1237,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261223o';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261224a';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
