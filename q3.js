@@ -92,7 +92,7 @@ noun:[
 {q:'The government has not yet decided ---- to raise taxes or cut spending.',o:['whether','that','if','which','what'],a:0,e:'whether + to V1 (if ile olmaz).'},
 {q:"---- the world's population continues to grow is a major concern for food security.",o:['That','What','Which','Who','If'],a:0,e:'Tam cümle özne: That.'},
 {q:'Historians disagree about ---- the ancient civilisation collapsed so suddenly.',o:['why','that','which','whom','if'],a:0,e:'Edattan sonra neden: why.'},
-{q:'It is essential that every citizen ---- access to clean drinking water.',o:['have','has','had','will have','having'],a:0,e:'It is essential that + yalın fiil (subjunctive).'},
+{q:'It is essential that every citizen ---- access to clean drinking water.',o:['have','to have','had','will have','having'],a:0,e:'It is essential that + yalın fiil (subjunctive).'},
 {q:'The question of ---- should pay for environmental damage remains controversial.',o:['who','whom','whose','which','that'],a:0,e:'Özne konumunda kişi: who.'},
 {q:'---- surprised the researchers most was the speed of the recovery.',o:['What','That','Which','It','Whether'],a:0,e:'What ... was ...'},
 {q:'Experts warn ---- unless action is taken, many coral reefs will disappear.',o:['that','what','whether','which','how'],a:0,e:'warn that ...'}],
