@@ -484,47 +484,47 @@ mark.kn{background:var(--ok-soft);color:inherit;border-radius:4px;padding:1px 0;
  <div id="gMsg" hidden><p id="gMsgText"></p><button class="btn ghost" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261226g"></script>
-<script src="vendor/firebase-app-compat.js?v=20261226g"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261226g"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261226g"></script>
-<script src="backend.js?v=20261226g"></script>
-<script src="data.js?v=20261226g"></script>
-<script src="reading.js?v=20261226g"></script>
-<script src="dict.js?v=20261226g"></script>
-<script src="dict2.js?v=20261226g"></script>
-<script src="ext.js?v=20261226g"></script>
-<script src="mixreads.js?v=20261226g"></script>
-<script src="questions.js?v=20261226g"></script>
-<script src="q2.js?v=20261226g"></script>
-<script src="q3.js?v=20261226g"></script>
-<script src="q4.js?v=20261226g"></script>
-<script src="q5.js?v=20261226g"></script>
-<script src="verb.js?v=20261226g"></script>
-<script src="vreads.js?v=20261226g"></script>
-<script src="vmix.js?v=20261226g"></script>
-<script src="dictv.js?v=20261226g"></script>
-<script src="pp.js?v=20261226g"></script>
-<script src="prep.js?v=20261226g"></script>
-<script src="pv.js?v=20261226g"></script>
-<script src="adv.js?v=20261226g"></script>
-<script src="ppreads.js?v=20261226g"></script>
-<script src="prepreads.js?v=20261226g"></script>
-<script src="pvreads.js?v=20261226g"></script>
-<script src="advreads.js?v=20261226g"></script>
-<script src="newmix.js?v=20261226g"></script>
-<script src="dictn.js?v=20261226g"></script>
-<script src="dictr.js?v=20261226g"></script>
-<script src="dictx.js?v=20261226g"></script>
-<script src="dictq.js?v=20261226g"></script>
-<script src="vext.js?v=20261226g"></script>
-<script src="newext.js?v=20261226g"></script>
-<script src="rpacks.js?v=20261226g"></script>
-<script src="dictm.js?v=20261226g"></script>
-<script src="colx.js?v=20261226g"></script>
-<script src="colsik.js?v=20261226g"></script>
-<script src="qexp.js?v=20261226g"></script>
-<script src="okusoru.js?v=20261226g"></script>
+<script src="config.js?v=20261226h"></script>
+<script src="vendor/firebase-app-compat.js?v=20261226h"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261226h"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261226h"></script>
+<script src="backend.js?v=20261226h"></script>
+<script src="data.js?v=20261226h"></script>
+<script src="reading.js?v=20261226h"></script>
+<script src="dict.js?v=20261226h"></script>
+<script src="dict2.js?v=20261226h"></script>
+<script src="ext.js?v=20261226h"></script>
+<script src="mixreads.js?v=20261226h"></script>
+<script src="questions.js?v=20261226h"></script>
+<script src="q2.js?v=20261226h"></script>
+<script src="q3.js?v=20261226h"></script>
+<script src="q4.js?v=20261226h"></script>
+<script src="q5.js?v=20261226h"></script>
+<script src="verb.js?v=20261226h"></script>
+<script src="vreads.js?v=20261226h"></script>
+<script src="vmix.js?v=20261226h"></script>
+<script src="dictv.js?v=20261226h"></script>
+<script src="pp.js?v=20261226h"></script>
+<script src="prep.js?v=20261226h"></script>
+<script src="pv.js?v=20261226h"></script>
+<script src="adv.js?v=20261226h"></script>
+<script src="ppreads.js?v=20261226h"></script>
+<script src="prepreads.js?v=20261226h"></script>
+<script src="pvreads.js?v=20261226h"></script>
+<script src="advreads.js?v=20261226h"></script>
+<script src="newmix.js?v=20261226h"></script>
+<script src="dictn.js?v=20261226h"></script>
+<script src="dictr.js?v=20261226h"></script>
+<script src="dictx.js?v=20261226h"></script>
+<script src="dictq.js?v=20261226h"></script>
+<script src="vext.js?v=20261226h"></script>
+<script src="newext.js?v=20261226h"></script>
+<script src="rpacks.js?v=20261226h"></script>
+<script src="dictm.js?v=20261226h"></script>
+<script src="colx.js?v=20261226h"></script>
+<script src="colsik.js?v=20261226h"></script>
+<script src="qexp.js?v=20261226h"></script>
+<script src="okusoru.js?v=20261226h"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -1363,11 +1363,11 @@ $('qtBox').addEventListener('click',e=>{const w=e.target.closest('.t');if(!w||w.
 /* ================= Ders: günlük ders programı (görünümün adı kodda bugun) =================
    Öncelik kelime öğretmektir. Öğrenilmiş kelime giderek açılan aralıklarla kısa bir soruyla hatırlatılır, ama yeni kelimenin yerini almaz; sınav soruları da derste değil Sorular bölümündedir.
    Ders, üyenin kaydına göre kurulur ve gl.pl'de saklanır. Bitmeyen ders silinmez: ertesi gün, haftalar sonra ya da başka cihazda kaldığı sorudan sürer.
-   Adımlar (a): isi ısınma (en az 3 gün ara verilince), tek tekrar günü gelen kelimeler, eks eksikler, yeni yeni kelimeler,
+   Adımlar (a): isi ısınma (yarım ders başka bir gün sürerken), tek tekrar (her derste; v: günü gelmiş olanlar), eks eksikler, yeni yeni kelimeler,
    oku okuma metni, son son tur (dersin yeni kelimeleri ve yanlışları). Bütün adımlar Ders bölümünün içinde çalışır.
    Kelime adımlarında q kalan işlerin sırasıdır: [kelime, K kart ya da m r c s soru, kaçıncı yeniden sorma]. Her cevapta biri eksilir. Yanlış yapılan kelime son turda bir kez daha sorulur; yeni kelime ayrıca kendi adımının sonunda da.
    Adımda w kelime sayısı, sn tahmini süre, b bakılan kart, c cevaplanan soru, d ilk kez sorulan ve o bunlardan doğru, p puan. oku: r metin.
-   Derste no sıra, g kurulduğu gün, t son girilen gün, h tempo, kel kelimelere ayrılan süre, yw yeni kelimeler, y yanlışlar {kelime: test}, x test türlerine göre [doğru, toplam], yuk iş yükü, l öğrenilen, ok bittiği gün.
+   Derste no sıra, s kuruluş biçimi (2: her ders tekrarla başlar), g kurulduğu gün, t son girilen gün, h tempo, kel kelimelere ayrılan süre, yw yeni kelimeler, y yanlışlar {kelime: test}, x test türlerine göre [doğru, toplam], yuk iş yükü, l öğrenilen, ok bittiği gün.
    Süre bütçesi: temponun dakikası okuma ve kelimeler arasında bölünür. Kelimelerde önce tekrar ve eksikler, kalan süreye sığan kadar da yeni kelime gelir. */
 const DAD={isi:'Isınma',tek:'Tekrar',eks:'Eksikler',yeni:'Yeni kelimeler',oku:'Okuma',son:'Son tur'};
 const DIC={isi:IC.rev,tek:IC.rev,eks:IC.flag,yeni:IC.cards,oku:IC.book,son:IC.mix};
@@ -1396,8 +1396,13 @@ function tekKur(V,bu){const E=[];let s=0;for(const w of karma(V,V.length)){const
 function eksKur(V,bu){const E=[],K=[],C=[];let s=0;for(const w of V){const k=KEY(w),x=wst[k]||{},f=(x.f||'').slice(-1),u=(miss[k]||{}).u;let L=turSec(w,2);if(f&&sayilir(w,f))L=kolayOnce([...L.filter(y=>y!==f&&sayilir(w,y)).slice(0,1),f]);
   const kart=K.length<5&&((x.l||0)>2||!x.n),n=qS(L.map(y=>[k,y]))+(kart?SURE.K:0);if(E.length&&s+n>bu)break;s+=n;E.push([k,L]);if(kart)K.push([k,'K']);if(u&&INDEX[u]&&wst[u]&&wst[u].n&&!miss[u]&&C.length<3)C.push([u,'m'])}
  const q=turla(E);C.forEach(z=>q.splice(Math.max(Math.min(3,q.length),q.length-1-Math.floor(Math.random()*4)),0,z));return{w:E.length,q:K.concat(q)}}
+/* her ders tekrarla başlar: günü gelen kelime azsa (aynı gün yapılan ikinci derste hiç yoktur) liste daha önce çalışılanlarla en az n kelimeye tamamlanır.
+   Önce bugünkü derslerde çalışılıp bugün sorulmamış bir testi kalanlar (yerin yarısı), sonra unutulmaya en yakın olanlar. E: eksikler için; bugün yanlış yapılanlar sona kalır. Erken sorulan kelimenin aralığı geçen süre kadar uzar (buyut) */
+function doldur(L,n,E){const t=dayNo(),H=new Set(L.map(KEY)),A=n<=L.length?[]:Object.keys(wst).filter(k=>INDEX[k]&&!H.has(k)&&!wst[k].b&&wst[k].g>t&&(wst[k].n||E)&&!!miss[k]===!!E).map(k=>INDEX[k]),
+  X=w=>wst[KEY(w)].x===t,z=(a,b)=>hatir(wst[KEY(a)])-hatir(wst[KEY(b)]),D=A.filter(w=>!X(w)).sort(z);let B=shuffle(A.filter(w=>X(w)&&(E||[...avail(w)].some(x=>sayilir(w,x))))).sort((a,b)=>(wst[KEY(a)].i||0)-(wst[KEY(b)].i||0));
+  const bos=n-L.length,y=E?Math.max(0,bos-D.length):Math.max(Math.ceil(bos/2),bos-D.length);B=B.slice(0,Math.max(0,y));return L.concat(B,D.slice(0,Math.max(0,bos-B.length)))}
 /* tekrar ve eksikler kelime süresinin (kel) en çok dörtte üçünü alır; kalanı ne kadar iş birikmiş olursa olsun yeni kelimenindir. Aralarında ihtiyaca göre bölünür. Bir adım bıktıracak kadar uzamasın diye kelime sayısının da sınırı vardır (dk: tempo) */
-function isKur(V,kel,dk){const N=karma(V.filter(w=>!miss[KEY(w)]),Math.round(8+dk*1.1)),E=V.filter(w=>miss[KEY(w)]).slice(0,Math.round(4+dk*.55)),n=N.reduce((a,w)=>a+(isLearned(w)?11:22),0),e=E.length*20,s=kel*.75,B=eksKur(E,Math.max(s*.25,s-n,s*Math.min(.5,e/(n+e||1))));return[tekKur(N,s-qS(B.q)),B]}
+function isKur(V,kel,dk){const ikinci=!!(gl.yg&&gl.yg[0]===dayNo()),t=dayNo(),N=doldur(karma(V.filter(w=>!miss[KEY(w)]),Math.round(8+dk*1.1)),Math.round(ikinci?6+dk*.6:4+dk*.3)),E=doldur(V.filter(w=>miss[KEY(w)]).slice(0,Math.round(4+dk*.55)),Math.round(2+dk*.2),1),n=N.reduce((a,w)=>a+(isLearned(w)?11:22),0),e=E.length*20,s=kel*.75,B=eksKur(E,Math.max(s*.25,s-n,s*Math.min(.5,e/(n+e||1))));const A=tekKur(N,s-qS(B.q));A.v=new Set(A.q.map(z=>z[0]).filter(k=>wst[k].g<=t)).size;return[A,B]}
 /* yeni kelimeler: 4-6 kart, hemen ardından o kelimelerden İNG→TR; hepsi bitince araya zaman girmiş olarak TR→İNG */
 function yeniKur(W){const n=W.length,b=Math.ceil(n/(Math.ceil(n/6)||1))||1,q=[];for(let i=0;i<n;i+=b){const S=W.slice(i,i+b).map(KEY),m=shuffle(S.slice());if(m.length>1&&m[0]===S[S.length-1])m.push(m.shift());q.push(...S.map(k=>[k,'K']),...m.map(k=>[k,'m']))}
  return q.concat(W.map((w,i)=>[i+Math.random()*3,[KEY(w),'r']]).sort((a,b)=>a[0]-b[0]).map(z=>z[1]))}
@@ -1434,7 +1439,7 @@ function okuSec(no){const P=[],G=new Map(),gk=GBYKEY(),acik=r=>!readDone[r.id];O
 
 /* ---- dersin kurulması ---- */
 const adimY=(k,o)=>({k,b:0,c:0,d:0,o:0,p:0,...o});
-function dersKur(){const t=dayNo(),T=tempo(),no=(gl.no||0)+1,iki=T.dk>10,p={no,g:t,t,h:T.h,a:[],yw:[],y:{},x:{},l:0},ek=(k,x)=>{if(x.w)p.a.push(adimY(k,{...x,sn:Math.round(qS(x.q))}))};
+function dersKur(){const t=dayNo(),T=tempo(),no=(gl.no||0)+1,iki=T.dk>10,p={no,s:2,g:t,t,h:T.h,a:[],yw:[],y:{},x:{},l:0},ek=(k,x)=>{if(x.w)p.a.push(adimY(k,{...x,sn:Math.round(qS(x.q))}))};
  const R=iki||no%2?okuSec(no):null,sn=T.dk*60,kel=Math.max(sn*.5,sn-(R?okuS(R):0));
  const yuk=haftaS()/kel,[A,B]=isKur(vadeli(),kel,T.dk);p.yuk=Math.round(yuk*10)/10;p.kel=Math.round(kel);ek('tek',A);ek('eks',B);
  const W=yeniSec(yeniSay(kel-qS(A.q)-qS(B.q),kel,yuk,T));p.yw=W.map(KEY);ek('yeni',{w:W.length,q:yeniKur(W),m:W.filter(w=>(gl.m||[]).includes(KEY(w))).length});
@@ -1442,13 +1447,15 @@ function dersKur(){const t=dayNo(),T=tempo(),no=(gl.no||0)+1,iki=T.dk>10,p={no,g
  if(p.a.some(a=>a.w))p.a.push(adimY('son',{sn:Math.max(60,p.yw.length*18)}));return p}
 const basladi=a=>!!(a.ok||a.b||a.c||(a.k==='oku'&&okuBul(a.r)&&okuDogru(okuBul(a.r))));
 const dersBasladi=p=>p.a.some(basladi);
-/* yarım ders yeni bir güne geçti: hiç başlanmamış tekrar ve eksik adımları bugünün durumuna göre yeniden kurulur; tekrar yapılmışsa ve en az 3 gün geçmişse kısa bir ısınma eklenir */
-function dersTaze(p){const t=dayNo(),ara=t-p.t,V=vadeli(),[A,B]=isKur(V,p.kel||600,(TEMPO.find(x=>x.h===p.h)||TEMPO[1]).dk),yaz=(a,x)=>Object.assign(a,{...x,sn:Math.round(qS(x.q))}),bul=k=>p.a.find(a=>a.k===k&&!basladi(a));p.t=t;p.ara=ara;
+/* yarım ders yeni bir güne geçti: hiç başlanmamış tekrar ve eksik adımları bugünün durumuna göre yeniden kurulur; tekrar yapılmışsa günü yeni gelen kelimelerden kısa bir ısınma eklenir */
+function dersTaze(p){const t=dayNo(),ara=t-p.t,V=vadeli(),[A,B]=isKur(V,p.kel||600,(TEMPO.find(x=>x.h===p.h)||TEMPO[1]).dk),yaz=(a,x)=>Object.assign(a,{...x,sn:Math.round(qS(x.q))}),bul=k=>p.a.find(a=>a.k===k&&!basladi(a));p.t=t;p.ara=ara;p.a=p.a.filter(x=>x.k!=='isi'||basladi(x));
  let a=bul('tek');if(a)yaz(a,A);let b=bul('eks');if(b)yaz(b,B);p.a=p.a.filter(x=>x!==a&&x!==b||x.w);
- if(!a&&ara>2){const H=new Set(p.a.flatMap(x=>!x.q?[]:x.q.map(z=>z[0]))),I=tekKur(V.filter(w=>!H.has(KEY(w))).slice(0,10),200);if(I.w>2)p.a.splice(Math.max(0,p.a.findIndex(x=>!x.ok)),0,adimY('isi',{...I,sn:Math.round(qS(I.q)),n:ara}))}
+ if(!a){const H=new Set(p.a.flatMap(x=>!x.q?[]:x.q.map(z=>z[0]))),I=tekKur(V.filter(w=>!H.has(KEY(w))).slice(0,10),200);if(I.w>2)p.a.splice(Math.max(0,p.a.findIndex(x=>!x.ok)),0,adimY('isi',{...I,sn:Math.round(qS(I.q)),n:ara}))}
  if(p.a.every(x=>x.ok))dersTamam(p)}
+/* 20261226g'de kurulmuş, tekrarsız başlayan yarım derse tekrar adımı eklenir */
+function dersEski(p){p.s=2;if(p.a.some(a=>/tek|isi/.test(a.k)))return;const[A]=isKur(vadeli(),p.kel||600,(TEMPO.find(x=>x.h===p.h)||TEMPO[1]).dk),i=p.a.findIndex(x=>!x.ok);if(A.w&&i>=0&&!basladi(p.a[i]))p.a.splice(i,0,adimY('tek',{...A,sn:Math.round(qS(A.q))}))}
 /* açılacak ders: yoksa ya da dünkü bittiyse yenisi kurulur, başlanmamışsa bugüne göre yeniden kurulur, yarımsa sürer */
-function dersHazir(){const t=dayNo();let p=gl.pl;if(p&&p.t!==t&&(p.ok||!dersBasladi(p)))p=null;if(!p){p=gl.pl=dersKur();save()}else if(!p.ok&&p.t!==t){dersTaze(p);save()}
+function dersHazir(){const t=dayNo();let p=gl.pl;if(p&&!p.ok&&p.s!==2||p&&p.t!==t)if(p.ok||!dersBasladi(p))p=null;if(!p){p=gl.pl=dersKur();save()}else if(!p.ok){if(p.t!==t){dersTaze(p);save()}if(p.s!==2){dersEski(p);save()}}
  p.a.forEach((a,i)=>{if(!a.ok&&a.k==='oku'&&readDone[a.r])dersBit(i)});return p}
 
 /* ---- adımın çalıştırılması ---- */
@@ -1485,7 +1492,7 @@ function okurBak(w){if(cur()!=='read')return;if(wInfo(w).state)return bakildi(w)
 /* ---- Ders ekranı ---- */
 const kalS=a=>{if(a.ok)return 0;if(a.k==='oku'){const r=okuBul(a.r),k=okuKalan(r).length;return k<okuSoru(r).length?k*20:a.sn}return a.q?qS(a.q):a.sn};
 function adimAlt(a,p){const n=a.q?a.q.filter(z=>z[1]!=='K').length:0;if(a.c&&a.k!=='oku')return `Kaldığın yer ${a.c}/${a.c+n}`;
- return{isi:()=>`${a.n} gün aradan sonra hatırlama`,tek:()=>`${a.w} kelimenin tekrar günü geldi`,eks:()=>`${a.w} eksik kelime`,yeni:()=>`${a.w} kelime${a.m?`, ${a.m===a.w?'hepsine':a.m+' tanesine'} okurken bakmıştın`:', kartlar ve iki test'}`,
+ return{isi:()=>a.n>2?`${a.n} gün aradan sonra hatırlama`:`${a.w} kelimenin tekrar günü geldi`,tek:()=>a.v===undefined||a.v===a.w?`${a.w} kelimenin tekrar günü geldi`:`Daha önce çalıştığın ${a.w} kelime`,eks:()=>`${a.w} eksik kelime`,yeni:()=>`${a.w} kelime${a.m?`, ${a.m===a.w?'hepsine':a.m+' tanesine'} okurken bakmıştın`:', kartlar ve iki test'}`,
   oku:()=>`<span lang="en">${esc((okuBul(a.r)||{}).title)}</span>`,son:()=>'Yeni kelimeler ve yanlışların'}[a.k]()}
 const adimS=(a,i,c,p)=>{const k=a.k==='son'&&!c;return a.ok?`<div class="ps ok"><span class="pk">${IC.ok}</span><span class="lbx"><b>${DAD[a.k]}</b></span>${a.d?`<em>${a.o}/${a.d}</em>`:''}</div>`:`<button class="ps${c?' cur':''}" data-ps="${i}"${k?' disabled':''}><span class="pk">${DIC[a.k]}</span><span class="lbx"><b>${DAD[a.k]}</b><small>${adimAlt(a,p)}</small></span>${c?`<span class="btn sml">${basladi(a)?'Devam et':'Başla'}</span>`:k?'':go2}</button>`};
 /* biten dersin kısa değerlendirmesi */
@@ -1559,7 +1566,7 @@ const pH=a=>a.map(t=>`<p>${t}</p>`).join('');
 const KURAL='Kelime, sorulabildiği her testte <b>2 ayrı günde</b> doğru bilinince öğrenilir. Aynı testten bir günde yalnız bir doğru sayılır. Dört testte 8 doğru eder, eş anlamlısı olmayan kelimede 6.';
 const EKSIK='Yanlış yaptığın test baştan başlar ve bu kez <b>3 ayrı günde</b> doğru ister. Kelime Eksikler\'e düşer, 2 ayrı günde doğru bilince oradan çıkar.';
 const ARALIK='Doğru bildiğin kelime yaklaşık 1, 2, 5, 11, 27 ve 65 gün sonra yeniden sorulur. Yanlış yaptığın ertesi gün gelir. Öğrendiğin kelimeler de bu aralıklarla hatırlatılır. Aralık, senin hatırlama oranına ve cevap hızına göre uzar ya da kısalır.';
-helpify('bugun','<p id="dNeden" hidden></p>'+pH(['Ders senin durumuna göre hazırlanır: tekrar günü gelen kelimeler, eksiklerin, yeni kelimeler, okuma ve son tur. Her derste yeni kelime vardır. Hepsini burada, sırayla çalışırsın.','<b>Bitirmediğin ders silinmez.</b> Ertesi gün ya da günler sonra girince kaldığın sorudan sürer.','Yeni kelimede kartı açınca <b>Biliyordum</b> dersen kelime daha az sorulur, yerine yenisi gelir.',ARALIK,'En üstteki süreye dokununca günde ne kadar çalışacağını değiştirirsin.']));
+helpify('bugun','<p id="dNeden" hidden></p>'+pH(['Ders senin durumuna göre hazırlanır: tekrar, eksiklerin, yeni kelimeler, okuma ve son tur. Hepsini burada, sırayla çalışırsın.','Her ders <b>tekrarla</b> başlar. Önce günü gelen kelimeler sorulur. Bunlar azsa, aynı gün yaptığın ikinci derste olduğu gibi, daha önce çalıştığın kelimelerle tamamlanır.','<b>Bitirmediğin ders silinmez.</b> Ertesi gün ya da günler sonra girince kaldığın sorudan sürer.','Yeni kelimede kartı açınca <b>Biliyordum</b> dersen kelime daha az sorulur, yerine yenisi gelir.',ARALIK,'En üstteki süreye dokununca günde ne kadar çalışacağını değiştirirsin.']));
 helpify('groups',pH(['Her kutu bir gruptur. Sayı öğrenilen kelimeleri, çubuk ilerlemeyi gösterir. Bitirdiğin grubu da istediğin zaman yeniden çözebilirsin.','<b>Genel</b> bütün grupları, <b>Toplu çalış</b> ardışık 5 grubu karışık sorar. Öğrendiğin kelimeleri tazelemek için de uygundur.']));
 helpify('hub',pH([KURAL,'<b>1. turda</b> her testte bütün kelimeleri bir kez, <b>2. turda</b> başka bir gün ikinci kez bilirsin. Çerçeveli kutu sıradaki testi gösterir.','Biten test ve biten liste de açıktır, istediğin kadar yeniden çözersin.','Öğrenildi, öğreniliyor ve yeni sayılarına dokununca o kelimelerin listesi açılır.']));
 helpify('words',pH(['Kelimeye dokununca okunuşunu dinlersin. <b>✓</b> öğrendim demektir, kaldırınca önceki yüzdesine döner. <b>Bayrak</b> kelimeyi Eksikler\'e ekler.','Dört balon sırayla İNG→TR, TR→İNG, collocation ve eş anlam testidir; ilk doğruda yarısı, ikincide tamamı dolar.',KURAL,EKSIK]));
@@ -1724,6 +1731,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261226g';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261226h';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
