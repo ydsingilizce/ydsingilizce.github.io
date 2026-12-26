@@ -1855,29 +1855,29 @@ In recognition of|an award ~ his work=çalışmalarının takdiri olarak bir öd
 In relation to|~ his size=boyutuna oranla;questions ~ the contract=sözleşmeye ilişkin sorular;the position of the earth ~ the sun=dünyanın güneşe göre konumu|concerning,in connection with
 In search of|~ food and water=yiyecek ve su arayışında;move abroad ~ work=iş bulmak için yurt dışına taşınmak;~ the truth=gerçeğin peşinde|in quest of,looking for
 To some extent|~ you are right=bir dereceye kadar haklısın;depend ~ on the weather=bir ölçüde havaya bağlı olmak;affect everyone ~=herkesi bir ölçüde etkilemek|partly,to a certain degree`,
-prep:String.raw`In@1|live ~ a big city=büyük bir şehirde yaşamak!at,on,over;swim ~ the sea=denizde yüzmek!on,at,by;a character ~ the novel=romandaki bir karakter!on,at,from
+prep:String.raw`In@1|live ~ a big city=büyük bir şehirde yaşamak!at,on,over;swim ~ the sea=denizde yüzmek!on,at,of;a character ~ the novel=romandaki bir karakter!on,at,by
 At@1|wait ~ the bus stop=otobüs durağında beklemek!in,into,between;be ~ home=evde olmak!in,on,to;stay ~ a hotel=bir otelde kalmak!on,to,among
-On@1|hang a picture ~ the wall=duvara resim asmak!in,under,into;sit ~ the grass=çimlerde oturmak!at,into,among;live ~ the second floor=ikinci katta oturmak!at,in,by
+On@1|hang a picture ~ the wall=duvara resim asmak!in,under,into;sit ~ the grass=çimlerde oturmak!at,into,between;live ~ the second floor=ikinci katta oturmak!at,in,by
 Over@1|build a bridge ~ the river=nehrin üzerine köprü kurmak!into,among,off;fly ~ the ocean=okyanusun üzerinden uçmak!at,between,beside;jump ~ the fence=çitin üzerinden atlamak!among,at,below
-Above@1|fly ~ the clouds=bulutların üstünde uçmak!into,below,among;temperatures ~ average=ortalamanın üstünde sıcaklıklar!under,beside,into;hang the clock ~ the door=saati kapının üstüne asmak!into,through,among
-Up@1|climb ~ the ladder=merdivenden yukarı çıkmak!into,at,among;walk ~ the hill=tepeye doğru yukarı yürümek!in,below,among;look ~ at the sky=yukarı, gökyüzüne bakmak!down,off,under
-Under@1|hide ~ the bed=yatağın altına saklanmak!over,between,across;sit ~ a tree=ağacın altında oturmak!over,into,through;the tunnel ~ the sea=denizin altındaki tünel!above,among,beside
-Below@1|temperatures ~ zero=sıfırın altında sıcaklıklar!above,beside,among;the flat ~ ours=bizimkinin altındaki daire!above,into,through;~ sea level=deniz seviyesinin altında!above,beyond,among
-Beneath@1|lie buried ~ the snow=karın altında gömülü olmak!over,beside,across;the ground ~ our feet=ayaklarımızın altındaki zemin!over,among,beyond;a cave ~ the castle=kalenin altındaki mağara!above,across,towards
-Underneath@1|find the key ~ the mat=anahtarı paspasın altında bulmak!above,across,towards;wear a shirt ~ his jumper=kazağının altına gömlek giymek!over,among,past;pipes that run ~ the street=sokağın altından geçen borular!above,beside,onto
-Down@1|run ~ the stairs=merdivenlerden aşağı koşmak!up,at,among;tears ran ~ her face=gözyaşları yüzünden aşağı aktı!up,into,among;walk ~ the road=yol boyunca aşağı yürümek!into,above,among
+Above@1|fly ~ the clouds=bulutların üstünde uçmak!since,until,of;temperatures ~ average=ortalamanın üstünde sıcaklıklar!beside,into,among;hang the clock ~ the door=saati kapının üstüne asmak!into,through,among
+Up@1|climb ~ the ladder=merdivenden yukarı çıkmak!into,at,among;walk ~ the hill=tepeye doğru yukarı yürümek!in,among,between;look ~ at the sky=yukarı, gökyüzüne bakmak!down,off,under
+Under@1|hide ~ the bed=yatağın altına saklanmak!over,between,across;sit ~ a tree=ağacın altında oturmak!over,into,through;the tunnel ~ the sea=denizin altındaki tünel!among,onto,at
+Below@1|temperatures ~ zero=sıfırın altında sıcaklıklar!beside,among,into;the flat ~ ours=bizimkinin altındaki daire!into,through,onto;~ sea level=deniz seviyesinin altında!among,into,onto
+Beneath@1|lie buried ~ the snow=karın altında gömülü olmak!over,across,onto;the ground ~ our feet=ayaklarımızın altındaki zemin!over,among,beyond;a cave ~ the castle=kalenin altındaki mağara!across,towards,among
+Underneath@1|find the key ~ the mat=anahtarı paspasın altında bulmak!across,towards,among;wear a shirt ~ his jumper=kazağının altına gömlek giymek!among,past,across;pipes that run ~ the street=sokağın altından geçen borular!onto,among,into
+Down@1|run ~ the stairs=merdivenlerden aşağı koşmak!at,among,into;tears ran ~ her face=gözyaşları yüzünden aşağı aktı!into,among,at;walk ~ the road=yol boyunca aşağı yürümek!above,among,between
 By@1|a house ~ the sea=deniz kenarında bir ev!into,over,among;sit ~ the window=pencerenin yanında oturmak!through,into,under;stand ~ the door=kapının yanında durmak!through,over,among
-Next to@1|sit ~ her=onun yanında oturmak!into,through,above;the shop ~ the bank=bankanın bitişiğindeki dükkân!through,over,into;park ~ a red car=kırmızı bir arabanın yanına park etmek!into,through,under
-Beside@1|walk ~ him=onun yanında yürümek!into,through,under;the lamp ~ the bed=yatağın yanındaki lamba!into,through,over;a path ~ the river=nehrin kenarındaki yol!into,under,through
-Near@1|live ~ the station=istasyonun yakınında oturmak!into,through,over;don't go ~ the fire=ateşin yakınına gitme!into,from,over;a village ~ the border=sınıra yakın bir köy!into,through,onto
+Next to@1|sit ~ her=onun yanında oturmak!into,through,onto;the shop ~ the bank=bankanın bitişiğindeki dükkân!through,into,onto;park ~ a red car=kırmızı bir arabanın yanına park etmek!into,through,under
+Beside@1|walk ~ him=onun yanında yürümek!through,under,onto;the lamp ~ the bed=yatağın yanındaki lamba!into,through,onto;a path ~ the river=nehrin kenarındaki yol!into,onto,among
+Near@1|live ~ the station=istasyonun yakınında oturmak!into,through,onto;don't go ~ the fire=ateşin yakınına gitme!among,of,between;a village ~ the border=sınıra yakın bir köy!into,through,onto
 Nearby@1|live ~=yakınlarda oturmak!towards,into,among;is there a bank ~=yakınlarda banka var mı!into,onto,towards;park the car ~=arabayı yakına park etmek!among,into,onto
 Along@1|walk ~ the beach=sahil boyunca yürümek!into,above,among;trees ~ the road=yol boyunca ağaçlar!into,under,onto;drive ~ the coast=kıyı boyunca araba sürmek!into,over,among
-Alongside@1|work ~ his father=babasının yanı başında çalışmak!into,above,onto;a ship ~ the harbour wall=liman duvarına yanaşmış bir gemi!through,into,above;run ~ the train=trenin yanı sıra koşmak!into,through,under
+Alongside@1|work ~ his father=babasının yanı başında çalışmak!into,above,onto;a ship ~ the harbour wall=liman duvarına yanaşmış bir gemi!through,into,above;run ~ the train=trenin yanı sıra koşmak!above,onto,among
 Close to@1|sit ~ the door=kapıya yakın oturmak!into,through,over;a hotel ~ the airport=havaalanına yakın bir otel!into,through,over;stay ~ me=bana yakın dur!into,over,through
-From@1|come ~ Spain=İspanya'dan gelmek!into,among,over;a gift ~ my mother=annemden bir hediye!into,over,among;travel ~ Ankara to Izmir=Ankara'dan İzmir'e yolculuk etmek!into,over,among
+From@1|come ~ Spain=İspanya'dan gelmek!among,onto,of;a gift ~ my mother=annemden bir hediye!into,over,among;travel ~ Ankara to Izmir=Ankara'dan İzmir'e yolculuk etmek!into,over,among
 Out of@1|walk ~ the room=odadan dışarı çıkmak!onto,among,below;take the keys ~ his pocket=anahtarları cebinden çıkarmak!onto,above,among;get ~ the car=arabadan inmek!onto,above,towards
-Through@1|walk ~ the forest=ormanın içinden yürümek!onto,above,at;look ~ the window=pencereden bakmak!among,onto,under;the river flows ~ the city=nehir şehrin içinden akar!onto,above,at
-Across@1|swim ~ the river=nehri yüzerek geçmek!among,below,onto;walk ~ the street=karşıdan karşıya geçmek!among,under,between;~ the world=dünyanın dört bir yanında!onto,below,towards
+Through@1|walk ~ the forest=ormanın içinden yürümek!onto,above,at;look ~ the window=pencereden bakmak!among,onto,between;the river flows ~ the city=nehir şehrin içinden akar!onto,above,at
+Across@1|swim ~ the river=nehri yüzerek geçmek!among,below,onto;walk ~ the street=karşıdan karşıya geçmek!among,between,at;~ the world=dünyanın dört bir yanında!onto,below,towards
 To@1|go ~ school=okula gitmek!at,in,by;give it ~ him=onu ona vermek!from,at,off;fly ~ London=Londra'ya uçmak!in,at,by
 Into@1|jump ~ the water=suya atlamak!off,between,above;walk ~ the room=odaya girmek!onto,off,above;pour milk ~ a glass=bardağa süt koymak!off,beside,above
 Onto@1|climb ~ the roof=çatıya çıkmak!among,under,between;jump ~ the table=masanın üstüne atlamak!among,through,between;the cat leapt ~ the wall=kedi duvarın üstüne sıçradı!among,through,below
@@ -1886,58 +1886,58 @@ Against@1|lean ~ the wall=duvara dayanmak!among,into,through;fight ~ poverty=yok
 Around@1|travel ~ the world=dünyayı dolaşmak!onto,between,below;sit ~ the table=masanın etrafında oturmak!between,through,below;a fence ~ the garden=bahçenin çevresindeki çit!between,into,below
 Round@1|the earth goes ~ the sun=dünya güneşin etrafında döner!onto,between,below;tie a rope ~ the tree=ağacın etrafına ip bağlamak!between,into,below;~ the corner=köşeyi dönünce!into,among,below
 Between@1|sit ~ two friends=iki arkadaşın arasında oturmak!through,onto,across;the border ~ France and Spain=Fransa ile İspanya arasındaki sınır!through,onto,over;the difference ~ the two=ikisi arasındaki fark!through,over,across
-Among@1|a house ~ the trees=ağaçların arasında bir ev!onto,above,across;be popular ~ students=öğrenciler arasında sevilmek!onto,above,across;divide the money ~ five people=parayı beş kişi arasında bölüştürmek!onto,above,across
+Among@1|a house ~ the trees=ağaçların arasında bir ev!onto,across,into;be popular ~ students=öğrenciler arasında sevilmek!onto,above,across;divide the money ~ five people=parayı beş kişi arasında bölüştürmek!onto,above,across
 Of@1|two ~ my friends=arkadaşlarımdan ikisi!into,onto,over;one ~ the best books=en iyi kitaplardan biri!into,onto,over;the end ~ the film=filmin sonu!into,onto,over
-Behind@1|hide ~ the door=kapının arkasına saklanmak!among,over,through;stand ~ me=arkamda dur!into,through,above;the car ~ us=arkamızdaki araba!into,through,over
-After@1|run ~ the thief=hırsızın peşinden koşmak!into,among,above;close the door ~ you=arkandan kapıyı kapat!into,among,over;one ~ another=birbiri ardına!into,above,among
-Beyond@1|~ the mountains=dağların ötesinde!into,among,onto;the village ~ the river=nehrin ötesindeki köy!into,among,onto;it is ~ my control=kontrolümün ötesinde!into,among,below
-Past@1|walk ~ the church=kilisenin önünden yürüyüp geçmek!into,among,onto;drive ~ the school=okulun önünden arabayla geçmek!into,among,onto;run ~ me=yanımdan koşup geçmek!into,among,onto
+Behind@1|hide ~ the door=kapının arkasına saklanmak!among,over,through;stand ~ me=arkamda dur!into,through,onto;the car ~ us=arkamızdaki araba!into,through,over
+After@1|run ~ the thief=hırsızın peşinden koşmak!among,above,between;close the door ~ you=arkandan kapıyı kapat!into,among,over;one ~ another=birbiri ardına!into,among,since
+Beyond@1|~ the mountains=dağların ötesinde!since,until,of;the village ~ the river=nehrin ötesindeki köy!into,among,onto;it is ~ my control=kontrolümün ötesinde!into,among,below
+Past@1|walk ~ the church=kilisenin önünden yürüyüp geçmek!among,onto,between;drive ~ the school=okulun önünden arabayla geçmek!among,onto,between;run ~ me=yanımdan koşup geçmek!among,onto,between
 In front of@1|park ~ the house=evin önüne park etmek!into,through,above;stand ~ the class=sınıfın önünde durmak!into,through,above;sit ~ the television=televizyonun önünde oturmak!into,through,above
 Before@1|appear ~ the judge=yargıcın huzuruna çıkmak!into,among,over;kneel ~ the king=kralın önünde diz çökmek!into,among,over;the task ~ us=önümüzdeki görev!into,among,over
 Inside@1|wait ~ the car=arabanın içinde beklemek!onto,over,across;look ~ the box=kutunun içine bakmak!onto,over,across;stay ~ the building=binanın içinde kalmak!onto,over,across
 Within@1|live ~ the city walls=şehir surları içinde yaşamak!onto,above,across;~ walking distance=yürüme mesafesi içinde!onto,above,across;stay ~ the law=yasanın dahilinde kalmak!onto,above,across
 Out@1|go ~ for dinner=akşam yemeğine dışarı çıkmak!into,among,onto;look ~ of the window=pencereden dışarı bakmak!into,among,onto;let the cat ~=kediyi dışarı bırakmak!among,onto,into
 Outside@1|wait ~ the school=okulun dışında beklemek!into,through,onto;a village ~ the city=şehrin dışında bir köy!into,through,onto;park ~ the gate=kapının dışına park etmek!into,through,onto
-Off@1|an island ~ the coast of Greece=Yunanistan kıyısı açıklarında bir ada!into,among,onto;fall ~ a ladder=merdivenden düşmek!into,among,onto;keep ~ the grass=çimlere basmamak!into,among,through
+Off@1|an island ~ the coast of Greece=Yunanistan kıyısı açıklarında bir ada!into,among,onto;fall ~ a ladder=merdivenden düşmek!among,between,within;keep ~ the grass=çimlere basmamak!into,among,through
 Away@1|live far ~=çok uzakta yaşamak!among,onto,into;run ~ from the dog=köpekten kaçmak!among,onto,into;two miles ~=iki mil uzakta!among,onto,into
 Opposite@1|sit ~ each other=karşılıklı oturmak!into,among,onto;the bank ~ the post office=postanenin karşısındaki banka!into,among,onto;the house ~ ours=bizimkinin karşısındaki ev!into,among,onto
-In@2|~ July=temmuzda!on,at,by;~ 1998=1998'de!on,at,by;~ the morning=sabahleyin!on,at,by
-At@2|~ nine o'clock=saat dokuzda!in,on,by;~ night=geceleyin!in,on,during;~ the weekend=hafta sonunda!in,from,by
-On@2|~ Monday=pazartesi günü!in,at,by;~ 15 May=15 Mayıs'ta!in,at,by;~ my birthday=doğum günümde!in,at,by
-After@2|~ lunch=öğle yemeğinden sonra!until,since,for;~ the war=savaştan sonra!since,until,for;the day ~ tomorrow=yarından sonraki gün!until,since,for
-Following|~ the accident=kazanın ardından!until,since,for;~ his resignation=istifasının ardından!until,since,for;in the weeks ~ the election=seçimin ardından gelen haftalarda!until,since,for
-Upon@2|~ his arrival=varır varmaz!until,since,for;~ hearing the news=haberi duyunca!until,since,for;~ graduation=mezun olunca!until,since,for
-Before@2|~ sunrise=gün doğumundan önce!since,for,during;wash your hands ~ dinner=yemekten önce ellerini yıka!since,during,for;the day ~ yesterday=dünden önceki gün!since,for,during
-Prior to|~ the meeting=toplantıdan önce!since,during,until;in the years ~ the war=savaştan önceki yıllarda!since,until,for;~ his death=ölümünden önce!since,until,for
-Since|~ 2010=2010'dan beri!for,until,during;~ childhood=çocukluktan beri!for,until,during;have lived here ~ last year=geçen yıldan beri burada yaşıyor olmak!for,until,by
-As of|~ next Monday=gelecek pazartesiden itibaren!until,during,for;~ 1 January=1 Ocak'tan itibaren!until,during,for;~ today=bugünden itibaren!until,during,for
+In@2|~ July=temmuzda!on,at,to;~ 1998=1998'de!on,at,to;~ the morning=sabahleyin!on,at,to
+At@2|~ nine o'clock=saat dokuzda!in,on,of;~ night=geceleyin!in,on,during;~ the weekend=hafta sonunda!in,of,into
+On@2|~ Monday=pazartesi günü!in,at,of;~ 15 May=15 Mayıs'ta!in,at,to;~ my birthday=doğum günümde!in,at,to
+After@2|~ lunch=öğle yemeğinden sonra!among,onto,within;~ the war=savaştan sonra!among,onto,at;the day ~ tomorrow=yarından sonraki gün!until,since,for
+Following|~ the accident=kazanın ardından!among,onto,via;~ his resignation=istifasının ardından!among,onto,into;in the weeks ~ the election=seçimin ardından gelen haftalarda!among,onto,into
+Upon@2|~ his arrival=varır varmaz!among,into,onto;~ hearing the news=haberi duyunca!among,into,onto;~ graduation=mezun olunca!among,into,onto
+Before@2|~ sunrise=gün doğumundan önce!among,onto,into;wash your hands ~ dinner=yemekten önce ellerini yıka!since,among,onto;the day ~ yesterday=dünden önceki gün!since,for,during
+Prior to|~ the meeting=toplantıdan önce!among,onto,versus;in the years ~ the war=savaştan önceki yıllarda!among,onto,into;~ his death=ölümünden önce!among,onto,into
+Since|~ 2010=2010'dan beri!among,onto,at;~ childhood=çocukluktan beri!for,at,onto;have lived here ~ last year=geçen yıldan beri burada yaşıyor olmak!for,by,at
+As of|~ next Monday=gelecek pazartesiden itibaren!among,onto,at;~ 1 January=1 Ocak'tan itibaren!among,onto,at;~ today=bugünden itibaren!among,onto,at
 From ... on|{from} now {on}=şu andan itibaren!since … by,for … at,until … in;{from} that day {on}=o günden itibaren!since … by,for … at,until … in;{from} 2005 {on}=2005 yılından itibaren!since … by,for … at,until … in
 From ... onwards|{from} 1990 {onwards}=1990'dan itibaren!since … by,for … until,during … at;{from} the age of six {onwards}=altı yaşından itibaren!since … by,for … until,during … at;{from} May {onwards}=mayıstan itibaren!since … by,for … until,during … at
 Between ... and ...|{between} 9 a.m. {and} noon=sabah 9 ile öğlen arasında!from … on,since … by,during … at;{between} 1914 {and} 1918=1914 ile 1918 arasında!from … on,since … by,during … at;{between} May {and} July=mayıs ile temmuz arasında!from … on,since … by,during … at
-Until|wait ~ tomorrow=yarına kadar beklemek!since,by,for;~ the age of ten=on yaşına kadar!since,by,during;work ~ midnight=gece yarısına kadar çalışmak!since,by,for
-Till|~ then=o zamana kadar!since,for,during;stay ~ the end=sonuna kadar kalmak!since,for,during;open ~ ten o'clock=saat ona kadar açık!since,for,during
-By@2|finish it ~ Friday=en geç cumaya kadar bitirmek!until,since,for;be back ~ six o'clock=en geç altıda dönmek!until,since,for;~ the end of the year=yıl sonuna kadar!since,for,until
-To@2|ten ~ five=beşe on var!past,at,for;from Monday ~ Friday=pazartesiden cumaya kadar!by,since,at;a quarter ~ three=üçe çeyrek var!past,at,for
+Until|wait ~ tomorrow=yarına kadar beklemek!since,by,at;~ the age of ten=on yaşına kadar!among,onto,during;work ~ midnight=gece yarısına kadar çalışmak!since,by,for
+Till|~ then=o zamana kadar!among,onto,during;stay ~ the end=sonuna kadar kalmak!since,during,among;open ~ ten o'clock=saat ona kadar açık!for,during,among
+By@2|finish it ~ Friday=en geç cumaya kadar bitirmek!until,since,at;be back ~ six o'clock=en geç altıda dönmek!until,since,during;~ the end of the year=yıl sonuna kadar!among,onto,into
+To@2|ten ~ five=beşe on var!at,for,since;from Monday ~ Friday=pazartesiden cumaya kadar!by,since,at;a quarter ~ three=üçe çeyrek var!at,for,since
 From ... to ...|open {from} nine {to} five=dokuzdan beşe kadar açık!between … and,since … by,during … at;work {from} Monday {to} Friday=pazartesiden cumaya çalışmak!between … and,since … by,during … at;last {from} May {to} July=mayıstan temmuza kadar sürmek!between … and,since … by,during … at
-During|~ the night=gece boyunca!since,until,by;~ the lesson=ders sırasında!since,until,by;~ the Second World War=İkinci Dünya Savaşı sırasında!since,until,for
-Through@2|work ~ the night=gece boyunca çalışmak!since,until,by;~ the years=yıllar boyunca!since,until,by;Monday ~ Friday=pazartesiden cumaya kadar!since,for,at
-Throughout@2|~ the year=yıl boyunca!since,until,by;~ his life=hayatı boyunca!since,until,by;~ history=tarih boyunca!since,until,by
-About@2|~ six o'clock=altı sularında!since,until,for;~ two hours later=yaklaşık iki saat sonra!since,until,by;at ~ midnight=gece yarısı civarında!since,until,for
-Around@2|~ midday=öğle civarında!since,until,for;~ Christmas=Noel civarında!since,until,for;somewhere ~ 1850=1850 civarında bir zaman!since,until,for
-Round@2|~ about midnight=gece yarısı civarında!since,until,for;~ the end of May=mayıs sonu civarında!since,until,for;come ~ ten o'clock=on civarında gelmek!since,until,for
-Circa|built ~ 1500=yaklaşık 1500'de inşa edilmiş!since,until,for;born ~ 480 BC=MÖ yaklaşık 480'de doğmuş!since,until,for;a painting dated ~ 1650=yaklaşık 1650 tarihli bir tablo!since,until,for
-For@2|~ three years=üç yıldır!since,until,by;sleep ~ eight hours=sekiz saat uyumak!since,until,by;~ a long time=uzun süredir!since,until,at
-Past@2|half ~ ten=on buçuk!to,at,since;a quarter ~ four=dördü çeyrek geçe!to,at,since;ten minutes ~ six=altıyı on geçe!to,at,since
+During|~ the night=gece boyunca!among,onto,at;~ the lesson=ders sırasında!among,onto,at;~ the Second World War=İkinci Dünya Savaşı sırasında!among,onto,at
+Through@2|work ~ the night=gece boyunca çalışmak!since,onto,among;~ the years=yıllar boyunca!since,until,by;Monday ~ Friday=pazartesiden cumaya kadar!since,for,at
+Throughout@2|~ the year=yıl boyunca!since,until,by;~ his life=hayatı boyunca!since,until,onto;~ history=tarih boyunca!since,until,by
+About@2|~ six o'clock=altı sularında!among,onto,into;~ two hours later=yaklaşık iki saat sonra!since,by,among;at ~ midnight=gece yarısı civarında!since,until,for
+Around@2|~ midday=öğle civarında!among,onto,into;~ Christmas=Noel civarında!among,onto,into;somewhere ~ 1850=1850 civarında bir zaman!since,until,for
+Round@2|~ about midnight=gece yarısı civarında!among,onto,into;~ the end of May=mayıs sonu civarında!among,onto,into;come ~ ten o'clock=on civarında gelmek!since,until,among
+Circa|built ~ 1500=yaklaşık 1500'de inşa edilmiş!among,onto,until;born ~ 480 BC=MÖ yaklaşık 480'de doğmuş!among,until,for;a painting dated ~ 1650=yaklaşık 1650 tarihli bir tablo!since,until,for
+For@2|~ three years=üç yıldır!since,until,at;sleep ~ eight hours=sekiz saat uyumak!since,until,by;~ a long time=uzun süredir!since,until,at
+Past@2|half ~ ten=on buçuk!to,at,since;a quarter ~ four=dördü çeyrek geçe!at,since,for;ten minutes ~ six=altıyı on geçe!at,since,during
 Within@2|~ a week=bir hafta içinde!since,until,at;reply ~ 24 hours=24 saat içinde yanıtlamak!since,until,at;~ minutes of the crash=kazadan sonra dakikalar içinde!since,until,at
 In@3|be interested ~ music=müzikle ilgilenmek!at,on,of;speak ~ a low voice=alçak sesle konuşmak!at,on,by;a rise ~ prices=fiyatlarda bir artış!at,on,to
-At@3|be good ~ maths=matematikte iyi olmak!in,on,for;laugh ~ a joke=bir fıkraya gülmek!in,on,to;~ first sight=ilk görüşte!in,on,by
+At@3|be good ~ maths=matematikte iyi olmak!in,on,for;laugh ~ a joke=bir fıkraya gülmek!in,on,to;~ first sight=ilk görüşte!in,by,to
 On@3|depend ~ the weather=havaya bağlı olmak!in,at,from;be ~ holiday=tatilde olmak!in,at,by;a book ~ history=tarih üzerine bir kitap!in,at,to
 Over@3|children ~ twelve=on iki yaşın üstündeki çocuklar!into,via,among;argue ~ money=para yüzünden tartışmak!via,into,off;an increase ~ last year=geçen yıla göre bir artış!into,via,off
 Above@3|~ all=her şeyden önce!under,via,off;be ~ suspicion=şüphenin üstünde olmak!via,into,among;put safety ~ profit=güvenliği kârın üstünde tutmak!via,into,off
 Upon@3|depend ~ each other=birbirine bağlı olmak!into,via,off;once ~ a time=bir varmış bir yokmuş!into,via,among;based ~ facts=gerçeklere dayanan!into,via,among
 Beyond@3|~ belief=inanılmaz derecede!into,via,among;~ repair=onarılamayacak durumda!into,via,among;prices ~ our means=gücümüzün ötesinde fiyatlar!into,via,among
 Up@3|prices went ~=fiyatlar yukarı çıktı!into,via,among;speak ~=sesini yükseltmek!into,via,among;~ to the age of six=altı yaşına kadar!into,via,among
-Under@3|be ~ pressure=baskı altında olmak!into,via,among;~ the new law=yeni yasa uyarınca!into,via,among;children ~ five=beş yaşın altındaki çocuklar!into,via,among
+Under@3|be ~ pressure=baskı altında olmak!into,via,among;~ the new law=yeni yasa uyarınca!into,among,onto;children ~ five=beş yaşın altındaki çocuklar!into,via,among
 Below@3|~ the poverty line=yoksulluk sınırının altında!into,via,among;see the table ~=aşağıdaki tabloya bakınız!into,via,among;~ average=ortalamanın altında!into,via,among
 Beneath@3|marry ~ him=dengi olmayan biriyle evlenmek!via,into,among;~ his calm surface=sakin görünüşünün altında!via,into,among;consider it ~ him=bunu kendine yakıştırmamak!via,into,among
 Down@3|prices came ~=fiyatlar aşağı indi!into,via,among;write it ~=not etmek!into,via,among;slow ~=yavaşlamak!into,via,among
@@ -1945,11 +1945,11 @@ By@3|a novel ~ Orwell=Orwell'ın bir romanı!into,via,off;travel ~ train=trenle 
 Along@3|get ~ with him=onunla iyi geçinmek!into,via,among;bring your friends ~=arkadaşlarını da getirmek!into,via,among;sing ~ with the band=grupla birlikte şarkı söylemek!into,via,among
 Alongside@3|fight ~ the allies=müttefiklerle yan yana savaşmak!into,via,off;use the book ~ the course=kitabı dersle birlikte kullanmak!into,via,off;live ~ wild animals=vahşi hayvanlarla yan yana yaşamak!into,via,off
 Through@3|~ hard work=sıkı çalışma sayesinde!off,among,beside;go ~ a difficult time=zor bir dönemden geçmek!off,among,beside;learn ~ experience=deneyim yoluyla öğrenmek!off,among,beside
-Across@3|come ~ an old letter=eski bir mektuba rastlamak!into,off,among;~ all age groups=bütün yaş gruplarında!off,onto,via;~ Europe=Avrupa genelinde!off,onto,via
-Throughout@3|~ the country=ülkenin her yanında!off,onto,via;~ the world=dünyanın her yerinde!off,onto,via;be famous ~ Europe=bütün Avrupa'da ünlü olmak!off,onto,via
-To@3|the key ~ success=başarının anahtarı!for,at,in;be similar ~ each other=birbirine benzemek!with,at,from;listen ~ music=müzik dinlemek!at,on,with
+Across@3|come ~ an old letter=eski bir mektuba rastlamak!into,off,among;~ all age groups=bütün yaş gruplarında!off,onto,via;~ Europe=Avrupa genelinde!off,onto,amid
+Throughout@3|~ the country=ülkenin her yanında!off,onto,amid;~ the world=dünyanın her yerinde!off,onto,amid;be famous ~ Europe=bütün Avrupa'da ünlü olmak!off,onto,via
+To@3|the key ~ success=başarının anahtarı!at,in,by;be similar ~ each other=birbirine benzemek!with,at,from;listen ~ music=müzik dinlemek!at,on,with
 Into@3|turn ~ ice=buza dönüşmek!off,at,among;translate it ~ Turkish=Türkçeye çevirmek!off,at,onto;divide ~ three groups=üç gruba bölmek!off,at,onto
-Onto@3|hold ~ the rope=ipe tutunmak!among,via,off;load the boxes ~ the truck=kutuları kamyona yüklemek!among,via,off;the door opens ~ a garden=kapı bir bahçeye açılır!among,via,off
+Onto@3|hold ~ the rope=ipe tutunmak!among,via,off;load the boxes ~ the truck=kutuları kamyona yüklemek!among,via,amid;the door opens ~ a garden=kapı bir bahçeye açılır!among,via,off
 Towards@3|his attitude ~ women=kadınlara karşı tutumu!into,via,off;~ the end of the year=yıl sonuna doğru!into,via,off;save money ~ a house=ev için para biriktirmek!into,via,off
 Against@3|~ the law=yasaya aykırı!into,via,among;protect ~ disease=hastalığa karşı korumak!into,via,among;play ~ a strong team=güçlü bir takıma karşı oynamak!into,via,among
 Versus|the case of Smith ~ Jones=Smith ile Jones davası!via,into,among;nature ~ nurture=doğa mı yetiştirme mi!via,into,among;Turkey ~ Italy=Türkiye - İtalya karşılaşması!via,into,among
@@ -1958,21 +1958,21 @@ Past@3|be ~ caring=artık umursamaz olmak!into,via,among;~ the age of retirement
 Out@3|find ~ the truth=gerçeği öğrenmek!into,via,among;nine ~ of ten people=on kişiden dokuzu!into,via,among;~ of control=kontrolden çıkmış!into,via,among
 Outside@3|~ working hours=çalışma saatleri dışında!into,via,among;~ his area of interest=ilgi alanının dışında!into,via,among;~ the law=yasanın dışında!into,via,among
 Without|~ doubt=şüphesiz!via,among,versus;tea ~ sugar=şekersiz çay!via,among,versus;leave ~ saying goodbye=vedalaşmadan ayrılmak!via,among,versus
-Excluding|50 dollars ~ tax=vergi hariç 50 dolar!via,among,with;open every day ~ Sundays=pazar hariç her gün açık!via,among,with;all countries ~ China=Çin hariç bütün ülkeler!via,among,with
+Excluding|50 dollars ~ tax=vergi hariç 50 dolar!via,among,versus;open every day ~ Sundays=pazar hariç her gün açık!via,among,with;all countries ~ China=Çin hariç bütün ülkeler!via,among,amid
 Except for|everyone ~ him=onun dışında herkes!via,among,amid;the room was empty ~ a chair=bir sandalye dışında oda boştu!via,among,amid;~ one small mistake=küçük bir hata dışında!via,among,amid
-In front of@3|speak ~ an audience=seyirci önünde konuşmak!into,via,among;don't swear ~ the children=çocukların önünde küfretme!into,via,among;have a great future ~ him=önünde parlak bir gelecek olmak!into,via,among
+In front of@3|speak ~ an audience=seyirci önünde konuşmak!into,via,among;don't swear ~ the children=çocukların önünde küfretme!into,via,onto;have a great future ~ him=önünde parlak bir gelecek olmak!into,via,among
 Before@3|put family ~ work=aileyi işin önüne koymak!into,via,among;the case ~ the court=mahkemenin önündeki dava!into,via,among;ladies ~ gentlemen=hanımlar beylerden önce!into,via,among
 Inside@3|~ information=içeriden alınan bilgi!into,via,among;~ his head=kafasının içinde!onto,via,among;fear ~ me=içimdeki korku!onto,via,among
 Within@3|problems ~ the family=aile içindeki sorunlar!onto,via,versus;~ reach=erişilebilir mesafede!onto,via,versus;~ the limits=sınırlar dahilinde!onto,via,versus
 Between@3|the link ~ smoking and cancer=sigara ile kanser arasındaki bağlantı!into,via,onto;choose ~ two jobs=iki iş arasında seçim yapmak!into,via,onto;relations ~ the two countries=iki ülke arasındaki ilişkiler!into,via,onto
 Among@3|the most common disease ~ children=çocuklar arasında en yaygın hastalık!into,via,onto;~ other things=başka şeylerin yanı sıra!into,via,onto;choose from ~ ten candidates=on aday arasından seçmek!into,via,onto
 Amongst|share it ~ yourselves=aranızda paylaşın!into,via,onto;~ friends=dostlar arasında!into,via,onto;a disagreement ~ experts=uzmanlar arasında bir anlaşmazlık!into,via,onto
-Amid|~ growing concern=artan kaygılar arasında!onto,via,versus;resign ~ a scandal=skandalın ortasında istifa etmek!onto,via,versus;~ the ruins=kalıntıların ortasında!onto,via,versus
+Amid|~ growing concern=artan kaygılar arasında!onto,via,versus;resign ~ a scandal=skandalın ortasında istifa etmek!onto,via,versus;~ the ruins=kalıntıların ortasında!via,versus,since
 About@3|talk ~ politics=siyaset hakkında konuşmak!into,via,among;a book ~ dogs=köpekler hakkında bir kitap!into,via,among;be worried ~ the exam=sınav konusunda endişeli olmak!into,via,among
 With regard to|~ your question=sorunuzla ilgili olarak!via,into,amid;changes ~ taxation=vergilendirmeyle ilgili değişiklikler!via,into,amid;~ safety=güvenlikle ilgili olarak!via,into,amid
 As regards|~ your complaint=şikâyetinize gelince!via,into,amid;~ the cost=maliyete gelince!via,into,amid;advice ~ diet=beslenme konusunda tavsiye!via,into,amid
 Via|fly to London ~ Paris=Paris üzerinden Londra'ya uçmak!amid,among,versus;send it ~ email=e-posta yoluyla göndermek!amid,among,versus;enter ~ the back door=arka kapıdan girmek!amid,among,versus
-With|cut it ~ a knife=bıçakla kesmek!by,via,of;live ~ his parents=anne babasıyla yaşamak!by,of,via;agree ~ him=onunla aynı fikirde olmak!by,to,of
+With|cut it ~ a knife=bıçakla kesmek!by,via,of;live ~ his parents=anne babasıyla yaşamak!of,via,into;agree ~ him=onunla aynı fikirde olmak!by,to,of
 Off@3|a town ~ the main road=ana yoldan uzak bir kasaba!into,via,among;20 per cent ~ the price=fiyatta yüzde 20 indirim!into,via,among;turn the lights ~=ışıkları kapatmak!into,via,among
 Next to@3|~ nothing=neredeyse hiçbir şey!into,via,among;~ each other=yan yana!into,via,among;look small ~ him=onun yanında küçük görünmek!into,via,among
 Beside@3|~ the point=konu dışı!into,via,among;be ~ himself with joy=sevinçten kendinden geçmek!into,via,among;look pale ~ her=onun yanında soluk görünmek!into,via,among

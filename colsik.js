@@ -1,2429 +1,2444 @@
-/* Collocation testlerinin yanlış şıkları: ifadeye ne anlamca ne dilce uyan kelimeler. Kelime@grup|şıklar|hangi ifadesi boşluklu sorulabilir|yan sözcüğün şıkları (ikişer harflik sıra numarası) */
-window.COLS={k:"#%&'()*+-./0123456789;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz{}",adj:{w:"abnormal|abrupt|absent|absurd|acceptable|accessible|accidental|accountable for|accustomed|acquainted|acute|addicted|adherent|adverse|affluent|affordable|aggressive|agitated|alarming|alert|amazed|ambitious|amusing|angry|annoyed|annoying|antagonistic|antecedent|antique|anxious|applicable|apprehensive|approaching|appropriate|arable|arduous|arid|ascending|assertive|associated with|astonished|attached|attentive|austere|authentic|avid|awake|aware|awesome|bankrupt|barren|basic|belligerent|beneficial|benign|bewildered|bewildering|biased|bilateral|bitter|blameless|blooming|blurred|booming|bothering|brief|broad|broke|broken|candid|capable|careful|careless|catastrophic|cautious|celebrated|challenging|changeable|charming|cheerful|civilized|clashing|cognitive|collective|colossal|combined|commercial|committed|commonplace|communal|compatible with|compelling|competent|complex|complicated|comprehensive|compulsory|concerned|concerning|conclusive|concrete|conflicting|confronting|confusing|connected with|consecutive|consistent|contemporary|continuous|contradicting|controlling|controversial|convenient|conventional|convicted|convincing|cooperative|coordinated|copious|corresponding|corrupt|counterfeit|creative|credible|creditable|criminal|critical|culprit|customary|cynical|damaging|decent|decisive|decreasing|dedicated|defective|defenceless|defiant|deficient in|definite|degenerated|delicate|delighted|demanding|dependable|dependent|depressing|deprived of|descending|destructive|deterrent|detrimental|devastating|devoted|diminishing|disadvantageous|disappointed|disappointing|disheartened|disheartening|dishonest|disobedient|disparate|disposable|disputed|disruptive|distinguished|distressed|distressing|disturbed|disturbing|divergent|domestic|dominant|dramatic|drastic|dry|dual|dubious|duplicate|durable|eager to|economical|effective|effectual|elaborate|elastic|eligible|embarrassing|eminent|encouraging|endemic to|endless|enduring|enforced|enraged|ensuing|entertaining|enthusiastic|entitled|equipped|equivalent|equivocal|escalating|established|eternal|evident|exceeding|exciting|existing|exotic|expired|extended|extensive|fabricated|falling|fan|fascinating|faulty|favouring|fearful|fertile|feverish|firm|fitting|fixed|flexible|flourishing|fluctuating|fragile|frank|fresh|frightening|fruitful|frustrated|frustrating|fundamental|furious|futile|gainful|genius|giant|gifted|glad|gloomy|gradual|growing|guilty of|habitual|harmful|harmless|hazardous|heartening|heated|heavenly|helpful|helpless|hereditary|highborn|hindering|hollow|honest|hopeful|hopeless|horrifying|hostile|humble|humiliating|idle|illegal|illegitimate|illicit|illustrious|imaginative|immediate|imminent|immortal|impaired|impartial|impeding|impending|imperative|implicit|impoverished|impractical|imprisoned|improper|inadequate|inborn|incalculable|inclusive|incompatible with|incomprehensible|inconsiderate|inconsistent|increasing|indecisive|indigenous|indispensable|ineffective|inefficient|inescapable|inestimable|inevitable|inexpensive|infinite|influential|ingenious|inherent|inherited|inhibitive|inhuman|innovative|innumerable|insensitive|insensitive to|insignificant|insistent|instant|instinctive|insubordinate|insurgent|intellectual|intelligent|intentional|interim|intimidating|intricate|introductory|intuitive|invalid|invaluable|inventive|irrelevant|irreplaceable|irritated|irritating|isolated|joint|joyous|jubilant|laborious|lack of|lasting|lavish|legitimate|lengthened|lessening|liable for|licit|linked with|lively|looming|lucrative|luminous|lush|mainstream|malfunctioning|malicious|malignant|malleable|mandatory|marked|marketable|matching|meagre|meaningless|mental|merciless|meticulous|mild|mindful|mischievous|misleading|mismatched|mocking|momentary|monetary|mortal|motivated|mounting|mutual|needy|negative|neglecting|negligible|neutral|noble|nonsense|notional|objective|obscure|obsolete|obstinate|obvious|offended|ongoing|opaque|opposing|optimistic|ostentatious|outdated|outmoded|overdue|overlooking|overwhelming|partial|permanent|perplexed|perplexing|persistent|pessimistic|picturesque|plain|plausible|pleased|pointless|poisonous|polite|practical|preceding|precious|predisposed to|prejudiced|preliminary|premier|preparatory|prerequisite|prestigious|prevalent|priceless|primeval|productive|proficient|profitable|prolific|prolonged|prominent|promising|prompt|prone to|proper|prospective|prosperous|proximate|psychological|pure|puzzled|puzzling|qualified|questionable|rampant|rapid|reasonable|rebellious|reciprocal|reckless|recurrent|reducing|redundant|regarding|relevant|reliable|reluctant|remote|renowned for|resilient|responsible for|rising|risky|robust|royal|ruthless|sad|satirical|satisfactory|satisfied|scant|scarce|sensible|sentenced|separate|shameful|shared|sharp|shining|showy|skilful|skilled|slim|sluggish|soaring|solid|somatic|sophisticated|spoiled|sporadic|stable|stark|startled|steady|steep|straightforward|strenuous|stubborn|subjective|succeeding|successful|successive|sudden|suitable|surprised|susceptible to|swift|synonymous|synthetic|talented|tall|tangible|temporary|tense|tentative|terrifying|thick|thorough|thrilling|thriving|timely|tough|transparent|trustworthy|twin|unanimous|unarmed|unavoidable|unbeatable|unbiased|uncertain|unclear|uncommon|uncomplicated|unconcerned|underfunded|unfamiliar|unfavourable|unfeasible|unfitting|uninterrupted|universal|unlikely to|unmatched|unparalleled|unpleasant|unprecedented|unprotected|unreal|unrelated|unresponsive|unrivalled|unsafe|unstable|unsuited|unsure|untouched by|unwilling|upset|upsetting|urgent|useful|vacant|valid|valuable|versatile|vertical|vibrant|virtual|visible|vivid|void|volatile|vulnerable to|wasteful|watchful|wealthy|widespread|willing to|worried|worrisome",p:"absence|access|accident|accommodation|achievement|achievements|activities|address|adulthood|advantages|adventure|advertisement|advice|agree|aim|amount|analysis|animals|antique|architecture|arguments|arithmetic|arrest|ask|assessment|assets|attacks|author|authorities|awake|award|awareness|baby|background|backgrounds|bacteria|band|bankruptcy|bargaining|battery|beaches|beginnings|benefits|birth|blessing|bodies|boss|boundaries|brake|bus|businesses|businessman|businesswoman|buyer|campaign|cancer|candidate|candidates|car|carbohydrates|career|cases|celebrations|cells|ceremony|challenge|chapter|chapters|cheese|chemicals|chocolates|civilian|civilians|claim|claims|cliff|climb|clock|clothing|collapse|colleague|collection|colours|combat|comment|commuters|companies|competition|complaint|conclusions|conduct|consideration|consumers|contact|contract|contrast|contribution|cook|cooperation|copy|corruption|costs|cough|couple|couples|courses|craftsman|craftsmanship|crimes|criteria|criticism|crops|cry|cultures|cups|curtains|customer|customers|customs|damage|damages|data|deadline|debts|decorations|defeat|defence|delay|delays|departure|description|desert|design|dessert|destination|details|device|diamond|dictator|diet|difference|differences|disasters|discussion|display|disposal|distance|distribution|document|documents|doom|door|doubt|doubts|dream|dreams|dress|drinking|driver|driving|drugs|duties|duty|earthquakes|ease|eclipse|ecosystem|ecosystems|education|election|empire|employee|employers|employment|engine|engineer|enterprise|enthusiasm|episode|equipment|era|error|escape|essay|event|events|exam|examination|executive|expectations|expenses|expert|experts|exposure|extinction|factor|factors|failure|families|fan|fans|fashion|feedback|feet|fibres|finish|fire|fish|flavours|flight|flights|flooding|flowers|fluids|follower|footnotes|footsteps|forecast|forest|forests|forget|foundation|fraction|fraud|fruits|fuel|fun|functions|funding|furniture|gases|gene|generation|generations|generosity|gift|gifts|glass|glassware|glimpse|gloves|goal|gods|gold|gossip|governments|grace|groups|guest|guests|guide|hair|handshake|happen|harm|headache|heat|hint|hopes|hospital|hospitality|host|hours|hypothesis|ideas|illness|illnesses|image|immigration|impact|implications|incidents|income|infection|infections|information|ingredient|injuries|insect|instructions|intent|interface|intervals|interview|investment|items|jewellery|jobs|journey|joy|judgement|key|kitchen|kitten|landscape|languages|lapse|laugh|layer|laziness|leader|leadership|league|learn|leather|leg|legacy|licence|lie|lifestyle|lift|listener|location|logic|machine|machines|magazine|mail|management|map|margin|marketing|match|materials|mathematical|matters|meal|media|medicine|medicines|memories|message|messages|messaging|metal|metals|methods|migration|milk|minority|minute|modules|month|months|motion|mushrooms|music|nationality|navigation|negotiator|neighbourhood|neighbours|network|news|nightmare|nitrogen|noise|notes|notice|numbers|nurse|nutrients|obesity|occasion|occasions|official|online|onlookers|opinions|opportunities|original|outbreaks|outcome|pace|package|page|paint|pair|pandas|paper|paragraph|parent|parents|parking|participant|particles|passport|path|patient|pay|payment|penalty|permission|phone|photograph|places|plans|plant|plants|plastic|pleasure|pleasures|poisoning|politician|politicians|popularity|population|portions|possibilities|predecessor|predictions|preparation|product|products|progress|project|promise|proof|property|protesters|punishment|qualification|questions|queue|rabbit|range|reader|reasons|record|records|recovery|reduction|reference|refund|refusal|relatives|remedy|reports|reputation|request|requests|residents|resistance|respect|responsibilities|restaurant|results|retirement|returns|review|ride|rock|rooms|ruins|rule|rules|run|runner|salary|sales|sample|scale|scenery|scent|scholarship|schools|screen|sculpture|search|season|seat|selection|service|services|settlers|shoes|shop|shops|shoulders|sick|sign|signal|signature|size|skill|skills|skin|slices|smell|smoking|snow|societies|socks|software|soil|solution|solutions|sorrow|speakers|species|splendour|sports|staff|stage|stain|staircase|stairs|start|statements|statue|step|stones|storm|stroke|structure|student|students|studies|substances|suggestions|sum|summary|sunshine|supporter|surroundings|survivor|suspect|sweeteners|swimmer|swimming|symptoms|systems|talk|talks|target|taste|tears|technologies|technology|temperature|temperatures|terrain|theft|thinking|threats|ticket|timetable|title|toilets|tool|tools|topic|tourism|tourist|towers|traffic|transport|treasures|treatment|tree|trees|trend|trial|tribute|trick|trouble|trust|tumour|twins|universities|university|variety|vegetables|vegetation|venture|version|virus|vision|visit|visits|vitamins|vote|wages|wait|warning|waste|wealth|weather|wedding|weight|welcome|wildlife|win|wind|window|winds|winner|winter|wiring|witch|wording|workers|wound|writing|yoghurt|youth",
-d:String.raw`Important@1|)c#/#e(p(D&Z'G*+)t|1111
-Significant@1|(B)U(p#Q(u*k)T&u&n#w|1111
-Critical@1|(/'])e'G#B*2*+(4)t|1111
-Vital@1|*Y#^%C(('}#.)^*2#W|1111
-Crucial@1|([)c(L&N(f(P&D(D*h#8|1111
-Paramount@1|&o&<(B(p)U#Q*l'))q';|111
-Principal@1|)e#w'}*h**&p*2#k*'*q|1111
-Central@1|&**N*+')(L(a#N'G)t|1111
-Pivotal@1|(/(7*q&D'G&**2*+)t|111
-Necessary@1|#v*(%s#')'&<'6)C)a(B|1011
-Essential@1|#q(1(p#l#J*c(4)t&O|1111
-Fundamental@1|'5)r(p&?)/&T#m(F((&e|1111
-Required@1|%Y)}#d(v({)7#q(l#Z&X|1111|*=(E#@#z(0,,&-)L#w(K,#z&D's&P(E
-Basic@1|)R(*(p)0#^*m#>)t&O|1111|&d(>%s(w%a,'O#w)g(K&m,,&3(=*4#x*a
-Primary@1|#v%a(q(s(3)q#N(p(f&0|1111
-Indispensable@1|&[#/)c)q)r%C&Z(D#J&r|111|&-'O(W#=(K,(Y*<#j#J).,
-Prerequisite@1|#6*u#%)}'/(g#&(1#f)U|111|*%&H#p'<)[,(m*]*u)e#M,&Q)k)Z(L#p
-Strange@1|%W&H)1%9)8%l*V)/&O|1111
-Unusual@1|&o);&['](U&+)T&n%l'D|110
-Odd@1|&@&{#=)h#W&O)t|1111
-Weird@1|%?'@%B%=*U'L%6*r)p%O|110|*#*)*>(s(4,,
-Bizarre@1|#4)>&o&6&c&*&}(?#3&O|111|)b#1&c)c&.,&'#+(v*g(F,)<*t(y)m*P
-Abnormal@1|&C)>%9*d*i(Z&6(?**&O|1111|*K*M'[&;#d,,,
-Uncommon@1|)S&_&>'a&R)k*o*q)t|111
-Peculiar@1|#z(-'{)0%C%l#W)^&O|111
-Massive@1|#Z({*7**(a&e(?*f#3|1111|'t#}*d(N)%,,)3(V#-'b&o,&2'q#;&5#A
-Huge@1|*a*'(p&q#l'G#X*;(4)t|1111
-Vast@1|'Z&@'+'*)a*'(C#i'0#w|1111
-Immense@1|&o&l#I'**Y&d(p)a(f)V|1111
-Giant@1|%G);%o#C)a#c)0*Y*t&q|1111|,%*#i&R&?'},#a)o%(#U%v,%x%k*l&+#1
-Gigantic@1|#)%'*E&1'Y'k%1%<(c(2|111|%4%O###('@,'g(+(?(p)a,#f)V%G&@#9
-Enormous@1|*(#Z%q)C%t*<*')w(m#8|1111
-Tremendous@1|#v&o(p(q#w#^)r)<&p)e|1111
-Colossal@1|&P)6'q*0&L(2#M#1#Y(5|111|'6%&%{&U'],(T#'%Y%b%J,#%#E(1%-#=
-Mighty@1|'u&9)x)?'^'E)+'M%e#h|1111|'9*B)*)v)',#0#>(i(*%?,*J)n'C'o'1,%W))%S#}';
-Compulsory@1|)}*S(L#w)r#T'}#X*2)t|1111|(/#s&k(4*{,,%H*W)b&l*^,
-Mandatory@1|&U(@*C%G'7(r(t*4)=&(|111
-Obligatory@1|)))S*O&V)q*m(f&r&y&Z|111
-Enforced@1|#4*9(p*o#V&N(P&c)#(u|111|#y#/#4%U%y,*h'e&q'H+.,*N'x&S)q%B
-Imperative@1|#J*c)i&*#S&Z#8)N#.*+|111|,#F*I#h'*#D,
-Sudden@1|#v*9(a(p&N(f#m#B&e((|1101|*M*i*K&2%;,%f%)&%&F'h,,#3'Q(W&-
-Abrupt@1|%f*Y*k#m%C&p*f**#3|111|(x)7'R#8'Z,#y#4*s#3&m,&*&Y)7'{)a
-Hasty@1|&o#e#?)[(p*t#0'5)@&N|111
-Urgent@1|&Y#l#J#s#X**)^*;*+*2|1111|,)2'='k)P)s,#J#Q#<*w%[,*u(])'%Z%V
-Immediate@1|&^&o#9)<&D#B*2)t|1111|%o'K(g(#%A,&('e'L'W%m,+%'w(G*?)},
-Close@1|&w(Z&Y*=#J&;(4)t&O|1111
-Approaching@1|*('*#a({)W%s'#(O&x#'|111|%u*l(9&y+(,#j#D)G&X%o,*n(6)B()&j
-Near@1|&[*<#S&*&e*f)h*2&O|1111
-Steady@1|&R(v&o);(7&{)C(p&I)n|1111|%g&3#K#+&0,*j&7&o&;(O,'9(s*V'[)Q,%S'G%T&c'(
-Stable@1|#9#^#N&n)<*p(u';)r'D|1111|(3)i&{)F*x,)R#])p)]%A,).%x*<&v&2,
-Consistent@1|&o*t(p#J)<*;'}#T#s#.|1111
-Fixed@1|(7&c&w(f#0&u'G*h*+|1111|'Y#-(r#i&+,*H&u(e(B%#,%2(/%R#d&+,%4'T'p*P'R
-Persistent@1|)*)V(p*h*q(F*c#3*;)^|1111
-Constant@1|&4#v&C&o*9*%#R(Y(p(q|1110
-Regular@1|'-)}#}&k%o'B'.&o&X(1|1111
-Abundant@1|&8**&@)N&O*p(s%l#k#s|1111|*#)U(.'c)^,,,'b%w'g(V'X
-Numerous@1|*S&o'2#Q&c*l(p&?(a)q|1111
-Plenty (of)@1|(/'_(7&+*@'G)q#W#B|1111
-Plentiful@1|&v'O'A(I%N(A%R#r'r#a|111|,,&>(?)C*B*Z
-Ample@1|&c(f#0'G*+#B)h(4#W|1111|'S*h'}*S%6,&>#Q(<'S*j,)v)z#h&r*P,
-Considerable@1|#%&o#c*'%q#=)V#Q(p&?|1111
-Substantial@1|)}&o&X)U#?*Y*t(p#=&?|1111|)g&m&-(K#=,&C(J(g#T)@,+('H&E'G'V,)?*]&x'L(#
-Copious@1|%8)z%(&'(A'/)g%U(['a|111|*;%8''+*%F,,)N#X(_'F(%
-Amazing@1|(T&>*a#Z&o&['3%}%f%t|1101|)w'&(M'%)^,*(&^&''-%>,,
-Astonishing (at)@1|#=(q&d%Z(v&>&r#>*t(P|111|)u(.%K&^*),&e%.)3#_#1,(P*m&Q)N%@
-Beautiful@1|(-&l%9#b&s(?*c#W&O|1111|)6%2*T%O'6,#5'2&.)n%&,,%{'i&F%P%E
-Breath-taking@1|)z%0%X)O%J#6)o&>'{)>|111
-Brilliant@1|*n%b%V%S&&)G#b'<%t)0|1111|%*&U%.&.'6,#0#>(v%W)m,*g(4'2*_%J,'z*w*S)J#0
-Fabulous@1|)l%)(e#a'{&+#0*@&u|111|%k'7'J'c*^,%f*d)O'3&0,)*)_(r%y#^
-Fascinating@1|'i'F(-)s&>*a&^(T)Y'{|111|)S)b'U*a*},,*/*s'O(W#=
-Great@1|(e(p&y#.#3&*#X)N)t|1111
-Impressive@1|*a'%&>(v)C&o%t(m%f(u|1111|(7(T)p*I&r,%@(P(E&Q%C,*/*s%-#=,
-Magnificent@1|&>#*)s%J*7)A'E)E#I)R|111|&6%Y*B)<&%,*M#[(5&'*),%w)Q(H&F'f
-Outstanding@1|*[%t(m(u&q';(q#X')#>|1111|&1#s'{(U'=,)y&H&T(A*9,&{)x++%N*<,%]&z'[&{(5
-Picturesque@1|%2)9*Q)z#+*L&9&3%&'l|111|)c(-)6#((t,,(o'}(t(V)2
-Remarkable@1|%f'3'5#='D(?&T)^&O|1111
-Striking@1|&@'5*W&q&0#S#8*c)i#W|1111
-Stunning@1|)G#6)R)L&0&Z%P%C'D&Y|111|#J*2&A(?&#,&('/*d%Y'?,
-Wonderful@1|(e(/&+(f#0'G&w)h#B*+|111|#o*C(j%R(c,)*(+'-)w*h,&f*g%H#'*Y
-Spectacular@1|)H([##&>#%*a(v%I#6's|111|#Y(X#2*M(<,&^)e(M(.#+,
-Charming@1|%w%/)I#D)F(}%9)8*i*@|111|,*4'q&U(r%g,
-Alluring@1|#Y'&(/%l']&D)^)N&O|111
-Marvellous@1|(<#b%9#^)3&8%t*p#s#.|111
-Hazardous@2|#])1&8*(&p#s**(Y&X)N|1111|%/*k&R)U%U,*p)H%8&B)[,,
-Harmful@2|)1&8&p#s)N)h)L*<%q(U|1111|)f%D'+,)5#e#k'A'N,(D*O#F,(_(h)q)X(6
-Detrimental@2|&8&p#s*f**)N&d*<&n(q|111|)g*/&m(K(W,,('()&S#n(2
-Perilous@2|)')1(?&8&p)h)N&[&n']|111
-Malignant@2|(w*L'k(&%&%/(k)I&4*F|111|%W(]#y*E%O,%X&<(C&s&4,
-Malicious@2|*7&p(?&C#s(H'+)j)h(*|1111|+&*#(y)v&M,*Z*[#d*E)<,'w#M#b%x(9,&Y)c#/#J)R
-Poisonous@2|%p&9(d()#P'=)I(M%<'v|1111|(d*J*()7(*,(z)&&g**%+,)%((%/)a#(,#)){)4&@&9
-Harmless@2|)1&8)N**'])##m%C#S*q|1111|'a+&&3'g&M,+/(y(s&2)G,,(-%K)P*}*l
-Benign@2|%Q'#'6)g(-#<%0)&&m%T|111|#i&q&.#D%1,#u'o'w'e*),
-Kind@2|(_)Q(;)h)R&@&>*W*@#3|1101
-Gentle@2|&&'B(?(/)[*@&;*m*c|1111|))&o)O%0#},&>*5)'&7(H,*O#&%.(s)U,*t%&&*#o#4
-Helpful@2|)h(#)q&r*h)@)e*q&}#B|1111|'M&f'i#Q'{,&J(5'{%.,&J'{(5%.,(/#-'&)}*&
-Innocent@2|'u%Q#;'a)G**)h#I&T|1111
-Naive@2|#s&+(()N&I&}(4*;&O|111
-Talented@2|'H'U'R'M(6*r(Q(N))(W|111|&6)0))%H)3,##*u(o(7#},
-Gifted@2|)j#g)@#q)i)S(<(T)0(1|111|)6#](v*J'c,%S(d#I&(*V,%5#m&W#?'d
-Skilful@2|(A)7#d)Y#q*S)h)n)0)V|111|']'L(]#M'Y,'Q'3#w*/(K,
-Capable@2|#s(?&{&I%f*d*k*=(D'}|111|,)R'X'k*P'*,
-Proficient@2|)E#6(O#%&m%Z)C&>&I&l|111|,%7*1)?(#'P,
-Versatile@2|'?%5'i&G*r#_*Q%F'F)I|111|*k(R%W##%6,%*(t'Z(x&%,'z%g#1*a*S
-Competent@2|(8#](u&5)j)h)s(B)A*[|1111|(*)i%o#^(J,,'s*%(6&]%v,%7&i#s&I&C
-Famous for@2|%5*]'i'=&J(S%6(Q#K*A|111
-Notable for@2|*K#]*u#a*B)h(Y'{#%'s|111
-Well-known for@2|*1*G*K%N'j)1*B(7(u)A|111
-Renowned for@2|(t*K'4&#(7#6&w(.*7#O|111|#l*S([,&h#l([*S,%'#l(r([*S
-Celebrated@2|&w(#(f&Y(F&}'}#3)t|111|)Q%Y)0'I)m,(N)b(M'/)E,#;*B&e*W'6
-Leading@2|(q*d#^*=((&r*2*+(p|1111
-Prominent@2|))#2(c&w&y*O*m(p&O|1111|'#)l%>%k*E,&M(d%N'V*#,)z'&%y'_)w,)L#%'3%d*/
-Distinguished@2|%J(K'F'A#4(&'8*-(?(;|111|*Y%E#t*z'G,#[)E'h&{%Y,*Q(X*F*q*&
-Prestigious@2|*&*>#5(n'U)]*C&x'J(z|111|%i)_)I(}'7,*{(U'?)n+(,(F&^'f#;#2
-Illustrious@2|#2'g)J%v)Q%J%S#Y&.&y|111|*u)**>'a(a,(p';%y'C#V,
-Eminent@2|)O'^&m)S(9&S(-&w)d*-|111|*g'9'R*w)),(-*]&F)l'],(b(q+##S&a
-Distinct@2|)h'**o(C#i*a'0&V%l%t|1110
-Notorious for@2|#Y'q*f)h)*#m&;#B*+|111
-Infamous for@2|*e&P(k'g*.%)%A*g&g)&|111
-Lucrative@2|*K(I&I%f(q#T#l*;*2|1111|)%*7)v*5+%,'K%[%x*4%j,'t%T&t'k)i,
-Profitable@2|*K(8(I(J({(u'X'.'_#&|110|#T#h(g#J({,*Z&)#C(9)K,
-Gainful@2|(7(T&w(u#Z*^)C(l*<)n|111|%;#A(c%Z)@,&E'S%1#Y(j,#A%U'-%;*}
-Fruitful@2|*N)N*[&?#=#^#N)r&^&Z|1111|)J)'#Z*o%H,#D%3'b*^&},,*j&)*K#K#b
-Successful@2|&{&y#O'5)i#8#.)t&O|1111|++'W)b*I&v,++(c%o%A%u,,)]%T*1&k'H
-Profit-making@2|&#*S'.);&p(?(H*P'+#&|111
-Thriving@2|#<#O(*(?(H&7#&#'###i|111|#x(Y*['[#Q,)3't)I'X#5,
-Flourishing@2|#&'s&I##(m(P#T'}#X*;|111|#<&2'()_(u,&5%q'B*a&0,
-Recurrent@2|)')f&g&p(.(?*@)N)h)7|111|&])k#n&H(A,&I)9+.&#(G,)g*s(K&m#=
-Repeated / Repeating@2|*5&w%T&p**(?)N)n)[)R|111
-Ongoing@2|#O*S%q'X#v)e'x(U#}&w|1111|%m&q(})p&X,'w'P#Y)@)s,'d)r*X'D*%,)w%Z)e'=*7
-Continuous@2|&p&8#s(B)N&7)n#Z&d**|1111|+%'E(3*Q#A,,'*#Z&_)R&C,&y%V(J#D'P
-Non-stop@2|#[%d%&(M%L'Y'u'I*T'^|111
-Uninterrupted@2|)>&p**(C)R)<#.)t&O|111|&Y(4*B(m*d,)L#3'Q*s&-,
-Little@2|)4(f)q*h(4*2*+#B)t|1111
-Few@2|(r#*&F#O)}&T(4|1111
-Small@2|)f&g&p'+'**f#Q#%*'&d|1111
-Tiny@2|)f%o*N**)E*6%I'**a*9|1111|#8(o)2#d(Z,*s(W'O&-#=,(h%G)H)t&S,(R)7&f%/*J
-Meagre@2|(I'6&##]&g)f'p)W&k#s|1111|(=#/%S&3%?,)D#g&P(w'',(=*(#&#7)2,*.*A(b)1'N
-Minor@2|*@(?&*(((a'}*q&r*2*+|1111
-Slight@2|&8&p)C)N#s%l&N(C(U#w|1111|#]&;'B#q*),%{)u%g'p#/,*t(s)Q'f*d,%3#1(@(**<
-Slim@2|(u#O#s)N'_*o(m&V%t)@|1111|(O%4#x(a(-,(=*{'_%k&e,,(=*l(o&3(N
-Subtle@2|&8&p#s)N%I)C)U*o*l(B|1111
-Negligible@2|)f#s&p%I)w*f(C)C(B)N|1111|#x&(&E#8&z,#d&t+(&7'E,'^&J'{,#u)x&/'Y)9
-Trivial@2|)S)N&{#i)8)**i*@*V&+|111
-Insignificant@2|)f&g&p'*'+(E*f)N#Q&d|1101
-Unimportant@2|&[)N&?#l'D&o)^*;&O|111
-Valuable@2|(u%q)L#%'2*l)}%t&^&q|1111|%m*q%V)K&v,'##F'[(9*z,%x'&#C+(&C,
-Invaluable@2|'{)h#%&?)r#^#>)}&Z)<|1111|(#&q*Y'%).,,'i#h'k'X(G,)L*/(K'O(W
-Precious@2|#L'I%N({#a**&+*@&u|1111|)1)5)D&w)H,'5#k'F(h(A,(?(<#}'h*a,#e#a*b)1'<
-Priceless@2|&'(T#Z&@*^)A(1'9*<*/|111|%2)v%R(U(m,)g&-#=,&u#@)N#p%C
-Irreplaceable@2|%R)3)f*/(V*l%P(u'_'3|110|,'B#Z)s%A+/,
-Inestimable@2|&#)f(V*K(7*t)E%}(B'.|111|(3'U#Y)}#j,)g&m&-(K#=,)B''(0*@&T
-Incalculable@2|&g)f'+&8&p**)N*f#s(Y|111|)m#-(/%6)u,+&%o({%7)E,)X(6%C&T&Q
-Prosperous@3|#?'<##*%*/)<(D&T*2|1111|(H(('-(N&[,(V#;'1(H'J,*w%]'p)b'7,&.'/(]#;)%
-Wealthy@3|'g&#*)))*b&.##*%*2|111|'9&A)a*C*E,#c'u%I%X*N,
-Rich@3|)u%D)Y)3*N*Z#i(H#C#?|1111
-Affluent@3|#i(H##*%)Z#/)}&+)V#}|111|)a';)))0*T,(t*k%S&>)l,)(*U%L%v&]
-Well-off@3|#n(6%i'g%S(@)K#K'J(N|110
-Flourishing@3|#&'s##&I(m#T(P'}*;#X|111|&5*<#<(#)_,#2%N*F%x%P,
-Thriving@3|#<(*#i#&##(H&7#')a#c|111|)0*[(g'1#A,#4*5&)*Z#Q,
-Blooming@3|)_'g*G*T)u)l#*&-(^%s|111|'}'I(R*_*4,%h'y*+(B'N,(y#o(x)>(@
-Instant@3|*p)w)4#^&u*=';%C)<#T|1111|%u&K'*'i*Q,%O(/&}%)#d,,*W#]*P#-)<
-Quick@3|*[(g'B*q'.#3(*)')1(/|0111
-Rapid@3|*V&.*Y&u(Z&D'}#X**(4|1111|#y'}'V%[(v,,,(+(d#y&_#[
-Fast@3|)C#&(l(8&Y#/%I)L&X'&|1111|#G%0&?'a'Z,#G)T&''R)3,#>*g&f(F*k,
-Swift@3|*q*p#3%C']')'D#T&}#s|111
-Prompt@3|(y)7#e*q#3*p#g&c'](3|1111|'M#M%e*h(J,,,&#++*7*]&^
-Various@3|''*@*V#8(.*p'{&0&T'G|1111
-Varied@3|*'#8*p#]&V'2*l)0)r(L|111
-Diverse@3|*'(g)Y#i)3&l%s&e'*)R|1111|)g#w'Q*/*s,'L)^)C(.&A,*p('*b&n&j,*p*@*9(2*m
-Divergent@3|*'#i#8&['{'9*l(#(U#%|111|%L&p)X&j*R,())Z%L)A(A,
-Assorted@3|*]'1*U)9&j'f'l(r#A%h|111|'n&8%z&&*H,){(C'n)4)&,)8(z*H#?)&
-Miscellaneous@3|'O%U%D'f#r%Y'/(o)A*'|111|%#)[#@(P(0,#g)[)t''#z,#3'3#w'Q&m
-Separate@3|)d&s*l#}(a&*#J&T&o)i|1111
-Versatile@3|'?*Q%5&G#x*.#_&K*r%^|111|&Y'/(X(j*>,&6*d*t#u&0,(+'g(t)R*[
-Different@3|&n)##S%C%P'D&T&Z(()^|1111
-Novel@3|)[*p*^)T#3(?#s#X#S*;|1111
-Innovative@3|)o'&#8'B*q&w*p&7#3&@|1111|*&#&'H&q#q,'=&#)i#s)p,)(*X&]+#*%,#4#w)g(W'O
-New@3|#r&#([*'#d(^*@)Y({%o|1111
-Fresh@3|#@)x)9(W()(A)l#z'4#U|1111|#('b*4#'%>,&Z#%(1(x%d,%*&R#8#{*T,%{&*%&%S%m
-Latest@3|(S#&'j#O&w(*(^'B*7%}|1111|)j#U&W(S%M,(d*E*w%u'=,%2*()c%e&%,(c)7'c)x'_
-Unique@3|&w#6'<'x%})})4*W(u%t|1111
-Unprecedented@3|*q(V%s*f#3(7's(Y*9)n|1111|#b(M)m&y)Q,)L'Q*s&-(K,&H)k*X*f*6,*?(J&I)I*M
-Unparalleled@3|)H(T&w#6'x'<##&V%t*W|111|*j'o(a)e#2,(u%?)e)}(4,
-Unrivalled@3|(g#8*p#&*t)L*/(l'2#%|111|'J%J)3(T'L,)O*<&F*5*I,)g'Q*/*s(W
-Unmatched@3|'4#8(7'{'s&>*p#&'x)C|111|'2*Y%]'p'Z,#<&7&1(?%i,
-Matchless@3|'n*T*B#i*u(g#a&w)R(*|111
-Adverse@3|*p*q)''6(U'0%l&n'))T|1111|*%&n#n*b)N,,'Q)g*/&m(K,)g'Q*/(K&m
-Harmful@3|)L*<'0(U*p&n)1%q')(F|1111|%D)f'+,(8#)'A#O%M,(D*O#F,'.(_)q(6'F
-Damaging@3|&e#8*f*p)L*a*d(m'2&0|111|#/&+&E*i*K,#T#l)S,''(6&j&p)A
-Negative@3|)'*V)1)T#l)/)#*c&8&0|1111|)Y#b&/*Q&),&]#n%@*R*X,#Z+(*W)?%V,
-Destructive@3|(P&6)>#f&e#3(s*i#9&p|111
-Detrimental@3|(C*p*f*<(q%l&d')&Y';|111|)g(W*/&-(K,,'D)H&N*%&L
-Disadvantageous@3|*p&?#0&Z#T(F'G#S*;|111|(}#Q'H'&%;,&n*R)H*m*b,
-Deep@3|'a(2&M%O'I(5'k%%&H'm|1111
-Bottomless@3|#@#L%N&m%D)C(^%s'd'c|111
-Profound (impact)@3|#3)@*='D#k#X*;(p)t|1111
-Neutral@3|(C)E##*o'5#/#m(F#>'}|0111|,'#(3#u)p'*,%i&0'V&r'(,(i%w#-&_)u
-Impartial@3|)7&w%T*5)a*o#e)j*q(?|111
-Unbiased@3|*q(0*p)U'%&m'2)k#v(U|111|*g)6%&#I)x,#v*8#R*v,'M*[(i&t(5
-Unprejudiced@3|)g)G%0&y*q*=&D%9&;|111
-Objective@3|([#e(0*7*V*q#8*f&X#3|1101
-Fair@3|'6(7#O#Z(0*f#d%I*q%}|1110
-Indifferent to@3|)S'##8&e*f*6)k&+&N&0|111
-Overlooking@3|&e&l*p);)c)U(B#]%Z#c|111
-Neglecting@3|'g*()k*7#%)})c*m%P)s|111
-Unconcerned@3|&H&{)8#/&+#s&;#B)^|111
-Insensitive to@3|'q&e*f&[*6*d)#&T*;*2|111|,)'*h*{#7&#,#j)<(U&o+&
-Unresponsive@3|*O&e#v*S*f'6(Y&<*p#c|111|'^&J'{,,&2&k%i*K)}
-Untouched by@3|(9*)*g&.)b*f##)8*k&^|111|)n%)%>(V)J,*O%P(s(5%.,'g%E%b'R*i
-Careful@3|*[(l)*#N#Q%q'_#c'0*/|1111|,)'*I%[(Y'h,,(+#y%y&e'*
-Cautious@3|'&(U#}(L&q#N(u';)T#V|111|)w+/'W(@%1,&f'1&x*4%U,
-Watchful@3|%n%**H%M#(&%%.)6%-)-|110|)#&=&Z#E#%,)#)+&=#E#%,
-Alert@3|*V)b)8%a)/(s(3&8%l)<|111|,(D*O)e%.,
-Meticulous@3|#'*S'_&d)V#Q#}(f(a)q|1111|,)##w)g'Q*s,*u#q*q)_(4,
-Attentive@3|%w#q#}']&y(L&c#l#X&;|111|%3)m&q#t)R,)C#s'c*W'[,
-Temporary@3|#e)o&k)E#8*p#Z)C###]|1111|&+&E*_&_%A,'V*^'S#T&z,*z&X';(g&t,)L&-#=
-Momentary@3|%W)S*q&e#3*f*Y*W(P&N|111|&.(v&;)u*j,%-#%%d'Q(W,)w(I&;#1#2
-Brief@3|#p'T'o'y(9*1'a*G#*)g|1110|*>&**w&?*C,'}'a*B'b#I,%&(j)a#8&l,
-Interim@3|*G'7(y(9%_);&5#?*f*S|111|'_'=#-#F(G,%w)%&r&#)K,(d++)z*?%H
-Tentative@3|#0#w%f)*#3#V(F*h';'2|111
-Disposable (product)@3|*B)3*O*'(C*(#i(V*V*@|1111|('(6(2*m(L,(''')y*X&T,,'T)v%R#x*Z
-Clear@4|(P%l*Y#0(U*V)##s*q*f|1011
-Explicit@4|&X'+(g)R*u#C'%*t&m(1|1011
-Apparent@4|*N(a&^#9&D&}*f*+)t|111
-Obvious@4|(0(a')#T&*#X*;*p)h)N|1110
-Evident@4|)R)>#%*W*^)n&{'{')#=|011
-Transparent@4|'0*S'6(/*Y&I)**k(U(L|111|#D*Q#Q'U#j,#C*l#<)R'P,+((G)]'*+%
-Lucid@4|&[']'5%C*q&;)^#W)t|1111
-Hostile@4|)Z(L';*c#X#3)t|1111
-Aggressive@4|'B)V#N)q#m(?&r#X)t|1111
-Antagonistic@4|&8&6*c&e'D&D#W&y(p&O|111|&U)^'w&2(J,,)V%F&<)4&9
-Belligerent@4|*b&.*9)0#V#9*c)^(p|111|#>#'%e'M&5,%X&9*N*f#m,
-Inhospitable@4|(#)L&m'D);'s*d&0(.'*|111
-Random@4|%R#;&#(J'Z(o'-)R&B)'|1011
-Haphazard@4|)0*m(D#J#8&;)^#W&O|111
-Accidental@4|(P(v%T%Z#Q#V#8#w)e(a|1111|*)(.(t#i+/,*)*h#J'T%[,%k%3)s&K*I,
-Incidental@4|&X#Z'0*W)E(l&l#'*P%I|111
-Arbitrary@4|*t)W)d)o)b)j)A)s)c&{|1111
-Poor@4|*K'.(Y)V#I'0(m'2*/#}|1111|'.'x'u%X&d,#+&R(?)O(m,)T(('-%g&e,'l%(*+*H'A
-Impoverished@4|(I*b(V%s'#(E);)3*'*6|111|,'u'.(_)D%X,'9(9(p#;*Z
-Underfunded@4|(J'g(y))&.'X%t'0&g*P|110|'d'y(e's'.,,
-Broke@4|(/)#%P'5#m&Z&T((#s*+|101|,,%/'z(F))#5
-Needy@4|%R(e)d&R&s#%#I(<)0#k|111|)*)2&U&A%7,,(n'd*D)()1
-Humble@4|'_%P'5)4#/(u&y%C';(Z|1111|'/)0'(#o&7,'g%W*>&?)6,*g#0'?&6%/,'r)V%5#B)4
-Moderate@4|(H#}*%(m(s%a)Z#=#N)r|1111
-Modest@4|'_*/(a(m&V*=(Z)<*f|1111|(7&3%)#](V,*y%'*S#l#T,&;#^+(*M&x,)3%6#+*j&1
-Average@4|'Z'/(I%Y%D%N&X%U#r(7|1111|&Y#i%?%4%g,,,&Y(((O#}%U
-Real@4|(.)j#g&6#9***p)t&O|1111
-Actual@4|&N*h&e#B#8***p)N(4|1101
-True@4|&b'R)K*X&G&3%E%+%b%S|1010
-Genuine@4|&o#J(p&*)N#X&})^*+|1111|%d#w'Q&-(K,*(*J&>)v*w,*a&U)z%7&e,(U(Y#s*#*)
-Authentic@4|#C&X(o%}(J(8*t'0#d%o|111|,*Y*{'#&U*u,(E(P*H%v*p
-Original@4|*W'<*6*a)s)0#8&w#.*p|1111
-Unique@4|%}#6*W'<)4'x%t(u)}&u|1111
-Concerned@4|*N#i&+&8#X*c)h(p)t|1111
-Worried@4|&U'=%5%=%g&%#@%](x(w|101|,,%*(r#G%>&*
-Nervous@4|(h)C%f'<*V&Y*q#3(p|1110
-Anxious@4|%('P%Y(h'j*5)W'p)d(O|111|,,)n(y&7*g(@
-Apprehensive@4|({)k(P&C&m#&&l*W#''{|100
-Fearful@4|&R&{(f&**=*f(()i)h*2|111
-Distressed@4|&l)A*N*O*d)@#}&y*i&D|111|,(%(_)D)d(),
-Disturbed@4|%L#D(e%R(2'n*-(K&R)&|111|%2*d'Y#5&.,)*#(&2'@*i,*O%J%.)U(s
-Uneasy (about)@4|#8%P&6(F&e#B*f*+(p|0111
-Prejudiced@4|%A&_&.#O*[)8#/#.(p|111
-Biased@4|'p)T#l&e*c*+#W(p&O|1111
-One-sided@4|*t(P(1#})*)[(s(u%q&q|111
-Partial@4|#r#C({%}*t)E%s%I'x%o|1111|*^'k&v&I#/,&{&o'L#V#Y,#1%;+/&E*z,
-Dangerous@4|*<&T*c(?)h*2)^#W&O|1111
-Risky@4|#O#k&<#i(l*<&{*[&I*d|111|)P#o'c*}'&,#8#')x(]&#,)%'=&+)I(*
-Unsafe@4|*B(T'&'0(.&l#]#k(l'X|110
-Perilous@4|)1)'&[%C&n'D']&8(F&T|111
-Reasonable@4|&c)4#0'G*h*2**(4#W|1111|(9#J%Z++#Q,&C(9%A*W(I,(#&/'h#h%j,#j*a+.+/(#
-Logical@4|&T*2(a((&p&D*h#B(4)t|1111
-Rational@4|&^#8&D*h#B&**2(4)t|1111
-Acceptable@4|*i#m#s&;#3#X*p)N&O|1111|*&#J#<&K'E,)g&m&-#=,,#t%1+((3#C
-Plausible@4|#k&[%l*q#s%C&;#3*c*p|111
-Sensible@4|)o&{)})/&Z%l%P#0)@']|1111
-Practical@4|%}#k(H(l'x#%*[)C'2%q|1111
-Sound@4|&D(/&y*q)1**&N&;#3)t|1111
-Vague@5|&'#y)g&K&&)Q*5%S&S)G|111
-Ambiguous@5|)4)/&0&N)M'2&Y#S(4)f|111
-Unclear@5|)b)k&g*l&c)/(0%T(4*N|111
-Obscure@5|&s)j)A#g)8)@)i)h)t|111
-Implicit@5|#f(a')(#&{)c)n'2(Z)V|111
-Blurred@5|)k&c&0#S'#%s'3)R*^)[|111
-Opaque@5|*Q(t*R([#7%Y*u&))Q(-|110|&>'C%4*5%O,((#2'/*>*4,
-Difficult@5|)j)1)@)e(u#s(F#X#.(p|1111
-Hard@5|(4&+(f&D&o*;)h*2#W|1111
-Challenging@5|)Z#>&Z)@&})e)q(()i)h|111|&t++)x*a)Y,'&*?%u&e%[,
-Demanding@5|(4*O&I&q*@((#B'}(p|111|%m#A%x(J'=,,*]';&0'*#-
-Tough@5|*9##%P&D#8(D#9&o#.|1111|)P)O(u%J#y,'-)3'1%E%Y,#f*c*3'8#?,&f#0#>(=((
-Tricky@5|)/&Y(4)T)e(F&p*q&o#s|111|'])m(/)_*{,(t*w(7)I'e,)2(O(Z(]'T
-Laborious@5|)n(l(4#=&?&u)@%C(F&}|111|)^&o%q*o'h,(H*7&v)^*z,#t*<#F'L'U
-Fertile@5|(**6*9#/*t&D*f)^*;|111|'I(-#i&A#5,'b'9'_*_#1,#&(<'J%k#u
-Fruitful@5|*[&^#=)r*N&?(4#N&r)<|1111|)'(c'6&2&1,#K#q&U#2(g,,#s#;*I'c*F
-Productive@5|&#(Y(V'))E&m'.);#'%Z|111|,%l*%)Z*X&S,*#%m*^#&*}
-Prolific@5|)O(9'o'J*_'y%7#_&c&5|111|*k'}(o(F)7,,*k'9'}'?&F
-Arable (land)@5|(^#a#S)3*6%Z&d*/)L#i|111
-Lush@5|%U#r%D&B(^*u'#({#C#a|111|(t)C*Z%P%),,%&##)n%{(O
-Valid@5|)d)f#w*V#9'G&D*f*p|1111|*('M'R#x+&,'g'S'p'M(*,)v*Y)E'M#Y,
-Legitimate@5|')(a&Y&5&<(4(q)**k#V|111|&M*u(4(I%],*{++%A+&%U,
-Applicable@5|&#&7(o#7'j#](l*4(I*a|110|,(U%7&+#J)},
-Solid@5|#e(1#?*o'2&N#9(P*t*Y|111|)<&3*)#D%R,&x)%(d)Q(@,(O#+#2*S'e
-Invalid@5|)g)4*5)d&0&s#S&Y)j##|111|)2*B)6)J)v,)z*Y(G'w(J,'^&J(5'{
-Hollow@5|)%&Q&1%<*G%F(A%%'q)G|111|(+'C(x%g#8,%*(i%>&?'3,&f'I#0%y'C
-Null@5|#-*7(h*5)4(v)/)d&0%T|111
-Void@5|#S&0)U&N&?&n)@#V%l#N|111
-Illegitimate@5|*4)d)j(1*6(4#g)})q*V|111|'H*M*j'_)i,&k)@#u(}%i,)L'O'Q&m&-
-Weak@5|#S&Y(4&N%a&n'0%l#0#9|1101
-Fragile@5|(G%w(I#<)b)W)>&0#a)/|111|##&M&R*2+%,%S%W*V(F*>,&6)c##%W)0
-Vulnerable to@5|&B)W)b)D)k&g'q*l*d(V|111|'b(.#7&2)?,%m*?&x'H)F,
-Prone to@5|(4'])T';'D&6&}*c*q&o|111|&Y#G*d*J*t,(l%M(8(B&&,(U(T*K)c*)
-Susceptible to@5|(O)b'{*d*l#S)/&C)1'+|111|'T&7%3#/#Z,(y)u%u)3)U,%{#}&%*M(s
-Delicate@5|)/(B)U*Y)a%t*%#9(L'D|1111|#('z#_%O%?,*4%k'p#_&/,%{(j'a#^(g,%&&'#[%?(<
-Collective@5|&0&Y#v(4&N*t#}(u)e(f|1111|)]&y%1#T)K,#s)E&('['o,,'P(#%q#&%N
-Common@5|%9)/'/&8)N*q)t&O(p|1111
-Combined@5|)4*2&e&n#^&o*+)t';'G|111|)X(A&P(0&T,(t#1*<'Y%k,&1't)0'=(d
-Public@5|&g)4)/&0(0&Y)o&m(H#v|1110
-Communal@5|%J(K*d(})3*9*%)<&O|111
-Joint@5|'p#?&<#/#V*=(3*h&p'G|1111|&>)%*C)O&l,*1#C(i*4)K,&t*l*Y(3*&,
-Cooperative@5|)/#}(L)Z&^&8)<&T#l&o|111|,)p)w%o'&*o,#F%P(5)e'%
-Unanimous@5|'Z)W'p)4'))/&Y(H'6#v|111
-Shared@5|%Y)4&Y(7'3)C'9&>)w%t|111|)C*Z%H)w).,(b%9'd'r)W,)*%e%O(F'-
-Mutual@5|&Y(4#e#}#g(u*k(f#8*W|1111
-Eager to@5|#@(j%y%((Q'c%d'i%O&J|111|%/%4(-*V)a,*(&>'I#G#0,%S)n%4(((Z
-Willing to@5|%^)d*(#f(a)/)1#S%l(3|111|(M&5&('k%V,,)L'Q'O&m&-
-Keen on sth / Keen to do sth@5|)a)V%q%t#l#I)n#>)q'}|111|*r+)'v(f*v,%/(N*i*g'7,#w'O'Q&-
-Enthusiastic@5|(@(t(S's)l(8&#(Y*K&S|111|#5(v'h*j&},&V%P#F#&)e,(X'/%6'1%.
-Avid@5|&c')&l'_(B#I)U)a%t(q|111|*k#>#'%/%7,*k'?'}']*_,)L#w'O(W'Q
-Comprehensive@5|([)4)/'X&Y&m)o#6#O(<|111|&+%A)E*F&r,'[*z&v%[#h,
-Extensive@5|#f')#6#'*S&X#&*^(1)U|1111|'L&o(3&X%N,&K*o%o(Y#2,'f*^%i%T+.,+(%m*I'#'=
-Inclusive@5|)/#O*P#?(4(l*%*Y#e##|111
-Thorough@5|*S(4%Z#c(l)U*['2)n#=|111|*[&q)b*K&i,+%'*'e#u&^,
-Large-scale@5|#C'%*l%s&c&<')*<(Y#d|111
-Wide-ranging@5|*l)4&c(a*S*P#]'_%Z##|111
-Sophisticated@5|&>(L#l']#X&;#W)t&O|1111|#])}(U)i#K,#Q*4'S%q%6,#_*a(7#D(.,'X#^*1)p%K
-Complicated@5|(4#Q)Z)*(3#8&?*V'D)#|111|*x)S+/)s&k,%u%j*Q*<&+,
-Far-reaching@5|*<&0)/&Y')#S#R(4)f&d|111
-Open to sth@6|)**S#f(H*N)s#I*O&c*[|111
-Sensitive to@6|']'G's'{#I#.)N&O#W|111
-Helpless@6|%#)%#{%B(e('#D&E*0)6|101|%0*h'B&R&U,,%2#5#y#+#0
-Defenceless@6|)>)j%a#S)R(s&6*@*f**|111|%x)>'B%;#5,);#P#f*+#k,
-Unprotected@6|%]*4)=(>)u&F'g(J))(c|111|(*#/)@)v(m,,%9#k*N'.*6
-Unarmed@6|(o%4(h%A%G*-)D'g))*P|111|&Y'9*_(m%y,)2'@'R'g&?,
-Bad@6|*9)>#R*<'**O)L*a*d&8|1101
-Bitter@6|)S'G)8*q*p)h)N(?*;(p|1111|%*))*B*t(T,&f%e'C'9)),%f(r)<'J(R,*B(u(9&e(c
-Adverse@6|'G'6)'(U%l'0&n&8)T#N|1111|)N%n)W('*m,,)g*/'Q&m(K,)g'Q*/&m(K
-Unfavourable@6|'G#B)f#})T&?'))w#0#l|111|,*N&Q*@%C&n,&l%]*}%Z({
-Unwanted@6|&l'_)U#I*i%P&Y&Z&O&e|111|,*c)r)q)V#f,)?&)'i(g#;
-Unintended@6|#R)w(C'2)f*=)/&[&Y*<|111
-Unpleasant@6|(Z(*'s(f%I*='3&V*a&^|111|%0(-#q*B(M,(N)C#b&[#],%2*(%g#o(j
-Dire@6|&g*<#N)T)/%l*V)e#m&N|1111|*f'D*6&N&Q,,,)T)2#G'T*(
-Side (effect)@6|'G%a(C'0#N%q';**)^|111
-Natural@6|(f({'+)s&g)L)f)U'*'0|1111
-Innate@6|*W'3'B#k*=(()1#.*;&O|111
-Inborn@6|&/'3&y*m&*(?(4(p)t|111|(o##)l%U'},)8'5%B(S*;,&Z&=#3#4(1
-Hereditary@6|(I#;)M(Z&k);*N#v*O'+|111|(p)O';'G)_,*%'u&P+#)B,*Y'_*>'P&_
-Inherited@6|(g(Z#%'*)L*6)a(#&>*'|111|%2%Y%w*i*u,'@*Z(s'b&E,(w)H'F(_''
-Inherent@6|*'#e#T&Z&})i*;*+(p|111
-Instinctive@6|(Z)>%l&6&D)#(a&e)h((|111|#t*['h&v)F,&U)R*&*S*1,'o)]'{%o#Z
-Native@6|)Z&x)E*'*o*6)0)r#m#T|1111
-Intuitive@6|*W)@*;'D&O&o#k)N)^#W|111|,(=#q(a'U%H,&O*8*v
-Mental@6|%Y*7&g)'(B)L)7*%)s&?|1111|&o(M*h*{'K,'W&z*h&^&K,)z'*%q*]*},(m(Y&E#[*l
-Cognitive@6|(7#?&<#c)a#O*=(f%I'X|111|&1(/*#'i#V,(w&](0)=(_,)s#<&C(3'P
-Psychological@6|'G(C)f(U&n(q)/&Y&8'D|111|)H*f&n(L)W,&#'E(I)z%;,)E*z#b#h(G
-Intellectual@6|*K(Z*=(1(**Y#%%q&?'D|111
-Notional@6|#c#C*P%I%}*='G&@#=&X|111|%i)Y#C%m&y,*x+&&)'#*W,*^%A(5%3(I
-Scarce@6|(I'p(H(s#m#9*f*+)t|111|#@#r#g*9%8,,
-Scant@6|(Z(f&N(L#l&r)V(a&o#J|111|#-'V%]&M*K,*)*P+%&7&c,(1*s(K#=
-Rare@6|(Z)k&+&u*@')&T&r*2|1111|(y%b)n(Z%O,*;%F(P'.&d,)*%k'q)Q'-,&8+*%F&9)V
-Short of@6|(e'P*T'a(f(/*@*h*+|111
-Lack of@6|(Z&8)<#J(F&T&O&o(p|1111
-Deprived of@6|)=))*u%4#<)Z)*&.#r'.|111|&6#i(r'M)a,)J)P'b(u)^,
-Devoid of@6|)A&y&D#9#k#8#.&O)t|111
-Deficient in@6|%()o'/(V(J({&B*(%s(v|111|'t'e)p'B+/,&n%n*m(L)Z,(*)@(#).&r
-Inadequate@6|%_)*'p'6#''*#B(Y#f&<|1101|,,,'1%V%x&e'Y
-Sporadic@6|%A*b)D)&&_*9#Y%_&.'#|111
-Absent@6|&y(O*@&T'#)A#B*f*a|111|,&Y'M&.'@(@,
-Sparse@6|(g#;#c(V'-#'*N);*7%s|111
-Credible@6|#l&^&T(P#k#T&O&o&**2|111|)b(9%o*a*W,%R&q(}&/(j,({%R'%)b&k
-Creditable@6|'G#B(q')#>#T#8)<&O*p|111
-Dependable@6|(g&(&C({'.#Z'_#b#e)0|111|%?#d*)'t)R,)g'O&-#=,(]*q*F'('h
-Reliable@6|&S)o&(#y(**P%f(0*='B|1111|*?#x#-&##<,)G#h&X#J#-,)F&I)P#d#j,'X#Q(J)v++
-Trustworthy@6|*g&<)j(1&5&{#e#g')&O|111|'z'3)O(U%6,%f)6(('7*E,
-Serious@6|(*&g*@')#w(a&Y)T)e'}|111
-Weighty@6|)A&?#8)@#m&o#l*;)^|111|'z*d&%'p*Q,'g%W*5(x(R,'s%@%8(E&P
-Grave@6|)k&5&g&N*i*k(3*@#V*V|1111|)T)2'2*V%b,*-#*#H%G'N,(y#G*T'6'],&F(p)_#A&^
-Severe@6|'r%W*9#Y(f)k(Z)b#B#R|1111|,#1#y(Z)U*_,*2#;#8)a%[,%g)T(d(t#}
-Obsolete@6|*M(b'&)o'4&#%G([%w*P|101|)7(=#4(O*5,,'_*t&+'='R
-Out-of-date@6|%Y#y)o(o*P&s'%&S&)#c|111
-Out-of-fashion@6|)2'?)P(n'=#A%6&3(i*A|111
-Outmoded@6|&S)o#c&X(^*P)'*M)[%f|111|%%(>'A*-#B,(7%k)7&R#&,)5&W*H*p(6
-Outdated@6|)o)s*t&?&k)/(L(##/&0|111|(t(=*4*x#D,&B#6*f*X)[,#3#4)L'O(W
-Overdue@6|*G'%'z*C)g#<([&x)*'p|111
-Expired@6|&f)v(r'l*1&='o(A'O(]|111|%4)6#(%S*w,#()6'9%4&?,%/(F%w(i#o
-Old@6|%L*=(E)3*a&)(m&w&;|1111
-Redundant@6|*1&(*P#c(o)*(J*('](8|011|,(/#/']'k)?,(B(e%9#f)t
-Superior@6|*K&s#q's#?(1(7(Y%q*/|1010
-Dominant@6|*W(1&u#^&y(?#>)<((*+|1111|)>+.&['_#2,(Z%3(T#1(7,)u&F&_'o*l,'E*?(@&i*Q
-Powerful@6|)Y(C#e)<(F#T*p(p)t|1111
-Controlling@6|)Z)[*[#N#}(3#9';#^(u|111|*[#A#b'H'e,(3&o(*)K%V,%;%m)x&v*7
-Influential@6|%J*=&l*S(O)R#]'{%Z*'|111|%E&{&}&M(c,#u)w#{*E(5,
-Strong@6|*=&6)@#S&D'D&;#3(p|1111
-Assertive@6|)Z)[)*(Z(l(*(1#I&{#}|101
-Mighty@6|%{*J*_#G&z#h%;*8%n#2|1111|&'%S(r*g(?,%*))&A*J&?,&6)))n#G'C,%0#''7#G&*
-Robust@6|*C*G%G*P'X#](Y#?(l&d|111|(v*5&3#}%[,(g(=%x(]'&,'q'p&X#D%m
-Vigorous@6|''*[&R*S(Z'G'])**O*k|111
-Ancient@6|*Z#o*9#a(.)3)f&V)L(s|1111
-Antique@6|'F*F%i%G)((M'd%j)o'v|111|(y&>'T%O*>,%2)C'?'}##,&f'I'T*V*#
-Primitive@6|(g*u)Z)E'G*^'+*<#i&d|111
-Primal@6|&R(Z)'(.#b&O((*c#X|111
-Primeval@6|%J(H(}'{)>*%)3*m'5*d|111|'>#9%G%+'0,%2'R*))U*^,
-Archaic@6|*U#P)O'j#4)R)s*a*m#m|111
-Original@6|)s*6'<*a)0*W&w#8*p#.|1111
-Earliest@6|(H##)4#?(8)H)k#/*@'<|111
-Solid@7|#U)g)M#r(^%o#J'9#f#Z|1111|(+&>#0)%'Y,%?'V%k*t*d,(+#o&>#'(N,'2(V(x%b*4
-Firm@7|###/#i#0#w%P)q)N#.|1111|(i)c(/(d)0,(-)K+%*x&/,&F#/']%x&{,'z#('@&R)c
-Rigid@7|(U)T'*&X#J&m*^(B)a)L|1111
-Austere (measure)@7|(8#]'X&I#J's#'%o%s&7|111|#H&B'x#6)q,&6%4*T'f&>,'v)h(f#R*8
-Stern@7|'#&*&6#V&e*f)i)t&O|111
-Hard@7|#E*E&h'v*]&v)J%E%1'O|111
-Concrete@7|(#%q%a(P&q#>'}#S&})i|1111
-Factual@7|#y&)'%&k*7#C#J#6#X&X|111
-Tangible@7|(I)W'2#Q(V(v#J&k'6#X|111|*D#p(h#g)k,(w%s#@(P)N,&u'8*D(h#a
-Empirical (science)@7|([#Q(U*7)j(0*Y&X#?(1|111
-Noble@7|)>)f*6*i(f)q&e&T&O|1111|,'g%S#u)S&U,*()T%4#G(c,*.#X(8'8%a
-Royal@7|'R'd'c'M(6'>(5'S&b&2|111|,%*'?'R%U*>,(Q'j*G%r&b
-Regal@7|)M%f*t&V&c#0*d%l&q%P|111
-Highborn@7|'J(6)x'M%3'R%S*-'^'S|111|%g(#'B&5)^,,(z'y%h%9(_
-Imperial@7|%r%e&b'7)K*&&i'I'y)+|111
-Suitable@7|(&(A#](/*t#0*k)@'5(D|111
-Convenient@7|'9'{&V)4&+&u(D**#W|1110|(+%6'S%?&7,%k&+)e&t#o,(x#w)g*/'O,
-Proper@7|&C#J(#%C&Z*m)^#3#W|1111
-Fitting@7|(A(7(/'<&c*m&w&N&y#m|110|#x#q*<*4#j,&2(t'{+/#_,
-Right@7|(/&5#Z'5#0)q&+)4**|1111
-Inappropriate@7|&/#})j*?(1)q)s#m&**f|111
-Unsuitable@7|*<#b*i#}*@)##m&O)t|111
-Inconvenient@7|)k'5#B**)h*2*+(4#W|111
-Improper@7|&L*4'-&((J)7&k)d)o#J|111|'G(m*q%1#A,(](3(*)S*2,)#)L*/&m(K
-Unfitting@7|&c*i*=&6#S**&;*f#3|111|#3*/#=,&i*K'V'h*l,#[)}#Z'L'[
-Convincing@7|&I#f&*#J(#&N#e*i&q(3|111|(a*C)I)m&c,'='W)U&c&3,&l(@)m(I%Z
-Persuasive@7|(<(H(/#^(P#0)R*@#9)<|111
-Compelling@7|&*'{&^(D#8&p&o*p#.)i|111|#Q&z)Y#V'U,'('{*W'#%u,(g'f(3)9%j
-Conclusive@7|(U&I'2#Q*7&*#J)j#?(E|111|)E%3&)%w)S,#b)]&y*{*S,
-Satisfying / Satisfactory@7|&{&y(F*;*q#s((&o*2#.|111|(Z)^'2(?%R,'Z'7(?#^)P,%[&7'(&e*[
-Arid@7|#<&-*Z&[)Y)T*b&m'#(H|111|#y(y&%(t(d,*N%X%5*6#r,(o%/)2)7'C
-Dry@7|)g)&*b's&H&-&I&.)Y*Z|1111|&6)3*_*M)',%{%S&*'}'t,&f&'%g*k*t,
-Waterless@7|&h(M*0&P)I%D'A(W%&)J|111
-Infertile@7|#<(_%U'g&('u#U&)(I'r|111
-Barren@7|'f*M'A)D*b(^(8#r%o(g|111|)*'I'9)7&A,%&#>'3(((r,%*'q&;&*(u
-Useless@7|(J&*&s(<#X#f*N)c(#)V|111
-Pointless@7|)8*t(3&n)/)r)<#>&r#T|111|&.'E&i*C(H,,'g%.&U'a)^
-Meaningless@7|&@'D#8&o)h#W(4)N)t|111
-Futile@7|'&#J&*#v(H#&#f*[%f)n|111
-Vain@7|'z%d)(%^'^%))F(/)G%f|111
-In vain@7|*E#n#y#@(]#7%1'4'A)Q|111
-Fruitless@7|#O(z)q)}#Q)V#J)**k&q|111
-Ineffective@7|&<(J#f#X)}(##g&d)V*[|111|%;(]*x#J%i,'s(6*@%L&p,
-Inefficient@7|)T&()}*%#J#^#v&Z(L)n|111|&o%m#C&X#/,)L*/(K&m&-,&1*<*7+%)%
-Idle@7|%j'P*B&)%9'n#q'B*o%C|1111|,(>){'n)r*+,)2(o%/)a(v,%0%W)0(m#2
-Separate@7|&s)d#J&*#}*l(a&T)i&o|1111
-Distinct@7|*o#i*a'*'0(C%l&V%t*@|1110
-Distinctive@7|'E*]'F*Z%Y'4&l'j*B(K|111
-Different@7|&n)#%C%P&Z&T'D#S(()^|1111
-Disparate@7|#Q*7#C(g)E&s&*#X'+(1|111|*X&T&w*n)B,&w*X)X*n)Z,*X&T(L&D*n
-Single@7|&2(W#[%3'u&1#1'N(2%i|1111
-Individual@7|&g)R#m)}#0&Z#.)h&r*c|111
-Amusing@7|%0%F%#%V#b&>%C#W)t|111|%.*P)z&%%J,,(y'T*_)Q(U
-Fun@7|'{'9&V&+)4&D&u**#W|111|'z'C&R)_'b,)w&##o(9*5,&Z&=#E%-#%
-Funny@7|'R(+)p%[%c%;*X'S'>'E|101|&Y)6*J##)),,)*(-%4'-(F
-Humorous@7|&t*R&1%F(>)O*s*X%v'H|111
-Entertaining@7|(K's#b&V)@%t']#l|111|&o(M)C&t)_,,
-Endless@7|#Q)T(U)c#J#X&*%}*Y(C|111
-Boundless@7|&4%N(}(^'&)T#I)1*i(v|111|)>)<(<#d)U,(y#A*a'q'7,&(%{'f&.#1
-Bottomless@7|&v%D'l(d'd#@#L%@'c'f|111
-Infinite@7|&[(G&6(-*m*/&w*o)R*W|011|,&E#Z'Z(J*T,#>'W(Z#K'E
-Unlimited / Limitless@7|(U#Q#a&*#6(H#X#&&@'x|111|#3)L(x#w*s,&Q(E&H%@#n,#e(w*9*b(E
-Eternal@7|*0(N#D%J(}#O)A'{#b&{|111|%&'g%S';)O,(-%&&'#y#G,(o#5&U'@&*
-Perpetual@7|&7&c'**V#B)h*f'G*;|111
-Permanent@7|%G(/&I#]&k%Z)L#%(E%a|1111|'H'P'V&X&t,'b'L)c';&+,*q%o*<'o#F,&]*N'.&S)k
-Mutual@8|#g(Z#e#}*k#8(u*W*=&y|1111
-Reciprocal@8|*N(B*[)[*%*Y%q*t#})*|111
-Dual@8|(H(1)c*'#e(m#/)4*@#^|111|%7*j*Y#2)z,%T)m&_*?*Q,'2(=%y(7'=
-Joint@8|'p#?&<#V#/(3&p*=&}'G|1111|(j&?(u'1'k,*g(i'1)w'],#;'%'H(}'h,
-Bilateral@8|'-#?)V);'.*N&<#Q(H*%|111|#6'x'd's%n,%U&C&E(3+(,+%%U)p)}'1
-Sufficient@8|'{)4#0'G#B)h*+#W(4|111|'G#T)?#d&/,)]#Y*})9#x,
-Adequate@8|#?(8)V#f'.&7%o'+%I)w|111|)L'Q(K&m&-,#J%;&q'X'w,
-Enough@8|)9%-(x%g%y)l#@%H#K'z|110
-Satisfactory@8|&+)#*t&n(3#w';&r)r&N|111|*7&k&y*z*K,(*%Z)@#/'K,+/*&'U([(g
-Unwilling@8|)V#f)f#I'2)@#=)})*&N|111|,#u'J)b&o*M,
-Reluctant@8|&t#_#7&S)Q*b%_*m)j##|111|,*(#('9&>'3,*S&c%])x)Y
-Prime@8|)i&*#J)h*+#W(4)t&O|1111|*V*B(@(9&),(V#C%i&+'q,*a*1*4%H%N,'9*g#{)l(X
-Main@8|&[*=#l*V#k&o(?#W&O|1111
-Primary@8|%a)e(s(f#v#N&e)q#^(3|1111
-Chief@8|#Y&B(0#v#R#g*O#Q%a#^|111
-Principal@8|*')e#w#k#s*q'}#J*h#B|1111
-Major@8|&r&*#W)^)t((&}*+&O|1111
-Mainstream@8|*Z(}(-*b'{&+)Y#O'#)A|111|&(*l&q&%#M,#e*%'D%I&],#&#j'/#b%x
-Premier@8|&#(&'f#o#?(o&x)S#r*m|111|*(#4((*J&',*^*_#;+.*a,#c#6(e%v#m
-Fictional@8|'<&>)0*W)i|111
-Fictitious@8|)v&s#C'%*P'x##%}%q#I|111
-Imaginary@8|(-'<*W&y*h#J&6*=)i|111
-Fabricated@8|'{#e*l%a(s&8&p(D&*&}|111|%m&#*)*P't,(O(t*t)G'S,'J(O'G(<*l
-Unreal@8|||(M&R)G#V#_,*f#p(0#m#g,
-Virtual@8|)A'3%f*=&q'5&^#9(D#T|111|#o%.%R(a*2,,
-Non-existing@8|(*#N&r')(?(F&}#3#X*+|111
-Illusory@8|*F&Q'q'3*W*=#S#.#3*;|111
-Invincible@8|&%%e%{&j&b%.(R('(w#+|100
-Unbeatable@8|&v#o%('P'4(I#r(v)W#6|111|'(*5&7*S*],#B+*(P%@)1,%?#q#h#}#Z
-Basic@8|*m)R(*)0#^#>(p)t&O|1111|&4)5&W*H*9,#w)L'O(K&m,,)2*[&v'k#^
-Fundamental@8|&?'5)r)/#m&T#k((&e)^|1111
-Initial@8|)7#d(E&c&['0&u#l(q%C|1111
-Preliminary@8|*5(h#?)V)d(B)E'B#v#d|111|&B&W's#6)[,'R*1'%'M(5,%B&B(e#6%F
-First@8|*@&c&w&u*h**#B*2#W|1111
-Preparatory@8|(#(7&@#c*l)}#^&u&}#J|111|#s%m#[*^&E,*_&t)x'&*j,*b(0''%n*@
-Introductory@8|*m(##8#l&c%P&r)q&o#0|111|#q(.%P)E)w,#4%k*o#u'H,&1(U%6&q)9
-Sad@8|%+%[%x%S#z'S#D%j'^&t|1001|(+#i)*'-'a,,,%f%4#('-'6
-Upsetting@8|(*#%%t#>%C)^#W&O)t|111|*[*K&#&)(u,(6*R('*m&w,
-Disappointing@8|&<'2&I*l(L%l')(q%t(P|111|%s)k*%&P&Q,&e#Q'K'{&k,(%%s%C*%%n
-Frustrating@8|(#*^%C&?%t#>)^)h)t|111|*i(})S&5%V,,*i(H)}#J)F
-Disturbing@8|%+&P%F#b(}(O&H)&%0*7|111|(C&s*+)d#a,%0#''c)a%.,&g'y%%)5&u
-Distressing@8|'2*l*d)w&8%C&u)^#W|111|#D*W&C#A)^,(_*L&p)y*m,(_%C)X()*R
-Depressing@8|(O&+*i*O)k&^&6)h#B#W|111|'U%N#b*M#d,&3%Z*)).({,(_'')D*b&N
-Annoying@8|(x#b'n(K(<&>%9&?&O|111|&f*T#>'T)J,&Y)*%W&;%g,
-Bothering@8|'{(O*i&C*N#I*O%9)8&N|101|*0&t(Y&(%;,,
-Irritating@8|)D%W(}'n'j)&)L(;(K)#|111|'S#j+/)')u,(m'((s(]#D,
-Bodily@8|#;)L&B)7)V*7%T)#&C&k|111
-Physical@8|)L)Y#c&^(m&0&?(f#^&T|1111
-Somatic@8|)g%L))%W(K#;)#(v)V%%|111
-Corporal@8|*?&t'W'g*)#?*u*i*g(0|111
-Changeable@8|)Z']%P(P'D#l#k*;&O|111
-Variable@8|(^#&)L#?)V)#(Y(#(l'&|111
-Volatile@8|'6);(U&n%l#m&8';')&p|111|&6)C#}'?)O,++'1'e%U)%,&g(>*U%h&&
-Fluctuating@8|'6)V&+(V's#''*%s)a)n|111|&j''&S)N(_,*m)N&S()%C,#j*[)Y'Y(T
-Unsteady@8|&A(M%E'Y)9#z*T%K(A*5|111
-Unstable@8|(U#s)N#X*;*p*+(4(p|111|'t'*%3*]'o,,%u)u*<#C(#
-Inconsistent@8|)#)7&+)')1)j&n&0(U#g|111|&H'F&P*@%n,,*h*7)P&c&X
-Wicked@9|&Q*F(e'q'j'B)A*W((&;|111|##*(((%{%b,*e%-#3#%#y,
-Awful@9|&E&H'Y&4'I)W(2%W#Y)>|101|&f&R'T(R)7,,%/(o*B(j*w
-Disgusting@9|&P&H%A*g%W)7)M)>)'(1|111|%E%R%J*0&U,(X)3%K(@*),
-Terrible@9|(=&M)m(5'u)+#1'a%('P|111|'z#(%S((#;,(o)I&R(c#0,&6)n'C(1%e
-Horrible@9|'w'7&a%K)m*e#P#)*I'C|110|%*))*J*d#+,(+%/'g&?'a,
-Dreadful@9|#;*9)b(Z)#(P#V**&p#3|111|%2'b#0)J%Y,*6'u'.)k#k,&Y%&&')Q%H
-Evil@9|&Q)H'N#q)F'3&;#W&O|111
-Intelligent@9|*K#Q&@)V%q#%(D(Y(g#g|111|#K++)i'f)',)(%5(E%I%L,%@&])(*p%I
-Clever@9|&K'<%9)3'9*a)F)8*6*W|111|%*(v#o(?#-,'I%f'}'3'7,#N%=%t
-Smart@9|%k%g*1%^#x#*)W)Q&S&#|111|##*('2(r#I,(+&>(V#>(N,%/%4(F*t%?
-Genius@9|*5%})M'9)3#g%t)j)[&w|111|%0*>(-'p%4,,
-Ingenious@9|(J)o(^&m*^'B&X%f#9'0|111|*&(7)p%x*P,(y#[%H)G%P,#^(O%e#}&3
-Wise@9|)A)s*O*k&+*i*m&;&w|111
-Bright@9|(/*<*%#0&;#>)i#W&O|1111|'z&A(1'X*4,'4)&'r'5&<,'b'q#{)>([,%{(R&;(Z%E
-Brilliant@9|*n%b%V&&%S)G'<#b)0%t|1111|%f'I(v'6%y,(o(j)7'@'?,%*%>%])b(<,&6%W'Z#2'C
-Attractive@9|%J'E#q%9&V'5&w)i)t|111|&0%i*j't'S,'##q&{(g*^,'^&J(5'{)u
-Tempting@9|)W#f%9)8#%)@#/(f#8#k|111
-Alluring@9|#Y'&(/']%l)N&D)^&O|111
-Seductive@9|*5)[(u*V*=&y(?&;)t|111
-Charming@9|%/)I#D%w)F(}%9)8*i*@|111|,'9)*(r'T#1,
-Appealing@9|#q'9%9&;*c(?(4)t&O|111|&q*W#s%A'[,,
-Promising@9|(O#}*i&D)#&;((#W&O|111|#F#7(9(3&k,,%L&Q&j)k*%
-Hopeful@9|(^&R#6&5'x(B&N#Q(f#N|110|&V)e)U(5'%,&Y&>#G#M#;,
-Encouraging@9|(q&c']%f)w(B)U*f'0)h|111|#e)r'x&d'D,'x)r&d&L*b,&L)Z(L&N*b
-Heartening@9|#I&+*d*q&Y&y)N#W)t&O|111|#?(%'D'F%@,,#Z&e#M)F#D
-Mocking@9|'t#[%d)%(K(2%W)&'j*b|111|*Q#''G(.*t,(X#'&;(H#/,%.'a%T)I(U
-Satirical@9|(*'S'>%d(_'8%S(+(h%k|111|*5)w'=*w(V,&M*x&#(c+/,*M(/)z*Z))
-Scornful@9|(S'F%S'^#q'<)Z)0*W(a|011
-Ridiculous@9|)g%_*5'B)M#I'<#e%t*W|101|&f&*'9'W)@,,%0%W*B(O%)
-Silly@9|*.(k)G&{*k&c*f'}(4|111|*k#>%/*T'1,%z#c#?%v#m,
-Foolish@9|%g%H%8'u(=*#(N)%(>%=|101|&f%S&'(i)c,,
-Absurd@9|*N']*V)T&6(4)^**&O|111|%2(r'@)7)a,,'V&K+.%1)Y
-Nonsense@9|*X*R%j%E%S)p)O%Y&1'8|111|(k#O&4)o(;,,'z)v'3#{*>
-Customary@9|)M'3#g*W#V&N)r*V&y)#|011|,,'i&y'w*Y(J
-Habitual@9|)S'n#;)k&C*N)1*a&g)L|111|&k&_)E(I#Z,,
-Traditional@9|&#%N'+'/%o*K'.)3'3*^|1111
-Conventional@9|)Y%o(g#f'<&@#&#?#e%}|1111|*F&X(3)]'L,&z)p'[&I'P,*X*@(2(L&p,&P)y)X)B*n
-Established@9|)d)c#e*p'}&*'G(4)t|111|(t'_%H#1&F,(8)&(;'0*H,'V*?'&([)?
-Usual@9|)&'w)4(3#J#S&D&T&y|0111
-Creative@9|(/)*(D&N)Z(U)T#8)#&8|1111|,,(m)b'(*a%j,(m#<*S*o*l
-Inventive@9|'B#q(<)1%9*V)e*=*q#s|111|'##K'i'h%P,+(#]%K&y++,#w)g(W'O*/
-Innovative@9|)o'&'B&7#&(Y*P&@&m'<|1111|%m&{(}*j#C,)m%k*Z&5%],(w#@)()D%v,#w#4)g(W'O
-Imaginative@9|#W(1)Q*m(u&w)i'9*2%9|111
-Subjective@9|)M#e'2&+&^(P#T)r%P#l|111
-Biased@9|'p)T&e#l*c*+#W(p&O|1111
-Personal@9|(*'2(U(#)4#}&?&^)*)@|1111
-Simple@9|(D#9)i&o#k**#.)t&O|1111
-Effortless@9|)y)('z#M(x%@&'*R%F(G|101|&r)G*d%6*K,,&2*5*0%u(T
-Uncomplicated@9|)['2#=)*&?(P%P)r)@)<|111
-Straightforward@9|'}'D%C(F((#s#k*;)N)^|111|'e'q+/(j&i,(g#F'e*2)s,
-Plain@9|*Q(6&W%x'/%i&)##)F(_|1111|,#i'g#(']#+,#i%2)6#5'J,%*(p&R*)(1
-Pure@9|*B#&)C(m&>*/#Q%q#=#>|1111
-Commercial@9|'%#6#%*/*t#=(f)r#^&r|1111|&_&1%o%7(J,(P)['s*9(','G'=&z%V*a,)['s*9&L''
-Monetary@9|*1#C'%)='p&n#?'.(0*P|111|'M(]&E#7)I,(*#I&e%;'c,
-Marketable@9|&#'/'-*K(g(v&k#C'X%o|111|%m&t%i).&C,*m('&T%l+#,%Q%n*@)B+#
-Effective@9|(q)C&d&I*l'])}&q%P)r|1111|(]%[*[#h+%,,(0(6)W's*L,
-Effectual@9|'X*[&{*%)}(s#=)r*k(3|111
-Prior@10|*S#')n'2#c%q)[&c)@)V|1111|&c%3'W(c)w,%U#y%y*E*w,,'&'q&i%q(c
-Preceding@10|*Z)O#U([);#d'%({(v%s|111|'L*z)E(u+.,*_*F*M#Z&_,&x*I)9'[&l
-Earlier@10|()(O(7'3&w*q*c(4(p|111
-Previous@10|&x#6'9'3(7%P&w#^(F|1111
-Former@10|(6);*-#4)&&.&C#R'5&w|111
-Antecedent@10|'*&[(s#9#w#^&0)U(q)r|111|#m*f#z*6*N,({)i'{'o%Z,&r'W*S&I'X
-Beneficial@10|&[#I)f*O(C%Z)w(U*t'2|111|)g(K&m&-#=,,%x%N&)(I%m
-Helpful@10|(#&})@&o)i)q)e&r'}*h|1111|*k%&(x*h'},&J'{%.(5,&J%.'{(5,#{'Y#-#M)v
-Useful@10|(J&S&s(1(<#f)j#%(##e|1101|'w'/*h*K'&,%&(x%?'2'},,
-Fruitful@10|*N*[)r&^#N#9#=&?'D#^|1111|'6(V)b*E'i,)O#K#<)I'b,,)J)l*j&.(H
-Pure@10|*B#&#Q*/)C%q(m#=&>*V|1111
-Unmixed@10|#5%N)F#*%I#a)S&C'j#/|111
-Natural@10|&g({)s'+'*)U)a%Z(C)L|1111
-Simple@10|(D#9#k&o#.)i**)t&O|1111
-Celestial (body)@10|(o#r(V#/(g%s(v)Y*7)E|111
-Heavenly@10|*?*b(G(c%%(_'#(2&)'r|111|(z)o#e*+%M,,%f((%/*V)2
-Divine@10|#N)/&Z)#)e(F)q*c(?#B|111
-Extra-terrestrial@10|&{*m&y&6(D#>#k)t&O|111
-Terrestrial@10|%R(&'A'#(o(^*(%o(v%I|111|)d'.'F&n&j,'.%L&n#n)H,)d'.)X&L%l
-Earthly@10|#/*7#a)3)A*^#i*a*/#%|111
-Worldly@10|(T#]*P)k#Q#V*=#l)/'D|111
-Apt to@10|&?&C)'%l'');)*#i)h#m|111
-Inclined to do@10|&g&C)R%9#I#%)V)/*V)*|111|#&&5&0'J&i,#j#/*?#{&/,)m&F'c&##1
-Predisposed to@10|)k(3)/)M)s*7'+)e%a%A|111|%U'k&x#d%o,*1(s'B&%*[,'e)>)P#/%u
-Inevitable@10|)M(0(C)@)/(3&D&n&N#V|101|(]%7(#'K*l,,
-Unavoidable@10|);)')1*[*<&{)n#c#0(3|111|#k(6)W(L*R,#k&w#n)Z%C,()*n*X*L)W
-Inescapable@10|)c&N)/&e((*p#B&o)N(4|111|+&&y&7*<%1,)<*d#_(Z#7,'U*I%K+.'E
-Certain@10|#V**&+)h(Z*h*2*+#B#3|0111
-Conclusive@10|*7&}(E)j)f)U*o#?#g)n|111|(3%w#Q#V'P,(a#b#F&K(},
-Decisive@10|#e(?'B%C(P*q#.(a)<&Z|1111|#y)p(*&('w,'1*C%Y)i(/,&q++#4(]&r,'h)l%3%6(T
-Definite@10|(B'3'_%f*k)e&c(a)T'5|111
-Last@10|&}(f&D*V#w#8'}*f#.#W|1111
-Final@10|(y'Z#O&<&}#Z#w(u(P#0|1111
-Eventual@10|([&x#o#Z(T(v%_'p&}*a|111
-Ultimate@10|)o#v)c)[#c)Z&{#e*%'2|111
-Extraordinary@10|#/)V(q)4#^(P&0(D)q&Z|111
-Exceptional@10|*o*<*[#%&c)4')(Z#l#T|111
-Outstanding@10|&}*[%t(m&q(u')#X&Y(q|1111|&X&}%j)Y(3,*9#@#g*%(E,*{#h%m#&*^,)x*<'*#<*S
-Unusual@10|);&}&[(U']&+&n)T%l&8|110
-Extreme@10|'#&g(v&})b)k#R(E*9'*|1111
-Acute@10|(a*@**#k((#X*;#3(p|1111|&Y%4%&&*%g,)##3#%%0)L,(+)T'M'@(p,)##3%d#%#y
-Excessive@10|)W&}&@)1)'(Y*6*<(#&?|111|,#3(K&-&m#=,)%)v#x%[&v
-Exceeding@10|*b&g)7({'%)o'.'&&}&l|111|,*O#F)e,
-Severe@10|*9#m(C*i')*c#R#N*;#Y|1111|,(t)C%U*t)O,#8'1*K(@'k,(t)a'b'M(d
-Doubtful@10|&Y&}#s)^'}#l&p)N)r|111
-In doubt@10|&{#V)r&?#w'D%C)e&p&D|111
-Dubious@10|)M(*#e'<)8&y#>&D&Y#J|111
-Uncertain@10|*<)f(u&u&D(D)h#B#.|101|*o%V%T'c(#,,*N%C)k&P*R
-Unsure@10|&1)l#z)F)G#b)8(D*h|101
-Suspicious@10|)'&{#m)/*h&*(?#B(4)t|1111
-Cynical@10|)G''%9)[*m']&y&D&Y#X|111
-Hesitant@10|%B)_'C(j&3'[*#&K).%X|111
-Indecisive@10|#)%Q*#'W'#*.&E&4%%&R|110
-Common@11|'/%9)/&8*q)N(p)t&O|1111
-Commonplace@11|(g)Y%l)@&Z&m*+&[)s*'|011|,(Y)>+.%Z'X,+#)y('%Q*n
-Prevalent@11|(I#<#v*o&7(F)r#T|111
-Prevailing@11|*h(#(U(L%a(u)V)T&+';|111
-Widespread@11|)r#9&})<#v'}&O#.#>)^|111|(9#/#Y*?(U,#3)g'Q(W(K,(g'H(*)%&o
-Universal@11|#e#%)/&?*m)r#>&T&e)i|111|*Z#[#Z'=%q,,
-Popular@11|#q)Y(}*<*c#m&^&D(((?|111
-Rampant@11|)M%_(3%l)b*h'X*Y*+#V|111|*4)G(=&;%x,%Y*C%k)@*4,
-Anxious@11|%('P)d(h%Y'j*5*k%l'p|111|,,%f&3(?*[#(
-Nervous@11|(h%f)C'<*V&Y*q#3(p|1110
-Tense@11|()'s'4&>'n#U)>&-&d%9|101|&6%E#0%>%),,)8'y(q%G*U
-Restless@11|#D%R(2(G&F(K*B%%%)*g|101
-Apprehensive@11|*/({(O*S&l'{#'%I'X&C|100
-Agitated@11|&&(2*5#I#e'5(?(((p)t|011|,(y&U)0'i'J,%W&U*M'6&v
-Feverish (debate)@11|#d)Y%I*k%T*S*+'6*9#f|110|*Z'b#q(7%P,&f'9'3'?*V,
-Heated (debate)@11|)@''*+#f)f##)c)T%q#/|111|*k*5&A(d&{,)'#-(Y(@)c,
-Devoted (to)@11|#q*/)A(1)8(f)Z&w*m*d|111|'I)n&>'-#',&G#l*S([,'I'z)J*>*Y
-Committed (to)@11|#q*u([)0(8)@(7(1&@*+|111|,)i#;*a%Y(},)e#F%P'%(5
-Dedicated (to)@11|#2'4#q%J*B'/)0&m(O#b|111|'/(F*u*w)^,,'&+&%k++'[
-Identical (to)@11|)R)3*9(s&w(P#S((#8|111
-Same (as)@11|%J(-'9'{&V&u&D**#W|111
-Duplicate@11|#_#y#C&S&/#<(0#6'/%Y|111|#]&+*h%{&q,'T+/'o)9)@,%#**(e*D&B
-Equivalent (to)@11|'Z#r(o&Z%s'9&l%q&7(7|111|,({*Y&C*&#C,'V'f+(*x&[
-Matching@11|&h%&%1&v%O#L)9%j&-'Y|111|#3*s'O&-&m,,#B#r%L*=%s
-Uniform@11|*^'-*o&d)#*t'%'G#c*6|111|&#%?#t'7%A,%a%z&<'8%+,'/#})s&r#A
-Akin (to)@11|'E(.*W&y&Y((#J#m(?#X|111
-Alike@11|*.'8'I)G%V)0*O#S*c|011
-Corresponding@11|(0'%);#v(V#c(v&k'.'*|111
-Resembling@11|)z(k(2(;'n#4'F(K(}(g|111
-Similar (to)@11|)0&Z#/(D#8)4#J)^&O|101
-Counterpart@11|'F*.&q'5*m#S&6&y#W|111|,#&)e'%#F%P,#&)e(5%P'%
-Indistinguishable@11|)A)0'+&Z'9(E&g*a'3*6|111
-Probable@11|&H&C)W*k(3%l)M*+&[*h|101
-Likely (to)@11|(U*h)c&Z(3#8(F#w%l)f|110
-Possible@11|({#v)a%f']&u)e((*2(p|1100
-Potential@11|%w#6(*&H*/&{'-%l(V)o|111
-Prospective@11|)c#%(m'.*[%}'Z)[#?#f|111|&]#z&n*b*R,)}%o&/%j#<,&]#z&n*R&p
-Shining@11|)0'3'5&u&;*m&w#W&O|111|'_#2#](V*d,(B)&%h%G'N,&0(F'-*Z*)
-Luminous@11|%k*F#C*u)O)Q&))7%l)S|111|)*)2#i'9&%,%2*V(i)<*l,%*#i'}%E(?
-Lively@11|)X)K*)%J%)&.&_'#)G)A|111|)*#;)w&?%g,(y'S#5(M)G,
-Vibrant@11|#**T&x#<&7%s(.'s#?#]|111|##(o(m(x(r,)/(n'n'5'r,##&6(m*>*]
-Visible@11|*i*c'D#S*q&p)N#W&O|111|,,)R)u'B&7*o
-Vivid@11|*+&[)s*t)##k&D#8#3*;|111|(4'6%w#o#+,*2#^)w&z#Q,#.#*'A(z(q
-Unintelligible@11|&{&[&C&@'{&>)T&^&D'D|111
-Incomprehensible@11|%l*h)A*+)c&g)4&^#/#w|111|'w(J)F++'U,,)]#x&(#J+&
-Inconceivable@11|&Z*N*O(C#/*V)#)q*f|011
-Tall@11|*M(]%](r'O(S'v([#2#-|111|(f'v*v,(S%()/#.'>,
-Long@11|'J#M'P#L%)*T%N(/&u|1111
-Lengthy@11|*G(3'-*N*k%l&Z'6#O#d|111
-Long-term@11|&0#8(s*V*=)#&T&6#X*p|111
-Lengthened@11|*M*u(8)A)E*o##*^#%&V|111|%B'l(z#P&<,,
-Prolonged@11|(v&[)L#R&0(#&n*<*9%Z|111|#3)L*/(K&-,%{#y%W*M'1,%2*B#0'p)a
-Extended@11|*b'_%P*%)<'5&V(V&w(m|111|,*^*<'&*5'S,
-Destructive@11|)>#f*+(s*i(P&6&p#9&e|111
-Devastating@11|#-'6(v(E'*)L)w(q*9(m|111|%U)%#;'K'Z,%;)>)3&E)Q,%9)d#a)4(%
-Damaging@11|&Z(m)L*a'2*d(P&0#^')|111|*d*Q%Z)S%x,#l#T)S,%8%n&L'')X
-Catastrophic@11|%l*k(3#R*+*h(q%a)k)w|111|'>&u(B(q'N,)d*f%8)t*6,*2%7(d+((]
-Disruptive@11|&Z*+*V*O#R#l*<#s)#%P|111|)L*/(K(W&-,)g*/(W(K&-,*W(u&q&o#s
-Harmonious@12|*c*%&n*t)#(s&?&0#8&q|111
-Compatible with@12|(b'j(}%w&(&S#*'/*Q&-|111|,*y#l#T,
-Matching@12|&h&v%O%&#L'Y%1)9'f(A|111|#3*s'O&-#=,,#B#r)W%L%s
-Coordinated@12|*c's%a*l%f(q'](a)q*q|111|%i&1(3*{&{,'Y)0(t#C&r,%@'D*p%8&D
-In line with@12|*Y&<)a#?)e#N*k#i#w(L|111
-In harmony with@12|*d&?&6%P#k)#)h*;)^#W|111
-In alignment with@12|*K'.&7#&#C%o#d)w'%*P|111
-Mismatched@12|%O%i*n'8&j%2'N)P(Q)x|111|)j*A'>(B#X,(o*k*h%)(*,%0*V*[*4(t
-Incompatible with@12|#o)Z%})0*W';&y(()t|011
-Inharmonious@12|*'(}%V#D'N)Z&s*6%U(;|111
-Unmatching@12|%&%U'4'j#;''*a)7%T(g|111
-Unsuited@12|(.&g&m#/(s'5%P'G#m|111
-At odds with@12|%(*R#4%%&_'a)d'<)G(3|111
-Cheap@12|#U)b)'(/*^&{#}%C%P#S|111|&f'3(=(m)J,*(%b#('2)7,
-Economical@12|&u&C'<'}*/&6#s)^#W|111|).)'%6)z't,)g'Q*/(W(K,
-Inexpensive@12|*a(V);(E*l*t&d)}#=#9|111|%?*0'J'/%R,'T&e)p*q).,
-Affordable@12|%G'-&.'.'6#?#]&X(Y(B|111|,##)_)m'-*5,
-Reasonable@12|#0)4'G&c***2*h#W(4|1111|+/'X)P*7&k,#J&v(I&C&I,&/%T(}%A%3,)@)}'Y(9'U
-Cost-effective@12|(##/&Z(D#S#8&;)^&O|111
-Showy@12|*D%>'>'V'T#G)P&=(x)B|111|))&6)n*J%4,%*))(N&A(x,(l){)5%X'r
-Ostentatious@12|(g#q)>&[)['3'+*<%9*^|111|#w*s)g*/(W,'('w*4#s)m,
-Pretentious@12|(*&@)@(L*=&0(?)t&O|111|'a*T'c%y'h,(X'7)J*C#^,
-Flamboyant@12|'N)I%V'F(;#q(1&>#W&O|111
-Urgent@12|&Y#l#s#J*;)^#X***2*+|1111|,)2%e*(';*E,*u(M)s*F(*,(c'W#8*W&K
-Critical@12|)e(/']'G#B*2*+(4)t|1111
-Immediate@12|#9&D&^)<&o#B*2)t|1111|*]#u#Z&l*1,'W&y'L(g&2,)K(J&t)E#A,
-Instant@12|)w)4*=#^)<%C&u'G';#T|1111|#2%u+&'()C,'2#d*h#j(G,,(/#]#<#-%]
-Existing@12|(J&k)e)o#C&7#v%o*c'6|111
-Existent@12|%#)Q%a'3*9&o**&;#B|111
-Available@12|&'&s(*)W(<#]&@'9*k#'|111|%O'T*<)v&[,)[#@%v'<#r,
-Accessible@12|(H'-&(#;&)(o#d&k(8(V|111|*{'&'P#[#V,,
-Present@12|#m&+&u'G#B*+)h(4#W|101
-Open@12|%#*Y&R)8&N*V&p**(p|111
-Vacant@12|);##'_#/*@*=&w#S)<|111|%/&f(='I%e,&+&5(d)>*?,%/'z)2&R)7
-Timely@12|&<*c&^&n*V#9#V#l&T&c|111|,%&(j(a*2(m,)9'w#M*a'1
-Punctual@12|(1&{*V(f*m)@*2(4*;)t|111
-Overwhelming (majority)@12|*'&N'2(3#8)4&q(P#T#w|111|&)#D%j*7*[,&q#d%;)x)},&(&x)b'E'Z
-Innumerable@12|)a)E)f*'&X%Z(C*l*d'G|111
-Inestimable@12|&#(V%}'.*Y(Y'_(7*K&7|111|+/%K&7#K%m,)g(K&-&m#=,(h(0)D*b%Q
-Incalculable@12|)e(Y(C'+*<)f'2&n(q&g|111|%6'e%1([*x,&E*##x(}&r,%8&L)k*R)W
-Numerous@12|*S&?*l&c'2*c(F(3)q(D|1111
-Countless@12|)D&F(-#o)L#a*Z)&)>(T|111|(6)X*n%l)y,,*9)X%l(6*n
-Durable@12|*1%U(o#r&s(g(J(8)o#q|111|(P(h#@(0#p,#3(x'O*/(W,&u(B'5#f*+
-Enduring@12|)H*a*6(-'E)>(}*Z##'<|111|)3*S)O(N(M,&F'i%Y(T'K,#1(7%J#_(H
-Lasting@12|*c*t)[(/&^(Z%C&o&T#S|111
-Long-lasting@12|*6)>'s)3&Z&6*p)t&O|111
-Resilient@12|'&&I(L#T';'D)T*;'}|111|(Z*Z%x)''H,,
-Strong@12|)@'D*=&6&D#S&;#3(p|1111
-Obstructive@12|)7)j*N#R*O#}#V&;&D&Y|111
-Hindering@12|%s&d)w(q&n&u';#^*@&8|111
-Impeding@12|%_&C#v)e*c)w)n&5(Y&?|111
-Hampering@12|)e&d(m(3(f#N#w&u#m(q|111
-Inhibitive@12|*Y'6#d#R'*%I*<)C(E(B|111|#3*/(K(W&-,)[#p)N(h(0,)(*X#p&N('
-Deterrent@12|'6)'*O#I&n'2%q(q#0)4|111|)g*/(W(K#=,'G&/'W)i&y,&]'s'.)H#k
-Increasing@13|&4)W&-)'#]'6';(V#'(L|011|,(U(3#2%3'Y,*x(g%T*]+(
-Rising@13|'Z#<)W(7#'(E'x)C'*)w|111|%))l)I%])0,,%X(%'u)4)d
-Growing@13|';*;)k#V(q#I(B*l)U*@|111|&F%u%Y#;&5,#V)K)u*0%[,'Q'O(W(K#=
-Booming@13|)l&#%G#<(^(V(L'X';&7|111|&6*_(4(V'/,,
-Ascending@13|(0&B&{%G&k)o%q%o*^#=|111|*)#1'L+%*F,&%&;'B).*j,)1%F#m%5*6
-Escalating@13|'s*9(C'0(f)*(s&n#N#m|111|*M*l%o)Y&i,'s#g*f#z*X,*?*[&x&_*W
-Mounting@13|*(';&g#v%a(s*;&N&n*i|111|'s&j*6%s(),&{*Q%m&v'L,%k*<*4)>(<
-Soaring@13|'4&4*B&-%N#r'#&.#=#&|111|%h(B'N)&#a,'y%h(B'N)&,
-Falling@13|)5%&(w't'7#P#1&L%('u|111|,(z*+%h**#a,(z)V*+%X%9
-Decreasing@13|&B&g&-*P'6#]&d(J(L'-|111|'.'s)A)B&S,)g(K&m&-#=,'t%j%Z)@&C
-Lessening@13|%I)n(Z&p(f*@*;&o(q#s|111|,,'[&q'f)s&o
-Diminishing@13|#f)4(D*'&Z(q#l#>#k*@|111|#n(A)k(2&j,#n*b&T)A(2,(T%q'H&)&l
-Reducing@13|'p%y&L#<%Q*3%_&g)=)W|111|*&(m*d(?)x,,
-Descending@13|*(%R&B#=#?&X'**9(E*/|111|&[&}#K#M(u,(@*j&['#(<,'o(H(@';*F
-Impossible@13|&T&8%C#S)e#B#.'}&O|111
-Improbable@13|(O'{*l%f(P#T)^#W&O|111
-Unlikely to@13|(&)b(A'P&D&Q*)&_#R#Z|111|'g'M%E#y'q,,(-)U%w#8&(
-Impractical@13|%})[*^*;#8&Y#S&8#^&;|111
-Unfeasible@13|(#)}#l#9#T#S)e#.#s#X|111|,#u'X&X&z#h,
-Remarkable@13|'3#='5%f&T'D(?)^&O|1111
-Noteworthy@13|#=#C*;)L'2)}*'*t(D)r|101
-Significant@13|*k&u)U*;#Q#w&n*p&r*h|1111
-Notable@13|#='2(P(D#T#8&*'G*p)i|111
-Striking@13|'5*W&0#8&@&q)i#S*c#W|1111
-Marked@13|(L';*;(U&d(m)w&c*d(u|111|(O+/&}(H)m,(s%H*M)3'/,']&;(O#q)l
-Angry@13|'e*I#H'U'C'h'[%n%c%[|101|&')n%S(r*g,,(o'7)c(v(r
-Furious@13|(L';)**;#/)8''*i%l&I|111
-Enraged@13|*I)-'w'Q'[*#*3'H)m't|111|&8#.'l'n'r,,%*'@'R*J'J
-Aggressive@13|'B)V#N)q#m&r#X(?)t|1111
-Belligerent@13|*b&.*9)0#V#9*c)^(p|111|(y&A))'C#4,#c%X%I#m&9,
-Even@13|#='##R&@*;*a'_*^)n*<|111
-Equal@13|&#&k%G(/#=&?(V';(8(L|110
-Equivalent@13|'Z(o#r&7%s&l(7'_'9)a|111|,(U*5(G&{&C,*Y*^&l*j(3
-Synonymous@13|&0'D(?&*#8*p*2*+&O|111
-Twin@13|%*#E'h'?%.(X%m'm%2%e|111|(n*-*3#O(>,)j*.(S#O&4,##((%*&*(F
-Relevant@13|%Y&?(L#=&l#6*;(H'9)C|111|+&'w(})w#s,&V'%(5#F,)@'=)v(J#J
-Related@13|)u'g&k'Z'/#Z&B%A%U'+|111
-Concerning@13|&<'+*l*/&+&^')'X)c&q|111
-Regarding@13|*(';(J)d(0&<*;'X&X)s|111
-Connected with@13|%Q)s)A(E(l)0*d*m&;|111|%P)e'%,,%P)e'%
-Linked with@13|*8*e%+%c)K#-%L&F%Q*)|111|,(((t)2(X)<,(()2%K&.)C
-Associated with@13|(L';'_(B&[(Y*;%Z*<)U|111
-As to@13|)c&c#w#l(D'}*h*q&o((|111
-Pertaining to@13|)s&0&r#J(F(?&*)i&e*p|111
-Irrelevant@13|&?)k&[%P%q*=%Z*'&u)#|111
-Unrelated@13|)S&/)O&_%T#g%_)d)k)[|111|)[*f&T&n*R,)e#F'%,)[*f&n*n&P
-Legal@13|(3#g'D)7(L&Z#^#e#J(?|111|&e*E#-(/*w,)_*u&3'i#I,*u*C)J&M(4
-Legitimate@13|';*;&5&<*k&N)*#V')(3|111|(a#^)b&_)P,*u*i(##V#t,
-Licit@13|#_*G*K*;(Y'6&<'x)n%}|111|*3&g#S%#)r,)n#''M&>(m,*g#8)n*T'W
-Illegal@13|*C*-(L'p)Y%_'#%T(H*S|111|(p'R(V(=(N,#)%B#O'A);,+-#R*v
-Illegitimate@13|*4)j#g)d*6(1)})q&r*V|111|']*C&F'w)>,(p)J%y&U%w,)L'Q'O&-&m
-Illicit@13|'X#f(s(f*l&c&0*c)q(Z|111|,*k&R%/&f)a,
-Mortal@13|%F)%&Q%%%A(.%Q%W'q'n|111|,%0'a#G'@&R,(+'9)**2*J
-Immortal@13|&W*M&G%x%E'8(_(k(h%j|111|(k#9&@)o%B,%2%S'3*V(j,&a*3*c(q#e
-Disappointed@14|)M(O(C#}&+)T(3)#)h)N|111|,,(k%B#S)o'r
-Frustrated@14|(7*-%_(C(y'p#R'0&x*)|011|,,'x#6&d%5%@
-Disheartened@14|&/*)(h(y(T'p%4%T)d((|011|,,%z#?(q'x*U
-Upset@14|)M)g''*5'0*h(((1&I)U|110|&V)U#F'%,&Y%b&'%W'?,
-Disappointing@14|&<%l(P'2(u)T%t*l(q&u|111|*%)k*X#n&j,%u)b&e&v(T,&d(%#g*%)k
-Frustrating@14|(#*^#>&?%t%C)h)^)t|111|*Z#<)G&i'E,,'k&#&q*7#Q
-Disheartening@14|&H%0(*#b&>(<&{%C&O|111|%5)=#r)(%L,(?#o%.)C*),
-Upsetting@14|#>(*#%%t%C)^#W)t&O|111|'U%x#Y(Y(u,)H(6&N)B&p,
-Worrisome@14|'0'}(((B*N%f*Y(q&q'D|111
-Distressing@14|)w&u*l'2&8%C*d)^#W|111|&o#h&/)^)9,(_)X&w()%C,(_(')Z&D*m
-Annoyed@14|#t%h&2%6(X)]%2'Q%*'K|000
-Bothered@14|*L%/#j(A'H%K'a*-'+)&|110
-Irritated@14|#b#I&y*c&;(?(p)t&O|111|%&'g%g'a*P,%{%&#y%>(v,*y#l#8([
-Offended@14|#{#K%#%E&t'I(A(h)Q%W|011|,&V*O(s%J'%,
-Jubilant@14|)J#G*e%=&a%[#E%<'C*.|111|%_)j'l(C(^,'z%S%)))&%,&V*O)e#F'%
-Joyous@14|(&*I)H'S*R)M*Z)S%4'F|111|#>'}'-'2'3,);+*'y#P#e,##*(%2%O(r
-Vibrant@14|*T#<#*&x%s(D's&7#?#]|111|##%f(R%4'7,'4);'5(8&<,'9(R##(x)7
-Cheerful@14|'3#q(}#I)[&>'D&8&6&y|111|(y)6&*&>%b,*h'J#&&A#d,#9&g&@(C#B
-Far@14|)W#a(D(H(.*d&l*6#m#/|111
-Faraway@14|'d(c'A'c%U&('f#U(A#z|110
-Remote@14|#>(D'}#0(a#N)/&T#9&e|111
-Distant@14|#w#>'3)3&V#S&e(F**|111|#}#4%?'B(?,&0%;#Z&5(@,&7(p%.#}(X
-Inaccessible@14|*u*^%q({#C%s#w#Z#>(E|111
-Isolated@14|'})s&r)i#T&o&*#J&e*p|101|)z&z#2*I%K,,'S%E*_&+)c
-Close@14|(Z&w*=#J&Y(4&;)t&O|1111
-Near@14|&[)h*<&*#S&e&O*f*2|1111
-Nearby@14|)?%t'r#[)=#o#2'[%)&5|111
-Proximate@14|'q'a)W&+*6*i'**d#Q(C|111|'T#/&F&y#Y,%O'T+/#1'q,(z'r&<*N#r
-Controversial@14|*5%T'')j&5)c*h#g)s*=|111|(d#C)s&K'=,'c*E&k)Y&t,)Q(}%i%E(V
-Questionable@14|#w'}((#e&{#i*/#0)4*k|111
-Disputed@14|(>'Z&B%K'^&/%4'r&_)O|111
-Equivocal@14|(0(()f*h'}&@)j#g)/(F|111
-Confusing@14|(*%C*q#s)^)h#W)t&O|111|%@)H)=&H%L,,)')?)u)G*4
-Extravagant@14|(T)8*g%4*^(#*K%q#>)A|111
-Overgenerous@14|(o#7*o#a'#'%#U'.(H&l|111
-Wasteful@14|#w'}#>(<&C#&'6*<)1*N|111|)L#w'Q'O(K,(k#)(>%%(8,
-Lavish@14|)l#x*)'r'p'x%4);##'_|111|)*%S#(##*>,#U*-%(&g#O,
-Moderate@14|#>#w(H(m*%%a#}#=)Z)r|1111
-Modest@14|*/(m&V'_(a*=(Z)<*f|1111|%)#+&3)i#^,%'*y#l*S#T,%Y)3'B&7#<,#+%q(Z't&e
-Humble@14|'_)4#/%P(Z&y'5(u';%C|1111|(4#o(H)S%],'z*V)_&?&U,&6%/#0*g(1,*;#B(;*H)1
-Mild@14|)H%Q#<(-&R)&#Y*((#'0|111|*d(]%S&R'J,#9#U)j&a#S,*('2#y(v#(
-Insane@14|)8(<*6)s#J#S&D#s*p(?|011
-Crazy@14|(x(N%b%F'U)M%V(h&&)F|111|(+'9)**t*T,,
-Mad@14|*_#(%n%m(R%7&G%k'((+|011|,,(y*(*J'C%R
-Insistent (on)@15|(/%P*@(u&y*c&;(p)t|111|,(^(b%M#e'N,)T(c*E*h*}
-Persistent (in)@15|)*)V*q(F*h*c#3)^*;(p|1111
-Determined (to)@15|)j*i(D&y&w&e)i(4)t|111
-Stubborn@15|%@(W(d(c*F(K(G)J&F#R|111|'g%W%/)<*J,%f(R'3'6%g,
-Obstinate@15|(O(E#i&g(l*O*i*k*c|111|,#>&f(i)')c,)v&U&()l'1
-Alien@15|#8)3)A&V*%'{)i'5'3*d|111
-Foreign(er)@15|'.&<*N#?)Z#e)}%a#})0|111|*#+%)O*0*Z,#u%m'L%1)%,&d'<*N*9&S
-Unfamiliar@15|']*o&V)/#0#V%l#S'G|111|)1%5)H)=%@,)*&^(M*z%O,
-Exotic@15|)z%8(c&h)u'j'A'O&E%F|111
-Extraterrestrial@15|*m&{&6(D#k#>)i)t&O|111
-Optimistic@15|#0'D#l&D%C#k)^&;&O|111|#&(5)e#F'%,#o)m(9&#%j,
-Hopeful@15|(^&N&R&5#6%f&D'x(B#Q|110|&V)U%J(5)e,&Y#G'7'W%e,
-Positive@15|)')Z)[)T)/(Z(u)##l&8|1111|'c#/'W%o'E,&/#t'K&y)P,#b)9%1*E)S,
-Pessimistic@15|&N%t);(U&I(L#V(u&n';|111
-Negative@15|)T)#)'&0*c&8#l*V)1&T|1111|*l#D%j*h(g,&]%@&n(0*R,*[(G#Z&))R,
-Gloomy@15|(@*L(M%0#R'4#U&C'*)w|111|%2'}(O&R#5,&6'-)6)a#x,%&))'2&*#'
-Hopeless@15|'6#m)1#}(3)T&+&[*V%a|101
-Unique@15|%t&r#6'x'<(u%})}&u*W|1111
-One-of-a-kind@15|'4)C%t(^#&#6'9's#Z%}|111
-Original@15|*W*6*a)0'<)s&w#8*p#.|1111
-Real@15|&6(.)j#g#9*p**&O)t|1111
-Authentic@15|(o)C#r(8%Z&s(J)w#&)E|111|,'/*Y(m'S(U,*H(P%v)[)N
-Irreplaceable@15|%R(V)3)f'3'_*d(E*'(u|110|,*d*j'B)?+(,
-Genuine@15|#J&}&*&o)N#X*+)^(p|1111|%d#w'Q(K&-,'z*>(M#8)J,'a%6(m)b)z,'6)<#j'h#-
-Rebellious@15|#4'W#m%A)M&;&O)t(p|111|%f))%H(v%U,(]*a)'(y#y,&')n&.'3*J
-Insurgent@15|*3%4#o&s%G&d(y%_#g)=|111|#c'x(e%X)D,'l%z%M#c'N,)T#}';%y*?
-Insubordinate@15|'q#m*6%9)8*i|111|%x+%)@*Q#7,)s%3*7*K(#,
-Disobedient@15|(c&F#j(G(o%4*g&Q'U&R|111|&Y#G%W'C*>,%W*t#G&'(H,
-Defiant@15|&Q%%&6&D#q(1#g)[%9*W|110|&6*B'M';(c,(-(F%b*V(X,
-Narrow@15|()#A#L)D(_#U%1&-(A#R|111|(+%g&+'g*_,#E%d(x'O*/,'I'9&f(R(p
-Slim / Thin@15|(I([*T(G(e#6*(*F)C#M|111|)+#E%-%d'3,(-%?'b&>'R,
-Shallow@15|&)(2&('q#g*O*V*=#W|111|#('2(?#x&7,%0#Y%;#o)^,%2'S#8&e&[
-Qualified@15|#x&a*>#**&(h)Q%^&/(e|111|(t((#s%[(},&V*O(5%P)e,%B*U*D&W#6
-Capable (of)@15|&I(p(D((#3*q(?*=&{&Y|111|,)>%K'e#<#Q,
-Proficient (in)@15|)C)E#6&l(g'j&>(O)U#m|111|,*}%i)](3).,
-Skilled@15|)l(8&.'X%Z&d(Y)F)8##|111|#f'u&d#k)D,(U(<&>'1'{,'-'t(7*[*a
-Eligible@15|#p%z'T&f*G%k*C(o%^'W|111|,,*3#S(b'd*D
-Entitled (to)@15|&N&l'9&r#'&@)A(<#f(C|111
-Equipped (with)@15|(;&<*i&y']'D*c#W&O|111|,,(+###})m'?
-Decent@15|#2'q)J%i(_&.)A#b)0|111|(o&A)a(V(Z,,&6#^'Y(T#_
-Civilized@15|)F&V)3(})0'<(D&u&O|111|%E&0)z&F#A,(s#[)l)%#b,'J)i)Q&C(V
-Polite@15|)w&r);)*(l)k*t*Y#})n|111|)*'w%U&U%],,*M++*w)'#;
-Honest@15|)p#{'Y(=&P('%E&M&'&4|101|*(%&&'*&#y,,)6%&*g'@*W
-Candid@15|%T&N)w%Z&r);)k)c*'&I|111|*('}*C&.#;,,(a'c(/&M&l
-Frank@15|([))%T&/%Z)w&N(8%t#d|100|*{%Y'=*1&^,,
-Fair@15|)C%Z&r#O(0'6#d%I(E)n|1110
-Just@15|&6&r*d*k&^&e*+*2(4|111
-Cruel@16|#8&_&^)A)S(D%W*6)s&[|111|)x*Y'_*o&3,,#>)7(r(p%W
-Brutal@16|&A)-)O*g)X(>)g'a'q)c|111|*k%{%&)n*t,*k%f'R&?#1,%0&*(N*g*J
-Merciless@16|)6)?#+%<(='Y(W)X&_#1|111|%*)<%V)3&%,'z%S#(*V(1,%b(y*((j(F
-Ruthless@16|*b#o'#(/#U)M##%})b&V|111|&Y%g+&(*(O,'#%1'o)m#[,*<'h%V&k#2
-Inhuman@16|%o&V'2*%*t)<')*V*c#S|111|%q#C&+%k&{,)q'u#k+#'.,(o(v'U(u'C
-Bankrupt@16|&f&z*j*&'c)l'd&5*b'%|011|,*#+/)c%x#i,
-Broke@16|(/#m'5%P)#)t&Z#s&T((|101|,,%/%f*4'V'R
-Penniless@16|)G'U(c)m'y%J%v(N&R'c|111
-Flexible@16|#&(Y%}#c'&%I(U&I)V)i|111|,*]%N*4'&#<,'p%7)v*5%6
-Elastic@16|'_(m(V#a'&&7%s(E'x#f|111|'I*^*5)0(R,%)(Z(Y&v'G,(w*H(E#r*9
-Malleable@16|'/)D(K*K'j)3)R#b*6#i|111|#x'T&7(?)<,#B#f)1#@'<,#D(.#1).%K
-Resilient@16|'&&I)T'D(L';#T'}*;|111|%m%[*I*K)G,,
-Complicated@16|&8&?)Z)*#8)t*V*p(3#W|111|)s#t'P&+)S,'H&X)Y#V+/,
-Complex@16|(.)C')&q)T*c)h*+&O|1111|*z*l&z)E*x,(7(t'k#]#_,,*@&n(2&j%l
-Elaborate@16|*&(z#-(^(m'x&m'B##*O|111
-Intricate@16|'4%T(#'+)a#c'B(B)Z(g|111|'2'}%A*o(X,*c%#(w#?&B,%d(x)g'O*/
-Puzzling@16|(*)7#k)8&I&+&n)t)/)T|110|&#%u#Z)?)u,(y'L*2*)%.,
-Perplexing@16|)7(0)e#w*W)t((&r#X*q|111|)2'a(m*u#d,)2)6#>(r#0,
-Confusing@16|(*#W%C*q#s)t)^)h&O|111|%@)=&H#n)H,,'X&^(9#h(a
-Bewildering@16|'4#k's#&)w&>#W)L(#*a|111|#3'Q'O*/(W,,)R*[&o)b&I
-Misleading@16|#k&@)[*t'2&^#0)4%P(u|111
-On the brink of@16|&_*b)Y)b*d*k&^#m)e(a|111
-On the verge of@16|#a({%I*o(f#8*W*q(((?|111
-On the edge of@16|%7'c(d(M(r%3)?'d&)#1|111
-On the threshold of@16|&5)Z)8'X)t&w*W(a((|111
-Be about to V1@16|'['b'c%X*L)x&J'='d&j|111
-Gradual@16|)U(B)q#k&k#'&7#Z&X*Y|111|&1)l%;(]%o,'E)]&_&['e,)0#Y%q#A&t
-Step by step@16|)d&t(B)Q)c&5)U)7#e'B|111|,)2#0&E&>&r,
-Slow@16|*5)''''B)b#k*N#d*9)1|111
-Sluggish@16|)_)=*C%y'p#*%Q*G'Z%G|110|##*V'9#Q'Z,'I&1+.&2#7,
-Ambitious@16|(m*O*V#W(4);)t&;(p|111|'7#u'W*u(u,,'/)w++&M%6
-Determined@16|)i)j*i(D&w&y)t&e(4|111
-Motivated@16|%4%_(m)q'&)i#f#]&g(C|111|'x%5*f(E)D,,'x%5&])D%@
-Thoughtless@16|%W)8#I*g*N&I&o)h&6(a|101
-Inconsiderate@16|*4%K&s)W%4'a)c*(&C(<|111
-Insensitive@16|#k&[#W*['D)#&}*p*c)t|111|&#(U+&*S*h,,
-Careless@16|'&#R#b&g#i*d#/)*(3*k|111|)I)T&e*0#h,,
-Reckless@16|)*&I)q(Z*[)Z#k*<#c#R|111|,&Y%W(p'V(1,
-Sharp@16|*9*@'0*d)##X&}*c'}|1111|%**B&x)C(@,%S']&3'p)Q,%2#i'-*)&?,(s*#(H#D&x
-Dramatic@16|(B#k*9*<*Y#I(U%l%P&n|111
-Drastic@16|(B*(%s#v#');)'#R&<'6|111|)q&B'u%8#k,)q***U&B#p,#b)%'H&_'Y
-Steep@16|#G'm#E%7'y'l'o&A'7*L|111|&f&*'I'9'q,%c&Z#E%-#%,(l(S&4'n){
-Vertical@16|)Y#&#]'<'s*/%Z'x*9*^|111|#x*?*t%N(Y,,'_*Q(t*z%k
-Stark@16|#k)i)[%l&q(P&8)/&0#l|111|#3%d*/(W#=,,%)#4&q'7(c
-Close@17|*=(Z&;&Y&w#J(4)t&O|1111
-Approaching@17|%s%I)a&x)n(V)W({*(#a|111|%[*]*o*?+%,%o&X#T'L*F,(6'D()#n*n
-Imminent@17|#j)_#{&E%/%<)+%K'I(>|101|'@(J(G#u%1,,#y';'R%E)Y
-Impending@17|#-'W(9*)#4*b%T)k%a*o|111
-Looming@17|%A%G*)*b*g)n#4&R#a(0|111|&Y(m(V%g*C,%-#%#3%d#y,)2(#%S(v&F
-Wide@17|'v&J'i&h(r*]%1#@'O%&|111|%d(x)g'O*/,##&{%?)z)3,#M&A#2'I#_
-Broad@17|(8%s(7&.'&%o)>'#'B#R|111
-Large@17|*7#f*2*/(f)<(Z&e#J&*|011
-Thick@17|*s*A(z%i#-%x&j'e%+&E|111|(+'g%b))*>,*k'z((#i'3,)/%(*-#*(>
-Fake@17|&%)v%u%;'1#t&h(n'o'T|111|%_)j*3#O)o,%/%{*k%b(j,
-Forged@17|'9#q#])E'%&m&@#%)L*%|111
-Counterfeit@17|&'&((1'9(T(J(v'p&s#a|111|#Q'M(*)x'X,**)d&Q'F'.,%8'F%n's'.
-Imitation@17|*1(i#7*]*E(]%D*G*Q*F|111
-Familiar (with / to)@17|%0'&'{'s#b%9)3']&O|111
-Acquainted (with)@17|([*K)o&s(F)A(<)s#e*a|101|,,&V*O(s%J)U
-Accustomed (to)@17|(G*T(8(A)3(/*6'5*@#m|111|,*O(s#&%.%P,&6#s(M%R(N
-Malfunctioning@17|'P'A*M'4(T#r&C(.#Z&>|111|%7%T'**K*l,%7(J&E&q(/,
-Broken@17|#3#M'q*C)F(4&;%C#S(0|111|%2%e&*&;*P,)*#((i%e(=,&f)6#5&'*T
-Defective@17|*1&('.'/(1)a#;'-(J#I|111|(0&S*@%8%n,*1)@)x*P#s,&w(A*b)A*X
-Impaired@17|*2&{#%'5&T&e&*#W)t&O|111|(c)'&/(u(H,)n*h(@&1#8,*B&Y%i'c(a
-Faulty@17|%G'9'j'/)a#;'')7)o(v|111|%p*8*v,(+%/#{&R)T,(o'}*w#/';
-Out of order@17|&U*?&L)='Z#;)n'p'6#.|111
-Out of service@17|'h(5)m'd)9'S'c(=(9%K|111
-Gone off (food)@17|*H#+'i'O*>)B%M'b*j#P|111|%}%^(V%.,,
-Spoiled@17|%p)d(c#x#j&i%@(b%U#_|111|(-)_'T(7(1,%2)))l)6%g,)n'T&'(r%j
-Laborious@17|)n(l(F*2#=&?)@&u%C#k|111|*i'&)b&o*z,)^*}(})S({,*&'f*I#[)F
-Hard@17|*2(f&+&D&o*;)h(4#W|1111
-Difficult@17|(F#.)j)1)@(u)e#s#X(p|1111
-Challenging@17|)Z)q)@)e&Z#>'}&}#B)i|111|*W&y)]&K++,&t)s%A(J&k,
-Demanding@17|*O&I&q*@'}((#B(4(p|111|*j)%)i#t*a,,%m#C'=*K*j
-Arduous@17|*&(z&/'g%I&x*)%G(7(I|111
-Strenuous@17|)n*S#.(F(Y#f*2(l&d*[|111
-Malicious@17|*7)j&C(H'+#f)[#g(*(l|1111|(y*k%e'C#w,%{'#)**4'3,%u*{&U#M'S,%0(m*d'q(U
-Malignant@17|&&(w(k*L%&%/&4%Q'n(;|111|(-'J*B*S*M,#*(^%%)5#P,
-Malevolent@17|*3'E'<)F&s)R&d#/&6(D|011
-Mischievous@17|).%k*r%u%b*0&i%@&K%7|111|%*(F'@'7&.,&6%4&>)I)),(o(((v%4*u
-Embarrassing@17|)7&N''*N&Y)8)##V*f#X|111|*(%2#I%Y(j,'g%U%&)a%E,+/%y)@#I(a
-Shameful@17|*?'W&/%A*g(1#4)>%T'B|111|'z'b#5#G'W,(y%6(X*T+.,*e&Z&=#E%-
-Humiliating@17|'s&V*d)n*[#O(#*2)[&^|111|([&)*Q&x#^,(T(}+&#Q*7,&^*M%1'h*l
-Corrupt@17|(1'<'X(F#l);*S(H#f*P|111|(S'>#.*3#O,*g(O)v'_(=,'x%I&d*9*f
-Deceitful@17|'9)s&c&e(?*h&*&;)t|111
-Dishonest@17|'9*k#.#V#w)e***h*p&e|111
-Degenerated@17|)3*%*t#?(F*P(s%P&u#i|111|#]'t(#(@#h,*_)z)R&I(7,%9)4(P(_'F
-Formidable@17|#*)n#]*2##%}%f*k)[)V|111
-Frightening@17|'5'{)@#B&*)^'G#W&O|111|*[#Y%q)I#7,#_*)).&5*Z,
-Intimidating@17|(<(*%9&?#>#s)h)t&O|111|%Z)})b'H'K,,(#'['*)p)>
-Dreadful@17|#;*9)b(P#V(Z)#&p**#3|111|%&'g)7'e%),'u#k*6&Q)H,'9#;'6*J'-
-Scary@17|'J(K%t&>)@']'G&D|111|'2#>#;&0*t,&6)2'}#+&*,%f&R)G'6'Z
-Fearsome@17|*K'<'#(g#%#e#/)0(s&e|111
-Alarming@17|)n#I&V(v#l(F#.'6);*2|111|%[)T&##d%T,%;'P%V&_(g,)V'N***N#a
-Horrifying@17|*2#Q&T&r#>)i&}*p&*)h|111|(R%{)c*x#Z,&s+**+#f#c,)C(.#u*))c
-Terrifying@17|&V'{(**a'3(P*d%C&u&T|111|)^&i'W&l*F,)U*d%2*o#},'>(q*+%9)4
-Innocent@18|'u%Q#;'a)G#I&T)h**|1111
-Blameless@18|%a(s'5&0*m&6*p#.#B|111|(o(Z)Q(p*?,,*O%J%.(s%P
-Deliberate@18|)d(/(H#g&5)[)b*k%l']|111
-Intentional@18|'')7%a&q*%(s*7#^%T)r|101
-Conscious@18|#N)r#T)*(D#w)c&^'])e|111
-On purpose@18|(;%W%9)>#O(}(<)')1&C|011
-Premeditated@18|(=)H%v(2'U%Q%)(9))#4|111
-Following@18|'%(O'5&;(F&w)h**(4|111
-Succeeding@18|*Z&x*%%a(s#8(7)3(.*9|111|%X'u&L%s*R,%X#m*N'u*f,#m*N&H'D&w
-Successive@18|%a(s*%&x*9(u(q&V#w(m|111|*9*6&n(A(2,*9*X*6(2%s,&P*9*n)k&D
-Consecutive@18|(E*V#U'x#Z*Y%K)f#}#d|111|#S%G(e'd%X,%G(e(P)d)[,(G(t'M'b#/
-Ensuing@18|&]'Q)m%)%d%v#n)-(z%+|111|(k*.%B(^*A,'R#8&M'b#(,*-*3'>*c'A
-Respectively@18|#'#I)Y(7)a'Z&<({#d*Z|111
-Favouring@18|(l)r#T#'*<#m*=*@&D#>|111|#&%J(5)e'%,%Y%u(u'P)%,)x&)*j&k'[
-Supportive@18|#9'9*')c&})i*2)t&O|111
-Sympathetic@18|'I'a&H%9&C*O#I*i&N*=|111
-Glad (with)@18|*T(T&{&>*V&Y&y*m*f(4|111|,,(D*O(s#&%J
-Pleased (with)@18|*5(O#Y'5&+&y(D*h&;|111
-Satisfied (with)@18|)(&'&)'B&s#q)1)R(/)[|111|(>&u'0)r%a,&V*O#&(5'%,'T'z*h'p%e
-Content (with)@18|*F)<#9'3&V(u&D(D#.|101|&G)S#T,,
-Delighted (at)@18|'J%4%w%9)G#b*a#I&^#}|101|,,'2'7#o#{&A
-Delightful@18|)J%J%w&H&.*6&y#W)N|111|#L&b+''j,,%4)6#>*2&f
-Conflicting@18|#N&s*o#})*(Z';(()h&p|111|&T&n)y&D&H,)X&T*n)Z*L,&n)y(L)A()
-Clashing@18|)S&s&q)A#]'{'+&[#%*o|111|#?)V%F)4(%,)r(;&9(%&p,)r)V(;#?%F
-Confronting@18|*)'###*W#m)#&T&6&y&*|111|&K#h%1*l'k,,
-Contradicting@18|#4#8'<&y*h(D&;)t&O|111|*z(#&I%m'*,)e#F'%,('*@'F*m*X
-Contradictory@18|(U#9*l(E&_(F*t)n*^#T|111
-Contrary to@18|)<#T#9&X*o)a#i'2*t#=|111
-Opposing@18|)K)X(-)&)F#N*b&m'&#T|111
-Antagonistic@18|&8&y'D&6&e*c&D#W(p&O|111|%i'w)p#K)],,&<)V&9%F%I
-Conscious (of)@18|)8)q&N&;#B')(p#X*+|111
-Aware (of)@18|)<#9(?*i(C#s(()N&e#B|111|,(&)-)M,
-Mindful (of)@18|#N&l(H*N#])<*O#%*/#i|111
-Awake@18|#L%0(M(G%w&-'^(;)&(e|111
-Alert@18|%a(s)b)<(3)8)e*V%l)/|111|,(D*O%.)e,
-Artificial@18|&q#&({)<*t#Q%f#=)V)w|111
-Synthetic@18|(J(l&C%U&@(&(E(O({*%|111|)N(h*H&B#p,#X'5(^#f**,&&(^#f)N&B
-Man-made@18|#1)Y&F)D'r%R(E%a#Y(O|111
-Surprised@18|(j'@){#x%H&j&M)%%8'R|101
-Amazed@18|'e*T#M*R'P%j*F(e#x%R|111|,,&'&Y*V#i'?
-Startled@18|%>&='m%-*A)5)P*n(%'t|110|%0#')7'q'J,*O)U(s%.%J,
-Astonished@18|&c'5#V&N(P)#*f#B)h(p|111|&V*O(s(5'%,%&'g*>#+*_,(l(S){&4&&
-Bewildered@18|(x&4)9&S%N&@'n*g(A%9|101|%**t(r'B&*,,)U(s%.%P)e
-Perplexed@18|*f&r)q)h&D#3#W*;&O|111|+/*{#d#{#],)U#&%P(5)e,
-Puzzled@18|#O)R(H'<*Y*o(/&c#0'5|011|,')*y#l#8*S,#c&W%v*D#?
-Exciting@19|)H'z%^#O&R(T#/(8(*(<|111|%6(m#x#q#w,#e#B+*%5#r,'/)w#<(M&t
-Thrilling@19|%d)P(j%X)_#1(z'='z'P|111|%)).++#o'(,(V(Z#2(?%],)3*}&5&e*)
-Awesome@19|(D)^#0&e***2&;#3&O|111|)*(+(O#5%?,*Y'&(U)^*Z,%-#w*s'Q'O
-Guilty of@19|#F&W#u*H&%%'*A)('Q#)|111|(F(y%U%b#y,*(%{'q*C(F,&6))*k&;(]
-Criminal@19|#V(l&T*a(P&X%a#w)4#9|111|*#&+)%(*#1,*w&+(9#M#Q,)O%7#u)_)x
-Culprit (N)@19|'n(^(<)^&>&{#%%9&O|111
-Accountable for@19|'p#0'X*N&<#e(Y%a&d*O|111|,,*O(5#F'%)e
-Responsible for@19|%4(o(V)d(E)Z*l*/(m(f|111
-Liable for@19|&U&L%<*4'7)=*1*G)u%K|111|'N*+(w)N)d,*O(5#F,&(*7)K'B#j
-Sentenced@19|%r&L#u*8&]&a#[).*##1|111|,,)n)a*k#0(/
-Convicted@19|'W(9*-%A*g(h&_'q*b#V|111|'a*u)*(G#/,,
-Imprisoned@19|(>#D%))A&{#b&^*m(D&6|111|,%S(('M&c'b,
-Modern@19|)D#/'&#r)3'9#](.(7)L|111
-Contemporary@19|%P&u%C)^)3)A*%)})0(s|111
-Up-to-date@19|%Y&S(8'-#/%P%C(J&u&;|101
-Dependent (on)@19|*(#R%P#m(m)/)<)q#S|111
-Addicted (to)@19|(H&l'9&d)*&X)^)a*S(s|111
-Attached (to)@19|'X);##*/&w*m*=#S)i|111|%<')*y)2,)0*K*Y*?%k,
-Adherent@19|*7#/'_)Z&;*k)c(P&Z#J|111|,'c#7)P'X&q,&V#&%P#F
-Fan@19|%?%z)B)2(%'L'V'K#('b|111|#W*''m,,'2###>#G'-
-Native@19|(t'f#;'A(I%L%D)u(J&-|111
-Local@19|)d&5(D'5&c*2(4*;)t|111
-Indigenous@19|(-'E'F*K#/(8#r%P)E#]|111|&9&d+#(%)=,%5&d%n%C*b,
-Domestic@19|'s)s(H#&(Y)L*t&d#Q*l|1111|%Y*](]'S't,#g'u*%'s+#,)@#A#_+%%;,%n&S*R&j&Q
-Endemic to@19|&z#p&]*J(d*3)?()'M)X|111|(D*O)U%J(s,(D*O%J)U%.,
-Harsh@19|'#&+(Z#l#k)##9'G)h&O|1111
-Severe@19|'r%W&g(<)k#Y)b&+#R&T|1111|,%g'e&o'1(*,(p&;#y(M+.,&*(d*0#}&/
-Acute@19|*@(a((#k#X***;#3(p|1111|(+*B'p%?*d,)##%)L#3(1,%O(+)C&R*2,)##%#3%d#y
-Dire@19|*<&g)T%l)/#N*V')&N#m|1111|&])W)t)d&N,,,'I%/%f&R%>
-Grave@19|#V&5)^)k&g*i)e(a*k')|1111|&f*V)<%)%S,(l(S);&4%#,'g)2#G%O*u,#M'a&e*M)9`},verb:{w:"abbreviate|abide by|abolish|acclaim|accomplish|accumulate|achieve|acquire|activate|adapt|adapt to|address|adhere to|adjust|administer|admit|adopt|advise|afford|aggravate|alienate|allege|alleviate|allocate|alter|amaze|amend|amplify|annex|anticipate|appeal to|applaud|appreciate|approve of|argue|arise|ascend|aspire|assault|assemble|assert|assist|associate|assume|assure|astonish|attain|attend|attribute|augment|authorize|avert|ban|bargain|battle|benefit from|betray|blend|block|blossom|boom|boost|broaden|bump into|cancel|capture|caused by|cease|certify|cheat|clarify|classify|climb|coincide|combat|combine|command|commit|compliment|comply with|comprehend|comprise|conduct|confer|confirm|conform to|confront|confuse|connect|conquer|conserve|consume|contribute to|convey|convict|cooperate|cope with|curb|curtail|debate|decay|decline|deduce from|define|delay|demolish|demonstrate|depend on|deplete|derive from|descend|desert|detect|deter|deteriorate|devastate|deviate|diagnose|diminish|discard|disclose|disguise|disintegrate|dismantle|dismiss|display|dispose|dispose of|dispute|disregard|disrupt|disseminate|diverge|divide|divorce|drain|dwell|ease|eliminate|emerge|emit|emphasize|employ|empower|enact|encompass|encounter|endorse|endure|enforce|engender|engulf|enhance|enlarge|enlighten|enrich|ensure|entangle|envisage|eradicate|erect|escalate|establish|estrange|evacuate|evoke|evolve|evolve into|exceed|excel|exchange ideas|execute|exemplify|exhibit|expand|expend|expire|exploit|explore|extend|fabricate|facilitate|fade|fade away|finance|flee|flourish|forecast|foresee|foretell|formulate|foster|freeze|fuel|fund|gather|gather from|gaze at|generate|glance at|glimpse at|grade|grant|grow|guarantee|hail|halt|hamper|harness|highlight|hire|hunt|hypothesize|ignite|illuminate|illustrate|imagine|impair|implement|impose|impress|incorporate|indicate|induce|inhabit|inhibit|initiate|inspect|inspire|instigate|institute|interfere|interrupt|intervene|introduce|invade|invalidate|invent|isolate|justify|label|launch|leak|lessen|magnify|maltreat|mandate|manufacture|mask|mature|merge|mess up|mitigate|mix|modify|neglect|negotiate|nullify|obey|oblige|occupy|omit|operate|oppress|outpace|outweigh|overcome|overlook|overpower|overwhelm|perceive|perform|pin down|pledge|plummet|plunge|ponder|populate|pose|postpone|practise|precede|predict|prepare for|presume|proceed|procrastinate|progress|prohibit|promise|promote|prompt|prosecute|prosper|provoke|purchase|quarrel|quit|raid|raise|ratify|rationalize|realize|recall|recollect|recruit|reform|refuse|regard|rehearse|reign|reinforce|relieve|rely on|remove|repeal|reside|resist|restrain|retard|retreat|reverse|revise|revolutionize|rise|roam|sack|safeguard|scan|scrutinize|seize|separate|shatter|shelter|shield|shift|shoulder|shrink|signify|slide down|soar|spark|speculate|split|sponsor|spot|spur|stare at|stimulate|stir|strengthen|stress|struggle|subdue|subsidize|supervise|supply|suppress|surge|surpass|surround|survive|suspend|sustain|symbolize|tackle|tear apart|terminate|thrive|torture|transform into|transmit|trick|trigger|uncover|undergo|underline|undermine|undertake|unearth|unite|unravel|unveil|uphold|urge|utilize|validate|vanish|verify|visualize|wander|waste|weaken|widen|withdraw|withdraw from|withstand|worsen|wrap|yield|zoom",p:"absence|access|accidents|account|accuracy|accusation|address|advice|agree|airport|alcohol|allegiance|alternative|ancient|animals|apology|appeal|appetite|application|appointment|arrest|art|arts|asleep|asylum|attacker|average|award|awareness|baby|background|bacteria|ball|ban|banisters|batteries|beauty|behaviour|birds|blame|book|books|bottles|bread|breakfast|breakthrough|breath|bus|butter|butterflies|campaign|cancer|candidate|car|career|carpet|cars|caution|celebrity|champion|chapter|charity|childhood|chocolate|choice|choices|claim|class|cleaner|club|clues|coach|coast|collection|command|communication|companies|competition|complaint|complaints|computer|concept|concert|conference|conflict|consequences|contract|copy|corruption|cream|creativity|criticism|crowd|culture|cure|custom|customers|damage|data|database|date|deadline|debate|decision|degree|demands|desert|design|details|diagnosis|diet|digestion|directions|disadvantages|disappointment|discipline|discovery|discrimination|discussion|dispute|document|dolphins|draw|dream|dreams|dress|duties|duty|effectiveness|eggs|election|electricity|empire|employee|employees|employment|environment|estimate|euros|event|everyone|everywhere|evidence|exam|exams|expectations|experience|experts|explanation|falls|feedback|fever|files|findings|finger|fish|flames|flight|flour|flow|flowers|forest|forget|fortress|forward|fraud|fridge|frog|funeral|furniture|generation|genes|ghosts|glass|goal|goals|goods|gossip|graduates|grammar|guests|gym|habitat|hair|harm|headache|headaches|headlines|heat|holiday|homework|horizon|hospital|hostages|humans|hundreds|hypothesis|ice|illness|image|impact|improvement|income|information|ingredients|injury|innocence|innovation|instructions|invention|investigation|invitation|invitations|job|jobs|judges|keys|kitchen|knee|knot|late|launch|lawyer|laziness|leader|library|lifestyle|limits|link|lorry|machine|majority|marathon|medicine|memories|memory|mess|message|method|milk|millions|minorities|minute|mistake|mistakes|mistreatment|monarchy|monument|neighbours|newspaper|nightmare|noise|norm|notes|notice|nouns|objects|obstacle|obstacles|offenders|onset|opinion|opponent|options|orders|origin|origins|outcome|pain|paintings|papers|parcel|parents|passion|passport|password|pasta|patient|payment|performers|permission|photograph|piano|plants|player|plenty|politics|poverty|predator|pregnancy|printer|prisoners|privacy|product|productivity|progress|project|pros|protest|protests|punishment|questions|race|rainforest|receipt|recipe|record|refugees|refund|regulations|repair|reputation|request|requirements|reservation|resignation|resistance|restaurant|result|results|risk|risks|rivals|rope|ropes|route|rubbish|rule|rules|rumours|sale|salt|satellite|savings|scale|screen|search|seats|secrets|sentence|shade|shelves|shirt|shock|shoelaces|shopkeeper|size|skills|skirt|sky|sleep|smell|soil|solution|somebody|song|sorry|sound|soup|source|speaker|sports|spread|staff|stage|stain|stairs|stamps|stars|statue|stereotype|stop|storm|student|students|studies|success|suggestions|suicide|summer|summit|sunset|surgery|surprise|survey|suspect|suspicion|swamp|symptoms|table|task|taste|taxes|taxi|teamwork|tears|telephone|terrorism|text|ticket|title|torture|tourism|traditions|traffic|treatment|tree|trend|trip|troublemaker|trust|vegetables|verb|victims|village|violence|vision|visit|vocabulary|volume|volunteers|voters|warm|wash|waste|weather|website|wildlife|window|winner|works|worst",
-d:String.raw`Live@1|#}'V'K&X'k%L&p%F'q|111
-Reside@1|&S(W%v#n'V#s%x'](+#m|111|%i%u%*%@%n,('%4(b#b)(,
-Inhabit@1|#C#6%T&_&9&H&'#>%_'l|111|#z%5%2&D%>,,&Y(_&0#U&G
-Settle@1|&R(W#8'6'](.&U#g|111
-Occupy@1|'P#4&k%x(F(8%F#m&U|111
-Populate@1|#R#6&[&/%i%8%f&^&X&t|111|,&8'2%<&'&7,#C%}'O')%&
-Dwell@1|&e#1&_&#&c#Q%o#6#R%K|111|,%G(i#)%%(D,%S'X(k%G%y
-Undergo@1|'s(Q&]&O&p#c'^#B#m|111|#g(]%x'F(h,,
-Experience@1|'Z(<#5&o&N#E#Z(Q&G'n|111
-Face@1|#U&b&G%s&>'N'8(8'o(b|111
-Be faced with@1|')&b%n&I'}(@&]#B%^|111
-Be exposed to@1|%g'*%}&]'6%{#m(a']|111
-Be subjected to@1|'B#[&'&-&o#K((#h#U&b|111
-Put up with@1|%3';&-#f')&o&b([#p%?|111
-Bear@1|%]&G#'#U&b#s'^(b#p#J|111
-Stand@1|%>&'%3#[#l((#9&o#S#h|111
-Withstand@1|'?%3#6';&(#f&;#[#&&-|111
-Tolerate@1|&o(<(U'>&v'6&p'q&*|111
-Endure@1|#}(V(T&n&}'6%F'q'S|111|,&*#t'T))'z,
-Survive@1|||()(.#^&U'A,,
-Start (off)@1|&R'-%p'](.&v'6&U(a|111
-Begin@1|&l&]&r%p'6#m|111
-Initiate@1|&X'y()'}'z'h#d'6%F'q|111
-Commence@1|#4&]%&%^'z%v#a&Q(.|111|(3'D%q(5%?,,&%#_&h#W%J
-Launch@1|'-''%p%=(X&]%j#m(a|111|&q(?%P(X%N,,
-Introduce@1|%g%=&](.%j&U#g(a|111|,#Q%((5'W%?,
-Take up@1|'-%{%=%p(.'6(a%j&U|111
-Break out@1|%;%7(S&V#0(J&C%-&M#*|111
-Originate from@1|#h%%%t#l%M'V#['P(P%L|111
-Derive from@1|'%#[%h#h'y'>%2(7'd'X|111
-Come from@1|#[#%'d#n(P(.&Q'S&*|111
-Result from@1|'c#b#5#@'k#d&{(.&*|111
-Stem from@1|#l')#b&o&N'('Q&n'N&>|111
-(Be) caused by@1|#(&h&.#N'['C#H&_'H%d|111|#-)&#>&i(n,#G&z(#(>(r,(z(n(=#g#-
-(Be) rooted in@1|&.%['%#6&)%B%o%S#+&a|111
-Argue@1|(E&R%-&l&-(W&]%F'q|111
-Dispute@1|&o&;#.%l#/&(%b&N%X&G|111|%p'u%K&b(-,,
-Discuss@1|')&o'7%c'.'8&E#d#B#e|111
-Debate@1|%g%^#g&](B%n#a#c'X|111|(Y#C&<#('w,,#Q%(%j(5'W
-Quarrel@1|(E#M&'(2%l'>(P(d%F##|111|#i'v&)%k(V,,
-Have a row@1|#[%(&5'L&O#s#J&r#a|111
-Negotiate@1|';%X#p#?'h(+'q|111|,'V#p(s&j%;,
-Hold talks@1|%Y(M&N&D&O(F(#(P']#a|111
-Talk about@1|%a(S'c#=#X#O&H#k&%')|111|'J'.(o(Z%c,(I&{'3&)%k,%a%S(0';'<
-Exchange ideas@1|%>#t#j(;#2&%'f(C%]%g|111
-Confer@1|'W'<(9(E%k&'#A&R([(3|111
-Bargain@1|(9(I#x#{'?(_&_%q#3&L|110|%v#M#k(6(p,#*'+#m(D(F,
-Suggest@1|'O#k%0%.'K(M(2&r(Q%D|111
-Propose@1|#)%p#8(X&]&v&U%j(a|111
-Recommend@1|%%#9%v's(N'-&r(P(d|111
-Advise@1|%7&S%z#f%y%'%i%W&p|111
-Offer@1|')&J(*%4#q(7'^&*(a|111
-Come up with@1|%=''&](X&r(.&U%j(a|111
-Show@1|&i()&<'v#L(2&]'z'o#?|111
-Indicate@1|&F&o#U%n'o&]#B|111
-Reveal@1|'L&)(_(c%}'B#h&K#Z%s|111|'S&O'Q&4#8,#c&8%}%5#F,#+(u&9&V#6
-Demonstrate@1|&l&2']##&]&1|111|&w(Y#C'),,#V'D(M&X%?
-Suggest (that)@1|&''m#L(%'Q&>&E(7(8(P|111
-Signify@1|(H&-&l(7&]%n#e&Q#a|111|&w&<%},&X'D%((M%?,
-Present@1|%s(U()&2&n'.&1'o'z&]|111
-Display@1|%3#5%W%9&(%p%L&*'S|111|'E'6%[,,%['E'6
-Exhibit@1|#[%h(<&t(2&i#L#7%{#Y|111|#i%M&r%9%O,%f&?'T'E%[,&n'E'6%[
-Think@1|'O&'#b&E(@&]#g##'q|110
-Consider@1|%g%('7&i#Y&1&2&I%x&p|111
-Regard@1|#b&o'Q&('.(['s%X&n%2|111
-Ponder@1|&o'Q'.&E#B'X(.#e#g|111|,&C%b%P#G(R,
-Conceive (of)@1|&p###g%^&*|111
-Feel@1|#W&M&u%]'D'<#0&B#A#)|111
-See@1|#y&u&n&=&]%{&{##'S#a|111
-View@1|#p'v(+(@&]'^&O#B'9#g|111
-Deem@1|(O&I(8'8'n(+(@'q#g|111
-Stop (from)@2|'J(T(O(V'A#n(c&}(8&n|111
-Cease@2|%.&y#J&D#m'6%F#g'q|111|(J&F%-%n#E,,&.#R#/#@'F
-Quit@2|'M#I(R(O(E%D&J'J#.(;|111|&}&J'a(t'K,,#B'M#a&i(a
-Halt@2|'r#H%3(Q%@#n'y&8#J(+|111
-Give up@2|(?&=&(&;&>'o&6'X(d|111
-Abandon@2|#)#P'e&E#8%^##(a#a|111
-Discontinue@2|(%&y(R'=%.%3'w#_'&('|111
-Finish@2|%b%D&s&U&Q#s#8'h'X|111|#K&_'p&}'*,,
-Terminate@2|'u(%&b%m%&&y%w'i#]#K|111
-End@2|#2%X'*&n&2'n&1&E'}(d|111
-Abort@2|&W'r#<#>'P#F#2&q#;&y|111
-Understand@2|'P%9%w%D#j&=%.('(R(N|111
-Comprehend@2|#;'7#E&b(Q()#&&N#B#@|111
-Realize@2|&4(<&}(V'n(b(X#?%{(@|111|,'s%&%r'I&w,
-Grasp@2|'G%1%2#Y%='o#8%F(a|111
-Perceive@2|&y'O%s#'&N'v'o&E#J%?|111|#q&u#r#[(m,,'O#N&u%%&Z
-Learn@2|#i#M'w&l(Y#s'v&'&p|111|,&{%O'k((%k,
-Conclude@2|&y&k';&1'y&2%g(U&D%n|111
-Discover@2|&f%{'](.'6#g|111|,(7(>&j#U(b,%8(4%4
-Find out@2|%N%b&=#b&('s&x'<'L&K|111
-Sort out@2|'I(R#L&F#S'7(3(Q#''N|111
-Pick up@2|%h%{(8&6#d&v'6&]&*|111
-Figure out@2|%i%D&;(N&Q&6%j&*&]|111
-Emerge@2|'G&=&F'Z&n#S%{'d'.&}|111
-Arise@2|(<#?#c'o'O(+&6&]&*|111
-Originate@2|(0#{%8%3'&(c'V';%x&U|111
-Appear@2|'J#?&8(F%F'h#m&v'S|111
-Develop@2|'-''&r'*&v']'6%j&]|111|,(E%*(e(h(/,((&{%k
-Establish@2|&v(d##'q|111
-Come out@2|(0#k#-(G'J#W%B%b&9'T|111
-Show up@2|%d&s'<&u#s(N&{%F#a|111
-Come into being / existence@2|%P%O(%'f&/%A&{#m#a|111
-Enable@2|#'%3'O'@'9'V#[&*'S|111|'z(V%[,#V&X(3'D%j,(S'/')#J&w
-Empower@2|()&8'P(*&/(U#Y'z#[&k|111|(E%*(P(T&A,'z&*(V%[,
-Facilitate@2|&y%v&A';#4(U&D%4&1&2|111
-Make possible@2|&Q(P'o&E#@(@#c(#&*|111
-Help@2|#%%3%(&i&x%c(N#p%?')|111
-Ruin@2|%>%6#I'f%U%H'M%A%'(>|111
-Harm@2|(^(]#}&%#q#S%.#{()%J|111|)'&U(k(9'A,(&'d%m%L&9,#7(u%m'd&V
-Undermine@2|#.#/()(F'z'h#d'6#g|111|#T'9&2#f(u,,
-Weaken@2|'W#U#S#F(M'*#4#?&D&T|111|,#D%y(p'o&G,#h#+&_(&&2
-Damage@2|'U&W#I'M%E#6%t%>%&#}|111|,'p#h#+#6%L,
-Injure@2|'.'k#@'8&E&6#d&o(P#e|111
-Impair@2|#k'P#h'>#[')'^(@&I#B|111|#]'p#+%m&9,(f%w(e(=(L,
-Spoil@2|'+%[&J#y(S&Y%a&z&#&3|111|#?)'(.(O%%,'&#x#u#1&],%X%e#]'p&}
-Disrupt@2|'{%d'W'[&9%i&b#o#3&S|111|(W(#(6&0(0,#7&J'*(t#h,
-Interrupt@2|(F#4#p(+&O#m#c#g'q|111|#Z&Q&('['Y,)*&;&m('(1,
-Devastate@2|&a#{%M(H#M%N#}%-&/%A|111|()(_&z(>%<,%>&y(*#b(),'q'-%=#<(B
-Shatter@2|#D%5#o(5&u&=&j'<#L#.|111|&v(I'3'v(+,(i&1#o#*#z,'n)(#^&^#.
-Demolish@2|&q(2%=&U#Y#8&6#e(a|111|,#T&_(&'K'9,(Q'1#M%G)*
-Mess up@2|#^(6'[&)%)'x%q#9#k%+|111|%a(s%E#?(l,#j&e&E'L&@,#K%X%e##'*
-Cause@2|'i&%&(#&#l%f'K&t%c#5|111
-Engender@2|'z%l&I#d&6(d%F#g'q|111|#d%.#N%4,&g(E%n'?&A,
-Lead to@2|%?(b(+#?#J']#c&]#a|111
-Bring about@2|('#L'Q'9(F&p#B(##g|111
-Contribute to@2|#B'6&O(<'K'>#4'q'Q&D|111
-Result in@2|&h'l&b'p#n(F(b&o'](.|111
-End in@2|#y'?#O#K'e'<&;%w((&(|111
-Culminate in@2|#2#.#/&U#n'v%X&}(#%F|111
-Trigger@2|#+#7&N([&F#&#@#J'X%?|111
-Activate@2|&b#K(>&5(B&G%g%Y%?%@|111|#M';'l(F#F,,%{'&&q&u%P
-Provoke@2|%Z%{%'&(&F&E&r#c(d##|111
-Stimulate@2|'Z'w%g#E'^#c(+###a|111|(.)'&U%v)*,#?(S%;%t#M,#Q(3&X(5(M
-Prompt@2|%}&k&{#B%^(d##'q%n#a|111|(?'u'Y'G&W,,'B&>(g))&n
-Inspire@2|('#h&<'>%X'z&p#B#g|111|,&g'^(h(}%x,#j%8%.%4
-Motivate@2|&J(*%D#j&='Q'm's&i(O|111
-Induce@2|(*'=&b'w%f&-%'#_#f#Y|111
-Spur@2|#J'Z%-%J%H(X%F%A(b';|111
-Drive@2|%)(L%T&f&Y#y'?&9#z&_|111
-Fuel@2|&a&y'B#6#E&X'*%s&T&}|111|#-(T(L%_(n,#-(n#9&3&g,(Q'2%v&z(b
-Ignite@2|&%&y'K%s#4#7&K#[&}#8|111|'h&L&S(H%B,#d&C#j%8#N,
-Spark (off)@2|#.#/'y%@(b'z'h#c&{']|111|&B%Z%V%{'G,%h'#%0&*&%,'p&Q&2%N&Z
-Instigate@2|#+'b(S&)%>%<#=%Z#2%}|111|&F&A#=(P(},'u'f'L&c#A,'=%b&p%z&f
-Suppose@3|(c#l((&E%v&s(%'m#q%8|100
-Assume@3|&Y#M%x%L&k&y%n(.&Q|111
-Presume@3|%l#Z&E&n((%2&>&'&o&v|111
-Imagine@3|&}(T&j'k&o(P&*#e'S|111
-Visualize@3|%Q'L#%&K&l%1'7%i'''^|111|&v%O((,%t&t%S&7(s,'s&<'i')#C
-Judge@3|(7'9'z#d#B&p#g'q&*|111
-Evaluate@3|&T'e#%'=%J%(%Y#7&5'(|111|''(%(q#H%o,'x'/#J(Y%},'&&]%U'Q(U
-Assess@3|&T('#Z%c'('P&8&k(<%s|111|(6#F'o'A(0,&6(%#H'J%s,
-Grade@3|&L%['a(6%%#<#t&[#Z'l|111|%#&S&='(&/,'{'P'q,
-Appreciate@3|&J#h'>(@'}&o#B%^&*|111|#7&2(&#['d,,'I%r&<'s%&
-Let@3|%5'Y#h%8'N(O'/%4&}'d|011
-Permit@3|&;%b%i&{#a|111
-Allow@3|'u#L&x%D%9&I'h%j&Q|111
-Consent@3|(W%U%]#f%>%y%z'A#A'u|111
-Authorize@3|';&1&2&D(+&p#c#g(a|111
-Make a deal@3|&f&l(B'*')&U%^&Q#a|111
-Agree@3|%g(+')(7'o&E#c#d'z#;|011
-Concur@3|'f(>#]&E'R%S(((Z'L(Y|111
-Settle@3|#y&(([&^'X(##e##%F|111
-Come to terms with@3|&9#n#Z&V'p#-&u'I%h#r|111
-Reach a consensus / an agreement@3|&2(b%@&1%n'}(X#a&]|111
-Oppose@3|&E(b#?(F(.#g%^&]#a|111
-Resist@3|#Q'b%<#+(W'r#O&H#n#6|111
-Reject@3|%w%S'm(U%=&l#]%2'w#8|111
-Refuse@3|(;'u'm&5'L's'O%(%Y&G|111|,&l&B#X&((8,
-Decline@3|#>#b#](>(;&E'Q'w&i#r|111|&l(X'C&'(?,,
-Turn down@3|'w&l&i(N'O%p%Y%(#L&8|111
-Confront@3|#Z&N(3'^(b%^#e#@&{']|111|(+(I&{'v%k,(1(_%y)((j,({%r(0&0(7
-Discard@3|(=%k%S%b'A&6#e&U'S|111|,(O#z%;#b(l,
-Dispose of@3|#n%}'L(V&6(#(d#e(a|111|,'U(Q)')*(k,
-Get rid of@3|#n'L&t#Y'd'k(d&Q'S|111
-Deny@3|&b#K(N#q#>%(#?#p&A#J|111
-Explain@3|('(E#-&E&;'R&5(3%b'<|111
-Clarify@3|'G#U&b&G&O#s'o%n&I&{|111|&t%t'@('#o,#T&J#[&_&V,#u#r%U%S(C
-Make clear@3|((%Y'n'^#?&'(8&=(#(d|111
-Shed / throw / cast light on sth@3|&E'%'7&>'k#[#e'S&*|111|%G'1(p'+#),'P(H%c'q,(H'P%c'q
-Enlighten@3|'.'9(8'z&6#g'q(a&*|111|#?)((N&j'o,#?&m(p';(F,
-Illuminate@3|(Z'/&i#Y#4'7&K&O'X(#|111|%7#b&z#m(k,)*#F#p(D&Y,#)%5(_'n't
-Prohibit@3|&&'r'B#t#n#I&%'Y(U%p|111|#('x'w'O(8,,
-Ban@3|#Q#R&T%w(*(M%.(>'s'/|111|,&E&u%Z&q#r,
-Forbid@3|&M%C&3%a%B&B%k(?'x'.|011
-Outlaw@3|#F(W%}(%(O%{&G%X'.%=|111
-Restrain@3|(W%l&X&y(d'X']&*#a|111|#4%N(u#]%L,(b#^&U%;&8,
-Bar@3|#k&E#Y%D&=(#&p&U#e&Q|111
-Succeed (in)@3|##&p(a%j|111
-Accomplish@3|'O&^'}&='z'h##'q(a|111
-Achieve@3|'s&x(<%1(U#J%v%?%l%L|111|(L#Y(e&+(T,&v'3&{'6(V,
-Attain (goal)@3|'r'V&8%2';%@&y(P(b'o|111|%6%]&k#X)%,#/%x&+(L(},
-Realize@3|#h'o&v#d'h'6&](a&*|111|#7'd%N(&'9,,((&{%k
-Fulfil a goal / duty@3|&x%A('&-(O'v%p';%@&K|111
-Complete@3|&K#L&I%D'h#8%j&Q&U|111
-Count on (upon)@3|#I(G&E(*#](Y&<(2%(%x|110
-Rely on (upon)@3|#4%Y&y(X(F#c(+#m'q|111
-Depend on (upon)@3|(>([(N%l%p%L&n(Q%9#J|111|%v(9%+#))',%*(e#9(E(/,
-Rest on (upon)@3|#U&A&b#?&r(.&*&](a|111
-Trust in@3|(*%U([(@&{'8(a#g#e|111
-Believe in@3|%5'x#j%8&J(*'Q(7&^%=|111
-Have faith in@3|#j#b&<&n'}&{#g&]#a|111
-Have confidence in@3|&5#q()%g(X&I(@#c(+%j|111
-Utilize@3|''%g&v'6'](.#m(a&]|111
-Use@3|&J'P(7'8'o'z'6(a&*|111
-Make use of@3|#j&^&K#8'h%F&Q%j&U|111
-Benefit from@3|&i&8'v#p(U(O%w'9#4%J|111|#n'4&S(%%o,,#T#4&V#[%L
-Employ@3|%=&r(X'6(.']&U%j(a|111
-Exploit@3|#E(F(8'>'h(+'6#g&*|111|,,#+#4(/(u&V
-Harness@3|&l'*'6#m|111|,'/&<(Y%&'),
-Run on@3|#1'?'B(H#n#}'J&s#q'P|111
-Rely on@3|%Y#4(X(+(F&y#c#m'q|111
-Draw on@3|#Z(Q&v#8'6']#B#m'S'q|111
-Enjoy@3|#}(O';'>(@'}(P&Q'q|111
-Manage@4|&;'G#l'/&^(Q'Y#5&U|111|&@&k'S%P%6,,
-Direct@4|#%'v#{'^#5'o#e|111
-Supervise@4|%K%E%G%H#)#>#Y%U%3'A|111|(B&6'r%s&H,%6%]'u&b&C,
-Administer@4|&w%]%N(;'A#.&X#/#q#S|111|%)%_%w&A#E,'&&((c'C&d,#n''#<(B'r
-Govern@4|%W&k%4%v'q%^%F##']|111
-Rule@4|#2%Z%x%1'}(d(E(%&Q|111
-Reign@4|&P'A&/&}'q#s'6&p%F|111|(S'y'<('%p,'N%F&[#B%@,
-Operate@4|&O(H%v%W(M&D&8'*(U#p|111|&@#Z&q&u%6,#Z#A(m&u%6,
-Run@4|'w'V#E'c';#t%X%4'k(C|111
-Build@4|&R%=%}%p&r'6%g%{(a|111|#v%]#'&O'Q,#a'S%*#f&.,
-Construct@4|%0%1%5#k#6&q#2(R&s'Z|111
-Establish@4|'q(d&v##|111
-Found@4|%=%g%{#g#m&v'6&U(a|111
-Set up@4|&P(E#j'Z&O(M'*%J(8%l|111
-Institute@4|&r'*(X']&v'6#m(a&]|111|(^&5(o#I#_,,
-Erect@4|#Q'N#2%<('%-%E'r#P'V|111|%g(R#'%V#j,&R&%&-(o'E,#v(R%Z&l&]
-Hinder@4|&T(U&O'Z%g&4&D%J')(M|111
-Hamper@4|%M#{%s#;'^&T#4&X#7';|111
-Obstruct@4|#.(;&<'P(8'z#/&k%4&(|111
-Block@4|%R#N&c'%%d(4'7#['A#o|111
-Impede@4|%0%x'(&D#7%c&T';#'#4|111
-Inhibit@4|'y'^#%'w'v'O&8#U&A&D|111|%_%x(e#=%*,'/#J's&<%&,(a&A#=%u%*
-Curtail@4|'y(O&T';%l'o&{(+%F|111
-Curb@4|'B'q&N&}&D%@(b%n#B%F|111|&g%u#-%i#/,%e&}(v#h'a,
-Prevent@4|#H&&&%%x#F%}%c&F'7%3|111
-Deter@4|'8'.'k'q'9([#@#d(d'}|111|&P#W(;(A&5,#;#Q#2&X%(,#q%U&O#e'f
-Avert@4|(S'N#o#&'G%f'Z%.#7(T|111|(2&e(G&@#',#1%I#{&e&@,#i(+(I'3'6
-Avoid@4|%x&A%Y&r'q&2(V&'&1(P|111
-Spend@4|%B%r%x%h'u%i'-'h#a|111|'e%D(J%''F,#;&s#Q#0#2,
-Consume@4|&-#}&c&j'^#n'q#5##|111|#d(4(G#N#],(L%x(P#f%w,
-Exploit@4|#E'>(F(8'h(+'6#g&*|111|,,(/#+(&(u%L
-Expend@4|'@'^#q()#p%?#c%F#g|111|(s(T(L%j#R,#d(4&C#N#],'R(^#W%h&&
-Waste@4|&^'G%x'/#L&s(Q%h%F|111|%F(a(T'?(L,(J%F(a%*#Y,#j'Q%{(R'u
-Throw away@4|#X#A(2%p(V'k(d&Q'S|111|'g%E&N#k%Y,,
-Undertake@4|%2%x%Z'&#%'/'(#E(b&2|111|&((C&C(U'C,&i#9#=#@(z,
-Take on@4|'*(X%p(.#m#g%j&](a|111
-Embark on@4|&l(W%=&r%j#m&U|111
-Shoulder@4|#b&-&O#2&R&J('&x'u(<|111|%S&t(1%t%%,%Y%5%E'V%;,(f(h#E)&(}
-Assume@4|#h()'q#c(+#m##%F#g|111
-Get@4|&-%1(G&R(['<%p%D(U(X|111
-Buy@4|&^&K%r'p%i#8&U%F#a|111
-Purchase@4|%%&C(?#S'y#.&P'/']#n|111|%P'&%U#Z#r,%)%''F&i&3,
-Obtain@4|(1(?#H(Y%0%U%%'y%1#Y|111
-Take over@4|&P&''q(d%F&U%^&Q#a|111
-Acquire@4|%p%='*&r(X#m(.(a&]|111|,(E#f#>(/#9,
-Deal with@4|#%'&('&x'^%9#U&i'''(|111
-Cope with@4|&O#]&4'O(M#S#p&y'9(F|111|'?(]%x#R%n,&M#5(S#('s,(}&g#E)&&+
-Tackle@4|'^#S(b#J%?(P'](+#a|111
-Handle@4|%>&O'^([&5#E&b#p&I(X|111
-Address@4|#/#.%@&X#s'q(8&6(F'X|111
-Search (for)@4|(?&K&^#Y#l&t(%#.#/'>|111|,'+';&j&7(Q,
-Seek (for)@4|'@'y'^'O%4&1&2'z')'}|111
-Look for@4|&W'#(^%1'<%0#Y(]'@(R|111
-Try to find@4|(c'm(7'8&6(a'>#e'X|111
-Hunt@4|&g'D#C(/&.'{%I&_#3%K|111|,,#1'c%7'L#{
-Explore@4|''%}%{']#m'6(.|111|,,&y'o%+#^(>
-Scan@4|(1#F#K'V'R'(&O#U'^(R|111|'g%<#)&D&U,#G%U%6%P'&,'+'g%Y(Q%S
-Call@4|&u#q&y##&p&](a#a&*|111
-Recollect@4|'2(Y%0(C&^%1'f&K#Y(Z|111|(y&S'm&/(@,&Q&Z&V&2'p,
-Recall@4|(4'f'p#r%h&t'<#Z&i')|111|&;#p(i%1'V,,
-Remember@4|(6'T#O%b%D(N(#&Q'S|111
-Remind of / about@4|%B&K#)#>%y%z&^(Z&q#2|111|%X'_#h#6(v,,
-Evoke@4|&a#3%2(Y#O'N#6'G%L'k|111|#w'R'Z#&%0,'N'e%@&F%_,
-Arouse@4|'B#.'w#/%9%@&y'h'z%L|111
-Fund@5|&W'3(9'f'g'a'z(]#H%E|111|,''&L(q%='h,&l'<'G(-&I
-Finance@5|#)%=%{&l&U&]|111|,&r%M&v((%k,&y(O#?(b'o
-Subsidize@5|'u(O';&r#?(@'6(d'q|111|'%&&#L&%(^,,
-Sponsor@5|%*'2'E#1&.%V'c&z#<%d|111|,%Z'S%K&l#r,&x(U&W%K%p
-Loan@5|#I#r([%h''(2##'>&l%4|111
-Provide (with / for)@5|'x%X'd(7#p(8'8(##d(Y|111
-Supply (with)@5|%7&S'A%i%W#n'>(d%F'q|111|#;(3#V#0#2,(S'x#k')#J,
-Give access to@5|#;%%#c%v'K&8#S(P(d#m|111
-Grant@5|%V(0%d#)'3&L%]%5%N'm|111
-Offer@5|&J(7(*&*%4'^#q')(a|111
-Develop@5|'-'''*&r&v']'6%j&]|111|,(E(}(h%*#=,((&{%k
-Advance@5|'z(<%c(b#@'V'>'*(@|111
-Mature@5|%P%O#A'l'p#9#-'M%h()|111|,#0(5'W%j,
-Progress@5|#A'&'d#_&X#Z%D&^#m|111
-Improve@5|(7'}'Q&*(P(.&p#g%^|111|,,'/(S#C%&&<
-Flourish@5|%H#}'9'K%A'V'k&'(F&o|111
-Thrive@5|#Q'W%R%&%>%?#_%W#4#q|111|,%a(9&0#*#?,
-Prosper@5|#_&l&8#S(U#[#m##&U|111|,,#K#7'K(v&9
-Blossom@5|&+&j'&#=%r'p%b(;&l(T|111
-Expand@5|#h#{#]%?&l#r'Z&T#J'-|111|(F)(#M(''2,,%C&J'*&}(n
-Grow@5|#;%E&S#}(V%-#4(T&*#n|111|#&&P#w'.'R,,(l(b(N'X'n
-Boom@5|#_#S&y(F|111
-Evolve@5|#6'9%h&A#8(d%j&Q#g|111
-Cancel@5|%y%z'8'/'z&G&5#d'.(8|111|#y#q(X'}'@,#y#x'G(X'@,(0({%+&^()
-Call off@5|((&q&;&F#3&G(8#K%?#;|111
-Withdraw@5|&5(B#j'u%g%4';&'#a|111
-Repeal@5|'<%K%C'1(H&R%A&M%=#A|111|(2'5&O([(G,'l#o(W'y#D,
-Remove@5|'I'.%{'8#f(8%n(##q(2|111|#y&e%V%](R,&6&=(H#<&/,
-Abolish@5|(5&B%}#A%y%a&a&>#f'.|111|&K&[#B&i(T,,)#)'&U';'l
-Invalidate@5|&q'm&G&5%X#F'8(8#K#p|111|%t#^(>&0&j,(C&]%{&4&x,'A%y({'t#F
-Nullify@5|#7#J#p%?#K'9%n(##c&-|111
-Put an end to@5|#y%k&M&}#s&n(T(#&'#g|111
-Terminate@5|&G'=%m#p%&%X'i#]'9(B|111
-Reverse@5|%g%(%{(Y%n&i%@&y'^%?|111|)%'5%{%b(r,'V&0(7#z%+,#^&U&m(#&8
-Finish@5|%b&s#s%D#8'h'X&U&Q|111|###K'a&J&_,,
-End@5|%X%{'}#2(#&n&1'*&2'n|111
-Run out (of)@5|%''<#L&x%D%9&I'X#a|111
-Use up@5|#h#]%8'O'V'P#4#U%J'y|111
-Exhaust@5|#h'P#E'V'y(F'>'^'](+|111
-Deplete@5|(1&&'C&c%W'M#{%&'@#4|111
-Drain@5|%#'D%T&c#N&m'W&j#0%R|111|'1%G)(%>(S,%C#K'*&J'K,#u#1&e%I#8
-Expire@5|'0&+'2%*%['4(='E(S%G|111|,%/&Q'2(0,#}%/'2&Q(0
-Lessen@5|(4'r#X#t&F'd#p#J%?#M|111|#?&N'X(l%;,(_';%S'A%p,(9#G%v#?%t
-Decrease@5|(N&%&k&T'B(V%m'M#_%7|111
-Diminish@5|'9&%'Z#b'O&4&J(#&N'Q|111|,'n(9'l%y#U,
-Reduce@5|'?%m#M#D&5%}%?(B%n%'|111|&P'Z(x#L&&,(S'/'x#C%},(n&i#-%-#f
-Fall@5|&+'c%a&)&j&P#M'p#-#r|111
-Drop@5|'Z'='(%(%Y#n&D%g&y(F|111|,,%H%g'}&u&b
-Descend@5|%G#^%k#&&j'd#e&X#@#[|111|']&a%B%='(,,
-Go down@5|#G(4#O'd#-&/'K'J#5(T|111
-Slide down@5|#^(-#V#+%I%t&m&B'[&)|111|'g(Q#k%5#),'b'j'4'h'q,'k%9#i&r%O
-Shrink@5|&k()&I'6#m%j##'q#g|111|#*'1&N%p(d,,
-Mitigate@5|#p#J%?%.'O#'#U%Y&A&D|111|#O'{%R%c,&t(p(6&^'@,&z(b&0()#^
-Moderate@5|'9'}'z#p(M#J#d&N&i()|111
-Alleviate@5|'r#D#y&d#X'b#b&G(8'd|111|&.(]%2&A'?,'+'U&7(6(F,'>(%#H(y&S
-Relieve@5|#K(>#l&>#U%9#'%3'Z%?|111|&.(]%x)&&A,'Y#q%6#x#{,(_#m(N'V(>
-Ease@5|#+%n#K#5(8(Q&b#'&X#E|111|)(%t(S';(j,#)&m't(7#o,
-Plunge@5|%7&S(T'V#4#n#m%F'q|111|&t#D'g#k%G,,#5#('w(8'O
-Plummet@5|#0&j'd%_#G#F%-&%#.(T|111|,,#*'1#M%>'n
-Rise@5|&/#m'y%v'6(b&v(V#g|111
-Increase@5|#N'r'&%&#&&F%X#X#H#p|011|,#-#>(/&i(E,'/(S#J(Y%&
-Mount@5|(D#V#^%k%G#=&l#e&^&*|111|,#v%g%V%7'H,%g'S&k%V%?
-Climb@5|&j&9&[#A&f(S&a%7'&'d|111|#1%I&@%P&e,,
-Surge@5|#9%n'-'u#_%@(%%J'P(U|111|,#s%)%@'S(n,
-Soar@5|%P%O'b'?'U%%#9'M%&&/|111|,,'+%a)#'X%v
-Go up@5|#-(H&_(6'-#8%p&U&Q|111
-Amplify@5|&;#7#6(4%%'L#p(8#J'=|111|(O#M&j#c%;,)*&t'o%5(l,%H#u'&(R'=
-Escalate@5|%>%X(S&G(E%{%}(W&2'}|111|,'8%/(0&Q,(6&0(j&z%3
-Ascend@5|%I#^&S&h&q&z&;(0%T#W|111|(i'i&y&D%7,&N(_&y#*&m,
-Foster@5|'9%L%9(@&=&*#B%j%F|111|#-#E'^#g(E,,'Y&p%Z(U&l
-Augment@5|%%(C%U%&%?'M'u#]&T(>|111|&q#[(u#T&V,'U)'(Q&7({,
-Enhance@5|(7#d#b'}&x&N%L&*#B&p|111|#=(P#f(e&+,')'/&<(S&w,'p&}#4(u&q
-Boost@5|%?%W#4#c&k(M#U''';%g|111|#p(W%+&;(F,#4%m#['9#T,%A&o#3'%#&
-Enrich@5|%/(]&3%t(^&a#R(6&H%5|111|'+(k(Q(.'1,%C'a#6&}'K,'k%9&T(V&r
-Promote@5|(a'6&v#m#g|111|,,(}%u&.%n#>
-Exceed@5|&D#]&I(>%v%@(U#c(M#_|111|,&5'Z(x(o%J,)##D(#%G&Y
-Surpass@5|%X(>%w#k(Y%Y(N&T(U&N|111|,#i(I%O'3'6,
-Overtake@5|'&(>%x';&D'^(d(.&Q%^|111
-Go / be beyond@5|((&;'L&G('(7%]'M#](*|111
-Go / be above@5|%e'a'W&['E%t%Z#<&7#i|111
-Excel@5|'2&.'D'g%[%P%O&z#<&[|111|,,%H'c%]#e&u
-Outweigh@5|#J#n#%#L#c%?'}%w%.&8|111|'J&L#P(%%o,(q&S#H#P%o,&L'J#H'>&S
-Outpace@5|'?%M'&%m#9#J%?'K%v%W|111|,%M&T#i(I%O,
-Outrun@5|#1'c%K(I&5%m%X#M'B%-|111
-Consider@5|#c&i&I'7%g#Y%(&1%x&p|111
-Note@5|'L#p#d'9%?#J'}'8(O'Q|111
-Pay attention to@5|%y(_'L&G'f&5(B'.#p#b|111
-Take sth / sb into account@5|#t#M&5#b#D#-&/(9'l#_|111
-Take sth / sb into consideration@5|(3(*'P%9'>&*(P&Q(a|111
-Ignore@6|'X'L&5&G&b#U&>%{%s#p|111
-Neglect@6|(&'j#o%U#}(%'A(2(T#q|111
-Disregard@6|'l'X'h(;'<%((c(B&D&G|111
-Pay no attention to@6|(D&+%V'5&7'+#T%C't'{|111
-Overlook@6|#l'h#U(2'X&x(X'n#J(@|111|&]%P&d'='Q,,#G%S%+'o(d
-Fit with / in@6|'U%P%H%O&C(C&2#)%A(Y|111
-Go with@6|(L#+%a(1'C%u'H(K'#%r|111
-Hire@6|&f&R'-%='''*&r']&U|111|,#S'Y%g%H'&,#S#y%H%I'Y
-Employ@6|'@'>([#h&6'9(P&o#B(d|111|,,&p&B&C'H%?
-Recruit@6|&R&f'-&r%=&U#m%j']|111|,(K'%#L&*'.,%d%h'%&5&*
-Change@6|#s%1'7(8#Y&O&{&]#a|111
-Alter@6|(R%9'h'Q's&I'.'9%1#j|111|%C&9#4'K(u,,%K#v(m'Q'S
-Amend@6|'U%z(G(U(H#F%A%U'i&q|111|#M#^(Q(p'<,#S(2&@#r(X,#p&y(.(k'i
-Shift@6|%>'X&^'L#s&k&G(B'v%4|111|(r#)%+()';,%q%(#2'D'W,
-Modify@6|&H&t()'i%s'%#{#U(N'(|111|#T%m%L#](/,%h'R&o(;&-,#p%t%v%;(O
-Adjust@6|'*''&f#8&]%j&U(.|111|'@'U#m#b'o,,
-Adapt@6|'e#%&F(M%Y'o#m'q&]|111|(G#j%4%8,%a%7'@'<%S,
-Revise@6|(9&1&2'e'='-%0%i(%%v|111|%r'+(_&7#U,#l%](8&]&(,(m(U&x%]#A
-Evolve into@6|#_''(2%X'*#J']#m#a|111|,,'.#w(Z&P(A
-Transform into@6|&4&K%J#J&p(.%F&Q(a|111
-Revolutionize@6|(7%D')&p#B&{#e%^&*(a|111|&F'S(=(T#@,'s'))#'i&<,&F)&#@(L#Y
-Reform@6|%U%-%4'z%l%x'}(.&]|111
-Turn into@6|#Z'd%f'K'J#6&t#@#&(I|111
-Change into@6|'>(*(?'X'/(%%c(Q&>%D|111
-Convert into / to@6|%h#6'J&s%i(V%J##%F|111|#d%8%4,#Q%(&X(M'D,
-Date back to@6|(6%r(K'&#9#&%h#A%b&Q|111
-Go back to@6|(G#9'&('#L&K&A%D(7'8|101
-Be traced back to@6|&z'Z#h's#n'y'X'>(@%2|111
-Can be found (in)@6|&[(M&^%x&'#[&p&Q&*|111
-Can be seen (in)@6|'Y(^#>(4#u%Q&_(]%8#O|111
-Fade@6|%r%k'p%b%D%'&^#8&U|111|(9#k(l(i&Y,,
-Fade away@6|#V(_%<&j#&#@&l(T&^#[|111
-Vanish@6|'k'>%1&X'.&6#e|111|%?'D'W(5,,%e%X&_#K'*
-Disappear@6|'5&0&h%a&#&3%u#z#u#X|111
-Die out@6|%8'i#*#9'x%t&[%S's(?|111
-Become extinct@6|#%(Q'G%L(N&y%n#a|111
-Go extinct@6|(A'_%;'F&e#v(J&h&g(L|110
-Terminate@6|(U&2&1'=(W%w'i%m(R%&|111
-Demolish@6|&q(2#Y%=&6#8#e&U(a|111|,#6&_&9'K#T,'n(p'V(w#k
-Annihilate@6|'Z'((7'8&6%F&U#g(a|111
-Destroy@6|#/#.&N'>#@'h(((''O#q|111
-Eradicate@6|&N#@'i#S'((<&X#E&<'N|111|%w%T%n(=#=,'5#8#r)%&p,%w(z(h&+(=
-Wipe out@6|'k'('Z%f(['J(P&Q'S|111
-End@6|#2&1&2&n%{%X&E'n'}'*|111
-Finish@6|&s'h'X%b#s%D#8&U&Q|111|###K&J'*&_,,
-Postpone@6|&+(S%z(U#.(E&&&/#/#)|111|,,(?#q#x'u&d
-Put off@6|(6#y#-%k'I#A'G%i#s&^|111
-Delay@6|'((%%Y(B(M&8%x'o#c(.|111
-Retard@6|'Z'K%v&T%J&X']#m'q|111|%_%a'S%*#-,,&M#5#('w'/
-Hold up@6|#/#.#F%m(N%i&b%J%4';|111
-Procrastinate@6|&&'X(((N&b#[%n(P#e|111|#0%(#2'W,,&u'C(-%U%{
-Interrupt@6|%<%9&N(?(c'R(;%w'X'm|111|)*&;(1#p)(,,'Y(c#Z(U(C
-Interfere@6|%H&n(V'6#B&p(d'q'S|111
-Intervene@6|&/%l&'&D&r(d%n%^#a|111|,,%/(0&Q
-Step in@6|%H%E&u%i&^&n%j&]#a|111
-Release@7|'''*&r(X&v#m'6(a&]|111|''(H(y(@&S,,'F%_%u(n'^
-Emit@7|(4%T#u%W'p&H%Q#G#3%h|111|,(J(f'F&F%-,
-Send out / off@7|(1#N'a&m#H#]'b#*'U(C|111
-Leak@7|&l%R%&#_%g#S&y#8#m|111|%^&s#;#Q#0,%^#V#;#0%?,
-Fire@7|%>(c#q%Y#''<(M&8%D%@|111
-Sack@7|%_#I%Q%7'Y#f(G#A&j%3|111|%^#%&s#;'D,%p'g('&D'@,
-Dismiss@7|(_%S&<(9%](G&q&J%A(;|111
-Expel@7|'j%q&z%7'A%g%x&6#e|111
-Lay sb off@7|'U%A%&%y%z#A&K(+(O(U|111
-Make sb redundant@7|#9'u%3#f&s'''=%%%i'Y|111
-Suspend@7|'0'4&7(-%U'1#<%B(9&z|111|#S(2&@%Z%b,&7#F&t('(s,
-Freeze@7|#M&l%m%Y(9(C(+(;%^%J|111|&o%f#_#w(x,,
-Alienate@7|&<'A&J#M(O%X&p%1#Y%=|111
-Isolate@7|%_#F#;#s%^'6#m#g&*|111|%5(b%%'l't,%<'A#c%+%7,#('s'x'I'O
-Estrange@7|(-%7%G'T#-&j%k(W#n%i|111
-Exclude@7|(+%^&y'h'z'}%j'q#a|111
-Omit@7|&g(K(=(I#*(G(Z%%'f'i|111
-Leave out@7|'s'e%('w'n(N(X%j&Q|111
-Include@7|(^(]#z&d%Q%W'c(Z'%#3|111
-Comprise@7|#m%r%A%F(G'h#e&U(d|111|,,%^(M&X%((5
-Encompass@7|(*'('N(7%f&t&p'S&=|111
-Incorporate@7|'-%p%g&r(X(.%j(a&]|111|,(3&X(M'D(5,#R(P#Y#>(T
-Consist of@7|'H%R'U%v#F#6#h%J'P'/|111
-Be made up of@7|%v'v%J'P(F&{&Q(a#a|111
-Contain@7|'%#;&;%.%3(+'(&X%J#'|111
-Be composed of@7|'H&A(+(Y(%%J&p'P%1#h|111
-Obey@7|&C(&%K%U(-&M&L%G'1#<|111|&8%G#[(w'1,&R%f(o(A'r,'v&)'3(V((
-Conform to@7|&<&D'o(O#S&p()#_&4(M|111
-Abide by@7|'W'1%N&<'f#)&q#<&D(H|111
-Comply with@7|'U%U'3%v&D&A%A%X(+#_|111|(q#n#<(B'm,#T%m&V&2&Q,'U(p'+&0#M
-Stick to@7|%N#P'e(9#j%0'n%^&E&'|111
-Adhere to@7|#]%v(('M(R'R%.&N%9'N|111|(q#n&6'r%s,#?(s)*(N'2,
-Refer to@7|&)#-'p'/#7([#8')(d|111
-Mean@7|(/#i%u&3'Y%k#3&V'I&-|111
-Signify@7|&l(H&-(7%n#e&Q&]#a|111|&<%}&w,&X(M%?%('D,
-Stand for@7|%w(<(H'v';'P&='>#e|111
-Symbolize@7|(5&u#2#.#/'G(3#Z'<'N|111|%F'M#-'^#E,%F'M#@#/(a,
-Embody@7|&p'y'}&=|111
-Look at@7|'G'I'N'o(Q%^')'7(8#Z|111
-Stare at@7|&9'N(T#s&E#B(##e'S|111|&N(9'y%1#*,%Q#5(<'s(8,#a&K(J&g'?
-Gaze at@7|'E%[&a#<'B%<%W&l#O%o|111|%l'-'j%='(,#)&Y&m%S(_,
-Glance at@7|&;#O#3&(%O#T#u(/#<%k|111|(u&Z#]&Q#f,&='q#H&/#<,)('n#z';'V
-Glimpse at@7|(5#M&s(3&p%^#e'S'q|111|&7#M(F'l&0,#G()(W%Y#F,#%%q#0'W%T
-Separate@7|%^&=&I'}%j(#&Q'q(a|111
-Break apart / up@7|'[#V#=#D%<'p&H&X'&&j|111
-Diverge@7|&['o#j%i&^#8&U&Q(a|111|'F&g'S%x(=,,
-Deviate@7|&<'o%9'L(;'w's(2&>#_|111|(.&t%3%v&1,(#&t(7%+%y,#b(.%v&'#^
-Differ@7|%W(G#;(+&p#4'V&k%4%^|111
-Set apart@7|#R%o#}&H&<'J%Z#A&j%8|111
-Split (up)@7|(_'W'1'3%m'''#'*%G&D|111
-Break up@7|%N#o%k(W%l'.%^&'&}&r|111
-Divorce@7|%N(5(E&u&p'.%^'8&'(7|111
-Fight@7|'1%q#o&p%''<'V'v']|111
-Combat@7|&D(+%s&N#?'^(b'9#J%?|111|#R%n(/&i(n,,&i(f#R%u#g
-Battle@7|%U%W#f'*#F'V(V#n']|111
-Clash@7|'c&<&D&A%Z%8(Y(+%X#.|111
-Struggle@7|#t&a%v&A'*#'%^'n&'#?|111
-Classify@8|&X'/'6#E'7'o&r(8'9#e|111
-Determine@8|&X%L%b#5(.']%^%n&]|111
-Specify@8|&Q'.&p&>(#&=%n#a%1%b|111
-Define@8|(3'N'v%1')#d&=#e&*|111|#e(c#l&u#X,,&v'3%k((
-Label@8|#T(T#S(V#6%Z(R'J'('/|111|'j''(H&='(,#{(?#j&I%6,'{(H%c
-Pin down@8|&(#''.%L'S(b#[%n#e|111|,,'7&#%.#d(4
-Detect@8|(C%p%Y'K#[#m(X%n&]|111|,,(4#d#N(G%8
-Spot@8|%V%o'c%'#.#&#r(3#/&^|111|&E&]%I&O&@,#)%5&D%G'1,
-Locate@8|#5&t'P'(&'(8'S(a&*|111
-Diagnose@8|#%(Q(<'(&F&b(3#E'7''|111|#u#'#X&e'c,,
-Find@8|'G'=#L&x%9#8&I&U&Q|111
-Identify@8|''%{(X&v']#g|111|%p#c(.%;(l,,
-Realize@8|(V#?&4(<'n&}%{(b(@(X|111|,'s%&'I&w%r,
-Notice@8|'Q#'&i'v'^'9&O(#'X|111
-Describe@8|'+%o&#&3&H%Q'%(5'Y(c|111
-Depict@8|#G&V(T#3&j'.%F'7#['S|111|,,%d'R%0#w'Z
-Portray@8|%L'}#d&o&p%^#g'q&*|111
-Picture@8|(A#G#W&3#3&t(3'/'7'.|111|%q#0#2(M%T,'+(1%%#m't,
-Characterize@8|'c'G'6#6'V(V';'}&p|111
-Help@8|#?#%%3%(&x%c&i&o(N%?|111
-Aid@8|&X&n#?(U&A&k')&2&1(b|111|#P(B'q&6'm,(s#=(T&A(z,
-Assist@8|%A'c()%]#I'u%E&R(;%(|111|(Q(6(r&z%t,#3&h(^(Z&%,&z(Q'o&m#b
-Support@8|&a#l%A#)(c'G([%2%F#p|111
-Back (up)@8|#?&5%0(%&G%Y'O#U&A(+|111
-Cooperate@8|()%U%>%Z'A'u'6%i&D&T|111|&U(9%>(N'o,'G&x'5&p#l,
-Contribute to@8|#4(V'K(<&N'Q'6'>%F&D|111
-Accept@8|('()'u#?&-'m'6#b%X&R|111
-Acknowledge@8|&''}'e&6%j&](+#c')'h|111
-Agree@8|#j#;%g'y&2(@'O&1%D'z|011
-Come to terms with@8|&u&9&V(T'p#-%h'<(V'I|111
-Consent@8|%]%>%y'u()%U#f%3%z#?|111
-Admit@8|'5#w#0&V'<%3&-#/#?&5|111|#7&_#+(v'K,,
-Concur@8|%S&n'f#k()#b(Z(>#?#]|111
-Approve of@8|'O&A&I&1&'&r&2(8(%%0|111
-Confirm@8|%]#9%m%y%z()#?(>&q%'|111|'G'&&4%U#A,%Y&j&t(r&U,
-Verify@8|%t'R%3%s(Y(R'i&T#S'm|111|(0(Q%t%v(k,#h#6&V%N(/,(<#5)#')#J
-Validate@8|'s'y'R%t#p'](;&O#k'a|111|&B&x&u&4%{,'V)*#C#b(),&_#6(u%m#T
-Justify@8|()%'#?'P&5'y#U&A&G'6|111
-Rationalize@8|#?'w(O&A'v(U(@#J%?&r|111|,#.#?(O#c(N,#9#=(T(P&+
-Ratify@8|%A%N&X(H&/#)&q&R%z%y|111|#1%P&@#x%],(S#D%p#?'<,(S(W'@%;%p
-Certify@8|%S&(%t&J#/&<(*#.(;%D|111|(<'x'w')(S,%K&@#r&b(-,#H(q'm&=(@
-Endorse@8|&@&?%e'?'a'3%m'1%A%]|111
-Affect@8|(V'6&E'}'9(##g&*'q|111|,&J#4&Z'9(u,(d#m#F)'#U
-Impress@8|'+&.&H(5#r'i(3'N%F&>|111|(i(w'i&^&8,%X'd'K'9&V,']&a'j'''4
-Appeal to@8|'.'N%='8&=&p&6#g&*|111|,,'2(0&Q
-Influence@8|%F&^(7'o'X&{&U#a&*|111
-Manipulate@8|#?%Z&K%@&8&A'y%4&1&2|111
-Astonish@8|%8%1&K'S#8&=&U##&*|111|#*%3%S(k&N,&a%=''&H'q,#I&R%0'R(Z
-Amaze@8|(?&>%(&K%F&='o#[&6(#|111|#*'g'l)(%%,,'v(+&)%O(I
-Continue@8|#4#>#S()&n(V(R#?'&%3|111
-Keep on@8|#U'n&}&x#X&1&2&A'S(X|111
-Go on@8|('(Z%W'o%D(P#B#e&Q|111
-Carry on@8|(O&^%='S#[(P&v#m&U|111
-Proceed@8|(%&5#'(B&G&k%g%4&''n|111
-Like@8|#l#X#&(?#b#;'Q'&'R((|111
-Appreciate@8|&J#h'>'}(@&o#B%^&*|111|#7'p#['d&2,,'s'I&<%r')
-Admire@8|(3%8(<%2'o'h&=#B&*(a|111|#7&9&}'p&F,#)&Y&z&t(i,
-Respect@8|%A(G%q()#>((%S#r%8(Z|111
-Look up to@8|&V(=&9'T&#(-&B&u(Y&n|111
-Plan@9|#s(@&'(b&{##'S&]#a|111
-Schedule@9|'u#>#A(H'b(W(Z#s(S%L|111
-Arrange@9|'2&+'j&P&L%B#H&m'b'A|111
-Organize@9|#R'b#Q&w#2(5'#%<%4&u|111
-Hold@9|&P&+'#&[&&&8#s(C%4(H|111
-Foresee@9|#M('&n%s##'X#g'S']#a|111
-Forecast@9|'W%-#M%H&T&k#B&]#a|111|'+(s(r#c'l,'7%.(4#d#j,
-Project@9|(@#s'O%g'o(F&{'S#a|111
-Predict@9|&s%.'G%s'X(+']###g&]|111|(.%t&j#.&','c&]#v%P)%,%;(#%t#G&7
-Guess@9|%L'Q&i%9&J'O&o'.#Y&K|111|%Y&D#D(w(i,%e%X'a'p&_,
-Foretell@9|&n(b#g&{##']'X'S#a|111|'y%S&1';(1,#K'_#h%X'a,&[&K%i'?#/
-Anticipate@9|(@%.(Q%Y&{#m%^&]#a|111|#L(o&&#_&h,(4#d#N%8&C,
-Estimate@9|#t'f#9'&&s%-'M#A%9(Q|111|#o(>#M'n(7,#C(Y#J%&,
-Envisage@9|'*(V'6#m&*|111
-Claim@9|#2%p(O%X'O'v%l';#'%=|111
-Allege@9|#1%q'b#=#>%<#s%>%-%7|111
-Maintain (that)@9|((%1&F&>#B%2([#d#@'q|111|,&Z%L(&#[%N,
-Put forward@9|%S(9'e%'#8(>(@&q#K(;|111
-Speculate@9|||#p(r(0%v(d,,
-Hypothesize@9|(7'>'d#d&{#B%^#g'S&*|111|'s(Y%}%&#J,,%P%U%{(c'Q
-Rumour@9|%6&P#X#W'l%<#H&&'T&%|111
-Gossip@9|&7(2&P#=%.'>#C%=&%'w|111|'b(H'j'h&H,,
-Promise@9|%u#i%L(N&;#r%p&1&2%n|111
-Pledge@9|'V&'#?'h(.'q&Q&]#a|111|#Q(3%j%((5,,(3#V%j%2(5
-Spread (out)@9|%N#V'[#P&d#u#3&S(>(N|111
-Extend@9|&P%&%R#H'U&8#;%%(C(R|111
-Prevail@9|'v'P&N'N#Z&>#p'k'}'9|111
-Expand@9|&8#{%4#]&l'Z#h&4#r&T|111|(Q't'<'2%4,,%C'*#+&J&q
-Break@9|#-%w#j(9';%l&K'v%@&=|111
-Tear apart@9|%K&P%E%7&S%-'J%A(W(T|111|,%H&k%b#r'},%E'1%7%5#*
-Dismantle@9|#C&q'M#Y(a&r(d#e&*|111|%g#'#u#q#8,%G#p(.%p'1,
-Fragment@9|#8&l(T#m#e&U##&*'S|111
-Disintegrate@9|&8'&#_'d#[#m##'S&*|111
-Divide@9|#p%x#n'}(a(P(d&Q'q|101|#('s)#(S&w,,
-Split@9|'1'#%m#F(_%G#8%&''&5|111
-Unite@9|#o#F%W'V#n'*&U%F##|111|(W(1({%4(*,#%%q(3&X&G,'8%/(0&Q
-Merge@9|%4'c&^#/#.&U&'&Q#a|111
-Tie@9|(A#C%5#V&P&B#0'A#u#*|111
-Combine@9|%t(Z(@'m&4'O%D'^(7'o|111|(3#0&X%j(M,'('j&S'r(y,&s%^#0&X%T
-Bring together@9|#8#n(V&}'k#@(a&*'S|111
-Match@9|%%%L'K#5&i&O#h(d'q|111
-Worsen@9|#s%''G(3'N%l&G&b(Q'.|111|'8%/(0&Q,%v#k#z(N'@,
-Get / make worse@9|(Q')'^#c%^#e&Q(##a|111
-Deteriorate@9|&y(F#m##|111
-Decay@9|#N#Q&W%I#R#H&m'[#D#;|111
-Decline@9|'w&k(F&y'h']&p%^'q|111
-Aggravate@9|&@&?'7'I'L(R&F'R&>(3|111|%S&t%v'X(j,#S#1'Y'c%6,'-'>#H'J(B
-Remove@9|&8&6'I'.(8#f(a(2%{#q|111|&O#y%b&(%U,#<(H&=&6&/,
-Eliminate@9|#K#;&-&;%c(@%.&b';#S|111
-Abolish@9|%a&a&B#2#F#A(5#6(W&X|111|&[&K#B(]'^,,&D(Q&7(F%r
-Do away with@9|%m#<(W%Z&6&r(#(d&U|111
-Get rid of@9|&t'L#Y'd#n'k(d&Q'S|111
-Dispose (of)@9|&((N#2#K%Z%'#q(>#%%(|111|%5'U(>'n#b,,(>(d)((Q(h
-Miss@10|#o%H(?'G&v%X'd(7&1%2|111
-Yearn for@10|(G#}'A&u%A&/'N'y(F&E|111|#s&g#-%a#Y,#K#7'*(v#+,'e#a#s%'&g
-Long for@10|&z'T&j#-(T&t&}#e'S|111
-Mix@10|#h%J(F'6'd'q%F'>'S|111|&s#%(3#2#0,,(3#2#0'W%j
-Blend@10|%S(Z'%&q'A'L#Y'd#n'k|111|&a'('''j&=,%1%>(9(='2,&s#%(3%2#2
-Stir@10|%;#N&h%d&W#+&L#z#i#0|111|%E'g#D%a#*,%Q#5'w'/'s,
-Confuse@10|&o&n(c(5&H'.'N#d'q(7|111|,(B&H%R#P(@,'_%X'a&_'d
-Entangle@10|%-#n&2&1(T%x&}(V(d%^|111|'b'4'r%R'(,(K%0'Z(x'.,#5'I's(Y%&
-Wrap@10|'s%1&O%4'8&=(##e&Q|111|&c&q(G([)%,%Q#5'w(8'O,
-Engulf@10|&_&t(T'J'k&='>&*'S|111|(w'<#G%S'o,,%7%E%G(w'1
-Surround@10|#l'/&v%f'd'k#a#e%F'S|111|,%2#0&X'W(5,#)'i#G%4'1
-Overwhelm@10|(c(P'8'9#a'>#d#g'S|111
-Overcome@10|%f((&}(<'d&>&p#@#a#B|111
-Get over@10|&#&0&d'p(4#=#G#w'I&Y|111
-Defeat@10|%5(O%Q#q(<&5#d'z%2'9|111
-Eliminate@10|(O'Z%j'v#a%n&Q&]&*|111
-Overpower@10|#+'W#=#U&S#F'##I#G#f|111|&'&U(l#m)',(j'o%>&8(N,
-Subdue@10|'t'+&Y&#&3#w%a%o#W&)|111|']%B&a%=(%,%e#h&9#7&},(W(7#c#*&j
-Suppress@10|%U&{'8&O#p'9';(B%@'}|111|'Y%K(X#A%b,'Y&x'&%K(R,
-Conquer@10|&f(W%}&v#m&U|111
-March@10|#}%M'A'V'k##&6'X'>|111
-Advance@10|(b(<'V%c#@'>'*'z(@|111
-Proceed@10|&5&G(%%4(B#'%g&k'n(8|111
-Stay@10|'_%;%[&c#T(K&B&m#V#0|111
-Remain@10|(4#O#P(b&;'I#l(('&'K|111
-Maintain@10|%j&o';'9#d(d%^#c&Q|111|,,#V#;(3(5
-Sustain@10|&v(F(V&o#a|111|,#;#V(3(M%j,
-Keep@10|&Y&S#M#o#j%N'e&u'/%2|111
-Hold@10|%5#l(I%B#P'G#3&s((&&|111
-Stand still@10|&##%&t&>#s'N'7#[#@'S|111
-Participate in@10|'c(O%p(M%J%>(b%A'u%Z|111
-Get involved in / with@10|&Z(5%<#o%q&/(E&-#}&(|111
-Be engaged in@10|'b%J&{&v%0'm(;'/#7&N|111
-Take part in@10|'m%Z'L(P%0'w&K%s&>%1|111
-Go in for@10|%P#Q%&%O'c'r%J(M(O%p|111
-Attend@10|'2&+'j%&(S(H(_&[&L%B|111|,'e%)#a(J%',#S#1%I&B#l
-Join@10|(0(J'E%6(=&7'4#^'j'C|111
-Reveal@10|&)(_(5'B&q#&%}%8&{'m|111|&E&O'=&e&f,#k#p&z%7%5,#+&9#6(u&V
-Unravel@10|(5&H#E%o'N%2&s&>'R%5|111|'g(W&D(=(D,,
-Disclose@10|#S&5#'#?(b%0()#E%s&K|111
-Unveil@10|&f'-%=%j']#m&U&](a|111|%g#u&l%Z(?,,'J'h(H'4'm
-Unearth@10|%p&v(.%=''%}'6%{(a|111
-Uncover@10|&t%h&6'h%^##(##e&U|111|#{#u'c%6'C,'+(9#k%S'i,%P'c'Q'C#u
-Unmask@10|(('v'.%{%L(7&=#e&*|111
-Conceal@10|&('R(('<%1&>'v&G%{&n|111
-Hide@10|&Y&a#0#w%q%(#M%k&V&j|111
-Disguise@10|#=(3&(&}&o&=&6#e&*|111|#%#Q&s%(#2,'a%X&}#4#+,#(#5'w'O's
-Mask@10|#w#G&V'Y'%#U#X'I&t#k|111|%3&N'y(s'V,,&L(q#n%=(H
-Cover@10|&d#t#-'<&;'l'&&&%c%y|111|,,'+'<()%7&t
-Infer from@10|'H'?'l(4%Q%('Y%%#6'%|111
-Conclude from@10|%c#Y%0&y#g'8'n'^(Y%'|111
-Deduce from@10|%q#P(5&;'e%w#K&{'I&u|111
-Collect@11|'L%E%q(Z'%'m#k'x&q%8|111
-Build up@11|%W'V#h#7%3#m#4#U#n'>|111|'*&q#4&}'d,&B%{(m#j'G,
-Accumulate@11|'J#5#n'P(C(F#r&J']#Z|111|(a%*(L'?#g,&P&-'.(x'E,'q(q(H&S(y
-Store@11|'=#I%Q#_%.&-#]#{%%'K|111|%D'e#a'F(J,&s#0(M%j(5,%F'F(e&3#-
-Assemble@11|%6'x%E'&%R&m%8(Z%S#k|111|&;(S%;&7#M,'7%8%4,(.'t%t)*(l
-Gather@11|#H'@#&#4#h'd#e'S&*|111
-Come together@11|&f'-#m%=&v&U'6%j&]|111
-Devote sb/sth to@11|&z%9&{%h%F'h&v#a&Q|111
-Dedicate sb/sth to@11|#w&t#r'7'd%L&p'S&*|111
-Commit sb/sth to@11|'w#j'n#J&D')&v#c%j&]|111|#Q%(#2'W%j,%q%(#2'D'W,
-Allocate@11|'=#L'u'h#8&U%j&Q#a|111|&>(g&?'6'E,&>(g&?'6'E,#Q(3#0#2%(
-Force@11|'5#V'b#<#>%_%<%r&q&P|111
-Urge@11|(H&R(W#s#q&D(U'n%n(@|111|,&A%i%n#@#9,#('w'/'I's
-Compel@11|(Y%4(B%p&^%x&2&1'z&{|111
-Mandate@11|%v'L%Y(M&8%4%?%j&]|111|(<'w'/#J'),&[&i(z(}%u,
-Oblige@11|%^(%%i&U#a(.(M&b&{&2|111|'z&?(V,,
-Dictate@11|%@#j#r(*'=%A'Q'R&<&i|111
-Command@11|(Y&k(O&2&1%x%4([(b'z|111
-Impose@11|']%4&2&1(+(d&p%F##%^|111
-Deceive@11|&^(2(O&K#s%l(7#d(8'n|111
-Trick@11|%r#>'@%7#I%i%D&}&Q|111|,,%G%a%5%1%3
-Mislead@11|#1&.(_'B&L&[%q#I%]%r|111
-Betray@11|&P']&^&k&'&}&1&2&p%F|111
-Cheat (on)@11|%_(Q'u#L#i%3&O&o%r'Y|111|#S%H%]#y%U,%C%e%X'a&},#3#_%h'Z(;
-Accuse sb of@11|&q%Z&^&r%g'*&1&2#?'^|111
-Charge sb with@11|(R#5#&%0#.#E&x%(#/%c|111
-Blame sb for@11|%u&d'R(((['s&>%1%s#'|111
-Convict (of)@11|#='x'%&(#h'.&<(<'v(3|111|,,(b)'';(w(W
-Sue sb for@11|#*'U#2#_#5%]'x%m#F'=|111
-Prosecute@11|#a&Q&]%?&r&p&y(.'O(b|111|&H(%#<(B%R,,
-Escape@11|'l'<'I%z%y'm']&>&(%k|111
-Flee@11|#P%7(T&}'k'6(d###a|111
-Run away (from)@11|#l&t'G&}'8&E#Z'}#c%^|111
-Get away with@11|&t#h%3'7%x'>'d%L#['k|111
-Adopt@11|%@'*%=%{(.%j#g(a&]|111|#q%U%K#r(U,,%]&p&u'&&B
-Accept@11|('&4'u%@&-#b(F&R'm(%|111
-Embrace@11|%p&r(.%j|111
-Welcome@11|%@(F'='R'w'O(;']%v(>|111|%#&L&a#n&=,#?(S(.'2#F,&R'##W#_(Z
-Evacuate@11|%6'C'4%I'H#R#N&m'[%R|111
-Withdraw from@11|'.(7'9#d&v'6'q#g(a|111
-Retreat@11|#m&k&y(b'6##%^'q#a|111|(0(d%3%%%+,,
-Quit@11|(R'@#I'M&J#q(E(N#s&8|111|(t&J#7(v&F,,&K#a#B%_'S
-Leave@11|&[&P#;'A(Y#m&^&'&U|111
-Abandon@11|#)#P'e&E#8##%^(a#a|111
-Desert@11|'j(&#)#*(-&B&P&9%7&/|111|,'<#)%S%G%1,%a'i('(=%4
-Prepare for@11|%V&w#y(R#_(E#k%H(9%N|111|%H'Y&@&d&c,'+&1(O(s#C,
-Train@11|&R&f&r'-%{(.(a%j&U|111|%I%H(2#Z%6,,(2%I%H#Z#e
-Practise@11|#_&4's(G&<'7&J%0'd%(|111|,%T(a#9#g#@,(Q&Y(w#?&8
-Rehearse@11|%*%6%K&z'%&C%O&4%u%<|111|%g#'%H'Q(m,%e#h%X(n'p,&N%E%%&m#G
-Get ready@11|#x&u&w&L#W&M%z&S#r%y|111
-Coincide@12|'c%w'n#L(X%.%s%9'O'Q|111|'+(1%y()&t,,
-Overlap@12|'=#O'B%c&k#6(?#%&X%.|111
-Run into@12|#X'd&}'k#@#e(d'S&*|111
-Bump into@12|'0&+&c(1#T'H(C(K#i%I|011|,%v(F(r#)&7,%E'g%v(i(s
-Come across@12|&t'd%=#8#e&Q&*'S(a|111
-Encounter@12|%f'N(<'G%c&>&b#@(8%n|111
-Walk@12|'u%9##&p&6#e&Q'S&*|111|,'+#)%5%>'g,&s%q#;%T&G
-Get around@12|'G#@'k(8(b#d%^'S#a&*|111
-Travel@12|%M'A'V#n'k&6&*'S#a|111
-Wander@12|%M#}'>##'X&*'S|111|#V#0'W%?(5,,&s#%#Q%2#0
-Roam@12|(/#z%a&u(I&_%_&d(G%B|111|%l'b'>'j%=,,%#'-'>&H'q
-Assure@12|%U%H&k%z%y&-%v(O'u&4|110|,#^#b'U(D#F,
-Ensure@12|#o%W&x'&%M'K#9#h#s(M|111|'/#C#k%&(Y,&i(e(T#/&A,'/#k#C(Y%&
-Warrant@12|&k'n&G(B##&I(F&y(@(b|111
-Guarantee@12|&u&J%w'v(7#g'9'z&=#d|111|'G#N&4(m&u,#V&X#2%j%?,(L(P&+&A#9
-Shorten@12|#}%f'J'K&x&n%L&{'S|111
-Cut@12|(D(6&9#t%u(-&f'-&d'l|111
-Reduce@12|'?#D#M%m&-(X%'#%%}%.|111|&P(x(A#L(^,'x&w&<'/(S,#-&i%-(e%u
-Abbreviate@12|(K'3%C(=(G'f'p(N(B#[|111|(X'&&d%6#q,,(>#M#?%r&D
-Produce@12|#%'n#{'%%p'''o'^(a|111|(E'S#-%w(a,%{&p#Z&B#8,%w(E%u(P&i
-Manufacture@12|&g&c&C%d'3#N#C'@'1'?|111|#L&R(x&h'J,%h#L&R(x&&,'F(E(a&3%i
-Generate@12|%J'P%@#E'y%g&y'o#?&I|111|(E#f%x#=#9,(/(E(P#>%x,%u#9#g#R(/
-Yield@12|&-(((N%9#@&o(P#B&*|111|,,%_'F&g%-(e
-Tend to do@12|#j(#%D#z'X#O#5(7&E%j|111
-Incline to do@12|%w'n&J&('Q(?(2's&4%2|111|)&(a#>&.%n,)&&.(a%n#>,%q%2'D%('W
-Be apt to do sth@12|&0#y&3&#%u&u(5#O(4#P|111
-Invent@12|#1%)%+'4(/%V&w%C(c&M|111|%P&O&k%H(X,'c(G(X%P&e,'1(1'n%t(l
-Devise@12|(X%g#g&r&v(.&U&](a|111
-Develop@12|'-'*&r''&v'6']%j&]|111|,#/%*(e#@(h,&{((%k
-Formulate@12|%w%g'^')&I&=#d(.&]|111|(U&x'G%{'f,#N([%z&x(-,
-Create@12|(X#g#m%j&]|111|,#d%8#j%4,'.&-'Z%h(Z
-Fabricate@12|#K%Z(X'e'n#%'x'%(2%c|111|'F(f%w(h)&,&O%6&('&#Z,#.'V#c&t%v
-Make up@12|'+&##W(c&d%5#P&3(5#3|111
-Form@12|#.#/##%}'z%F&U'q#a|111
-Suffer from@12|&-%'%c'L(V#@&8'^%L'k|111
-Suppress@12|%U%@'9&{'8#p';'}(B&O|111|'Y(R'C(X&f,'Y'u&p&(%8,
-Oppress@12|(''N#s#@'k'}&o(P#B&p|111
-Torture@12|'x#q%G(Z(*#2&q(?('%0|111|#I&*&P%0(A,,&P%0(A&-(Z
-Maltreat@12|#n#[&V&v#G'l'{(P#g(3|111|%A'#(^'E&-,%A'%#I#_&&,%Z#'%K&l'Y
-Make up@13|%R&j%W(B''(V#8#m(d|111
-Account for@13|&A&8&i&y%x(F'n(P(X(+|111
-Pose@13|&I#2('(['O&x(3%9(Q%X|111
-Constitute@13|(>%'%s#A(U%X&<&k()&2|111
-Form@13|#/#.%}'z%F'q##&U#a|111
-Be marked by@13|(M(X(b(P&y(F#m'q&]|111
-Be characterized by@13|'R&z&>%9'X(##B#e&Q|111
-Feature@13|%r'4'{%R#Y%G%0%L'k(2|111
-Sort out@13|#''I(R(3&F'7'N#L'd&>|111
-Figure out@13|&;(N%i%D&6%j&Q&]&*|111
-Work out@13|'@%&%](>#'#E'<%M&I'M|111
-Take care of@13|#'%c&I%f'I&>'d(3'G#L|111
-Settle@13|&R(W#8'6'](.&U#g|111
-Come up with@13|''%=(X&r(.(a%j&]&U|111
-Praise@13|%Q('%4'8&6#g'q(a&*|111|&F#7#[&V'K,'0'P'{'B'q,
-Acclaim@13|%C%p%=#8(a&U|111|%p(p%a(D&',%g%Z(?#v)%,
-Applaud@13|%S&l(;#7(U#8#e#m##|111|%#'-(q#n%=,%;#p&z'l%y,
-Compliment@13|(^(](G%]'f#<%5%t(Z%r|111|&Z#f%m,&;%;)*#F#b,
-Credit@13|'n##&A%^%j(a(X%?(.(+|111
-Acknowledge@13|'e&'')'}'h(+&6#c%j&]|111
-Hail@13|'r%O%P'b'R(4#6#='#%<|111|%g#''L#q#{,#1&@&O#4(8,#'(X'}%6#4
-Investigate@13|#'#.#/&>&A%s&2&1%n(b|111|%K&f'&&C(C,'x#J#k%r#C,'f#A&p&C'&
-Inspect@13|&8&w'Y&S%W#P&&#q(B%i|111|,(p)(#m(k'A,'>(q'r(y%s
-Examine@13|||'Q#l&u&x&f,&0%t(d('(1,
-Scrutinize@13|(W#s##&'&{&U%n%F#a|111
-Look into@13|&N'X%s(F(8&6%n(P&*|111
-Require@13|()#p%?'}'z(P%j#g#a|111
-Necessitate@13|%Y(X(+#c(.%^%j&]#a|111
-Entail@13|('#]'o&o#d(P&p#e#g|111
-Involve@13|&}%9%L'o&='h'}'>#B&*|111
-Bring forward@13|'#(E#'&I(C&A&D%Y%4'/|111
-Bring up@13|&n%4%D#p'h%^'q&]#a|111
-Voice@13|&I&b&k(X(+(@#c&]#a|111
-Raise@13|%(%l(2#p%g'n%4%9#s%L|111
-Put sth on the agenda@13|%>&/%.&T%Y#S%l&X&k%4|111
-Predate@13|#2%X(['n'q(#(d#g'}%^|111
-Precede@13|%b'-%1%x#g(##e'X&*|111|&U'y#c#G'o,,%f#3%J#W(x
-Pave the way for@13|%=%{%}'6&v(a#m|111
-Come before@13|&4%D'8(7'9(8(P&o&p&6|111
-Succeed@13|%k#r%=&}#8(d&U&Q%^'q|111
-Follow@13|'='R#9'u#h#&(>&s#L%0|111
-Do@13|#b'O(<'m's%s#U#h&4%l|111
-Conduct@13|'='R#E#'%Z(Z'w%t%W%0|111|(C(U'C(r%K,&4&d&(&W'f,%_'F&A%w(}
-Carry out@13|#'&I'O&1&2'z'h&y(@#d|111
-Perform@13|'1%H%&(R&I#;'M#f#9#7|111
-Execute@13|&G&I%G'=&E#d'm#j(B&w|111|(?%6%8%]#e,#N#e&(#l&I,(?#A(8%]&u
-Commit@13|&a&C'r(E&w(-'b(S'c'R|111|'u'@(C%K%p,#@#R#E#=%n,(h#@#Y(z&+
-Convey@13|(4&d(;'<'K&i#Y(B(8%L|111|#u'c'Y'Q&B,'k&)(I((,%W&?%[%f
-Transmit@13|#H'?&m'U'R%m&-%Q#''L|111|'S%P%{'Q'&,(J'S'F(f%u,&]%P'S#Z#8
-Pass on@13|'='a%Z&I%t%9%.(Z#;#4|111
-Disseminate@13|'=&I(?#q&<'(&A%1'y&N|111|'^#/#=(P#R,'^#>#@%n(z,'^#/(z#>#R
-Spread@13|#u'[%N#o#P#z&d(I'#&&|111
-Associate (with / to)@14|#Q#R#I#M#A%-%}'J&r#.|111|,#Q(3'D%('W,
-Link (with / to)@14|#T'H&&%o'r(Q#F&/&%%-|111|,#5'w%r'i)#,&s%q%T#0(M
-Relate (with / to)@14|#B'.'>'9'8'z#d(P&p#g|111
-Connect (with / to)@14|#I(C(Q'K%.#5'Z%W'/'=|111|,,'w&<'s'i)#
-Attribute (to)@14|#L%W&4%9'n&{(P(.%^|111
-Tie@14|(A#C&V#0#D#V#*&S&[&P|111
-Bond@14|#t#X%R%5'Q#L%Q#}#l%f|111|'+%;&U(k(=,,
-Refer to@14|'p#-&)')([#7'/(d#8|111
-Highlight@14|#L'e')#B(b'8'o(#&]|111|#M#c()%+&t,,
-Emphasize@14|(N%9%L#8%j&Q&]#a&*|111|'I's)#%&#C,)%#l%b'C%z,
-Stress@14|')'L'-%9%L%n%j&p|101
-Underline@14|&I&O'o'h#c(#'X#e&]#a|111|&7&m&j%+#^,,&Z#[&V%L%N
-Point out@14|#K#{#l#A%f'R#5(<&F#U|111
-Put / lay / place emphasis on@14|#'()&K&J#7#B%8#b'v'Z|111
-Attach importance to@14|(%#p&o(7#d(P&y&=&p&I|111
-Assert@14|(d%1'J(P&=&E'}'X#e%F|111
-Enforce@14|%l#2'v%w'm(%#q(*#S&K|111|(9(>(p(W(1,&@&B%{'u#m,#f%u&A(}(f
-Implement@14|&r#)&l(X(.&U%j(a&]|111|%U&p(r'U'G,#3%J#W(^&&,
-Apply (to)@14|%5'@#L%(&J')#j(*'R'm|111
-Put into practice@14|'G&F'(&*(3%9#B&='v'e|111
-Impose@14|(d%4&2&1'](+&p%F##%^|111
-Put into effect@14|%g(X(.%j#g&]|111
-Enact@14|'3(_(9'1#F(H%y(;%z%A|111
-Demand@14|%''w#L&r'O&5(2(%#B&x|111|&x(U&u(?#N,,(C&f&x&'%8
-Ask for@14|#B'n&y(.&p##%^&]#a|111
-Request@14|(Q%J&8(F&G&T(B%g'n&y|111
-Wish@14|'t(&'j%5#L%H#o(G&P'x|111
-Desire@14|'Q#j(<'k(7&=#d'6&p|111
-Aspire@14|#-%8&<%X&=#d&o&p#e|111|%g%H#'(R#{,,(4#j#N%4
-Crave@14|'w'v'P#7&k#Z(d()&O&E|111|(=#-%x&A(P,'N'e#s%''?,%w(=#-(h#9
-Attack@14|&/'V#q&'%n'>#d#c###a|111
-Raid@14|(a(K%M%B'@%a%h%S'j'f|111|&E&O&k&e#8,#D#*%E%Y(9,#D(>#*(d&z
-Assault@14|(T'4&['#(D#)&9%V&j(=|110|,'1(>(p';)(,
-Strike@14|#t&l&k'^(8&E(.##&Q|111
-Hit@14|'l'U(H#9%&'J#5'-'''(|111|%a'1%7%G%E,%g%H#q&e#',
-Illustrate@14|'P'L%2&I%L&{'h(#%^&Q|111|%{#G#X#Z&c,,'+%v%5'l()
-Exemplify@14|#Z(3'8%2(<&>'N&*'o#@|111|&;#F#p#U%v,,&g%@)&%T(E
-Cite@14|'s'L&G#B&A'8'.&2&1(X|111
-Mention@14|'7'd%c&(#&%1#5#@#e|111
-Speak of@14|%P%O(-'<&^%n&U#e#a|111
-Protect@14|'N(*'P'k#['h'6#e'S|111|(Q'2(k(N(9,,#;(3&X%j(M
-Preserve@14|%E%Z(d#Y#['}#8&Q'S|111|(T(L%*&+(/,,
-Conserve@14|'&%E#;#h#}(V#q#_#4%W|111|(T%u(L#f(P,(T&+%u#9#f,(T#f#Y#/(/
-Maintain@14|([((#B&F%2%1&>#@#d(#|111|,%L&Z%m#[(&,
-Sustain@14|&o(V(F&v#a|111|,#V#;(3&X%j,
-Keep@14|&Y&S%N#o#M&u'e'v%l#j|111
-Uphold@14|(c'8'z(7#d(+']&{(a|111|(S(Q(>(j'y,(R#x&B&C(D,
-Defend@14|(E&^(d#s&'&p%^%F##&Q|111
-Shield@14|'P%8%f'N(T&}#['k#e'S|111
-Shelter@14|%#%I#Q#R'C#T#f&&#P#>|111|%d&5&%(^'E,'+(p(Q'X#),'0'P'{%c
-Guard@14|%-%7&S%q#A%W(W%@']|111
-Safeguard@14|&<(M&T(U(d#4'y()&A'>|111|#O%R%c,%+(''o(.&0,(v#4&Q#T'd
-Magnify@14|#L(Q%f(R(<&F%2(3'7&N|111|#S#1#u'c%H,#M#U'n%y&Y,'R(x(A'Z'E
-Enlarge@14|'p%B&z%r#k'l%t'M(G%8|111|#v&q%V#{(G,(s#?%7'l&7,%C&J'*'a(n
-Broaden@14|'Q'v#j#r&J&N&>%D(7#d|111
-Widen@14|'s%c&i')#&#%&t#5'&(N|111|'V#)'o(6%Y,,'X#^%;&0#.
-Zoom@14|&3%u#y(5#3#G'I%k&;&s|111|%E(S#)(7%v,,
-Invade@14|%8(d'V%W#4&o###m&*|111
-Occupy@14|(8&k%x'P#4(F%F#m&U|111
-Annex@14|&/&X&k#.'y']&p%F'q|111|(2%Z(R(G&B,,(s&z({()'U
-Conquer@14|&f%}(W&v#m&U|111
-Seize@14|(d'y'k(+#c##%F#g(a|111
-Capture@14|'P(.%F&p###g'S(a&*|111|#M&U(k#G(l,'K&V#4&Z&2,
-Take hold of / take control of@14|#r&s&E(.%F'q%^'S(a|111
-Fortify@14|%_&L#C&S'l%7#o%y%z#-|111
-Strengthen@14|'#'Z%v#4'J'*&O(.%^|111|%M&T'3&{((,,'@(_&y(*&7
-Reinforce@14|'S(X((#l&*&=(#%D%?|111|#c'A(d%+'2,'Y&4(j'5(C,
-Toughen@14|#i'b')%w'Q#q#_'M'A(;|111`},adv:{w:"acutely|adversely|afterwards|aggressively|anxiously|assuredly|attentively|boundlessly|broadly|brutally|candidly|casually|centrally|compactly|comprehensively|concisely|confidently|conscientiously|consecutively|considerately|convincingly|correspondingly|courageously|courteously|cowardly|decently|decisively|defectively|defiantly|densely|desperately|doubtfully|dramatically|drastically|dubiously|elaborately|endlessly|equivalently|evenly|exceedingly|extensively|faintly|fearfully|firmly|firstly|harmoniously|harshly|heavily|hesitantly|impartially|imperatively|imperfectly|inadequately|incessantly|inclusively|inconsistently|indefinitely|indifferently|informally|instantly|insufficiently|intensely|justly|kindly|leisurely|meagerly|negatively|negligently|nervously|obstinately|oppressively|ordinarily|overwhelmingly|perpetually|politely|provisionally|questionably|resolutely|rightly|sceptically|sensibly|severely|sharply|shortly|similarly|sluggishly|sternly|stubbornly|subsequently|successively|suspiciously|tensely|thoughtfully|unequally|unevenly|unfavourably|uniquely|unsteadily|unusually|urgently|vigorously|violently|weakly",p:"",
-d:String.raw`Widely@1|%1###u#z#y#J#+%6#D#j|111
-Broadly@1|#[#D#V#J#/#g#7%&#h|111
-Globally@1|#+#y#&#z#O%6%.#h#C|111
-Universally@1|#(#L%*%6#{%##i%.#h|111
-Extensively@1|#x#p#Y#v#P%)#f#[#B#r|111
-Comprehensively@1|%5#f#[###+#(#J#)#&#Q|111
-Thoroughly@1|#n#u%1%0#.#L%6%.#C|111
-Inclusively@1|%5#9%/#[#z#E#@#_#(#u|111
-Significantly@1|#P%)#J#(#r#9#=#+#f#&|111
-Substantially@1|#(#>#/#f#{%%#)#h#g|111
-Considerably@1|#J#T#>#g%*#Q#{%%%&%6|111
-Monumentally@1|#U#z#L#/#{#i#h%.#C|111
-Overwhelmingly@1|#I#J#O#L#Q%&%%#g%.|111
-Heavily@1|#<#S#P%)#9#=#(%0#l#/|111
-Largely@1|#Y#[#+#V#J#(#O#/#L#l|111
-Endlessly@1|#-#2#z%*#C|111
-Boundlessly@1|#y#7#{%.|111
-Indefinitely@1|#A#n#2#j%0#L%6%.#C|111
-Eventually@1|#2#U#z%.|111
-Ultimately@1|#J#O#L#T#l%*#g%%%#%6|011
-Finally@1|#M#Y#2#k#]#j%0#J#Q%&|101
-Sooner or later@1|#*#<%3#B#[#=#V%%%&|011
-At last@1|#8#w#H#;#}#E#'#^#d#G|111
-Evenly@1|%)#.#?#t#[#&#I#_#g#{|111
-Equivalently@1|#x%+#B#@%)#P#[###U#9|111
-In parallel@1|#f#(#z#l#.#L#)%*%%%6|111
-Alike@1|#K#N#]#Q#7#{%%#i#C|111
-Correspondingly@1|#f#(#V#J#T#/#L#.#l#g|111
-Briefly@1|#A#_#u#1#y#7%#%.#C|111
-Concisely@1|#J#{%##i#h#C|111
-Compactly@1|#@#p###_#9#u#y#)#.#/|111
-In a nutshell@1|#V#J#.%6#C|111
-Totally@1|#(#O#l#z#Q#{%6%#|111
-Utterly@1|#-#}#3#b#]#j#/#Q#h|111
-Entirely@1|#T#/%6#l%&%%%#%.#h|111
-Fully@1|#J#z#>#7#{%%%&%#%6%.|111
-Completely@1|%0#L#/#T%*%6#h%.#C|111
-Wholly@1|#c#V#J#z#l#/#g#h%.|111
-Actually@1|%'%.#h#C|111
-Indeed@1|#3#K#]%0%'#l%*#7#i|011
-In fact@1|#t#y%0%*#7#i%#%&#h|011
-In reality@1|#]#N%0#L#/#Q#g#{#C|110
-Basically@1|#=#z#/#)%*#i%.#h#C|001
-Really@1|#N%1#y%'#z#{#7%&#C|111
-Truly@1|%4#w#A#'#^%5#n%3#U#k|111
-Arbitrarily@1|%3#[###]#D#J#z#L#/#Q|111
-Incidentally@1|#>#/#V#L%&%.%%#Q%##O|011
-By chance@1|#T#L#>#{#7%%|111
-Accidentally@1|%/#U#z#T#L#/#7#)#{%%|111
-Unintentionally@1|#T#7#)#{%&#i%.#h#C|111
-Principally@1|%0#L#>#g%#%&#h%.#C|111
-Primarily@1|#J#z#L#{%##i%.#h#C|111
-By and large@1|%(#z%*%6#7#i%##C#h|111
-Predominantly@1|#v#_#f#t#(#T#)#l%&%%|111
-Fairly@1|#/#{#7%%|111
-Quite@1|#-#;#X#}#A#F%5#K#3#s|111
-Pretty@1|#V#/#{%&#C|101
-Rather@1|#k#?#]#R%0#/#)#7#{|111
-More or less@1|%3%5#n#c#P#[#U#N###1|111
-Approximately@1|#3#]%*%6|111
-Somewhat@1|#/#g#>#Q#{%%%&%##h|111
-Almost@1|#U#z#T#/#l#g%##i#C|111
-About@1|#3#Z#e#b#^#]#k#l#C|111
-Particularly@1|#+#&#T#>#{%%%&#i%#|111
-Especially@1|%3#+#V#/#l%*%&%.#C|111
-Specifically@1|#+#J#&#D#L#l#/#{%6%&|110
-Peculiarly@1|%1#O#L#/%#%&#i%.#C|111
-Generally@1|#(#Q#{#i%6%#%&#h#C|111
-Typically@1|#J%0#/%&%#%.#h#C|111
-Normally@1|#9#z#&#/#)#g#.%*#{|011
-Usually@1|%0#l%6%.#C|111
-Naturally@1|#U#z#L#/#Q#{%&#i%.|111
-Extraordinarily@1|#j#(#z#L#l#{#7%%%6|111
-Unusually@1|#@#k#R%'%0#{%.|110
-Uncommonly@1|#V%'#/#L%*#{%&%.#C|110
-Uniquely@1|###L#&#{#l#/%#%%#C#i|111
-Dramatically@1|#J#f#)#/%%#Q%*%6%.#L|111
-Radically@1|#O#>#/#)#g%%%6%##h|111
-Drastically@1|#=%0#J#)%*%6#h%.#C|111
-Sharply@1|#f#P#V#(#J#g%%#i%.|111
-Acutely@1|#K#+#N#z#2%0%.#i#h|111
-Impartially@1|#V#O#>%&%6%##g#h#i|111
-Objectively@1|#U#>#Q#g#{%%#i#h#C|111
-Justly@1|#c%3#3#2#N#U#]#I#1%1|111
-Perpetually@1|#z#/%0#Q#{#g%&#i#h|111
-Continuously@1|###z#)#.#l%*%%#C#h|111
-Incessantly@1|%0#L#>#Q%&%6%.#h#C|111
-Non-stop@1|#f##%1#O#L#)%6#h#C|111
-Bravely@1|#S#}#b#3#K#]#N%0#h|111
-Courageously@1|#3#2#/#h#C|111
-Boldly@1|%-%2%/#^#_#q#u#%%'#j|101
-Honestly@1|#N%'#&#z#L%6#7#{%.|111
-Frankly@1|#^#G#F#Z%/#N%'#{%.|111
-Sincerely@1|#0#;%5#'#X#}#G#U#A%2|111
-Candidly@1|#}%-#^#G#'#A#F#_#Z#K|111
-Defectively@1|###J#)#/#L#>#l#{%&%%|011
-Imperfectly@1|#z#L#>#{%&%%%##C#h|111
-Badly@1|%1#J#z%0#Q%&#i%.#h#C|111
-Carefully@2|#q#p#M#n#y#.#)%6#7#z|111
-Attentively@2|%*#T#7%0#z#L#/%.#C|111
-Cautiously@2|#.#J#L#h#{|111
-Conscientiously@2|#O%*##%6#z%%#L#h#C|111
-Deceptively@2|%'#N#)#{|111
-Falsely@2|#x%+#*#0#c#e#S#I%2#(|111
-Deceitfully@2|%2#F#y#2%&%6%.#h#C|111
-Deliberately@2|%*#T#]#7%0#i#/|111
-Consciously@2|#U%&#N#O%6%##/%.#C|111
-Intentionally@2|#U#>#)#z#i#L#/#h#{|111
-Willingly@2|%*#O#N#]#7%6#z#L%#%.|101
-Knowingly@2|%1#R#3%*#2#z#L%.#C|111
-Voluntarily@2|%*#j#.#z#C|111
-Decisively@2|#2%&#J%6%##h%.#{#C|111
-Resolutely@2|#I%*#K%#%6#/#h%.#C|111
-Single-mindedly@2|#(#l#.#)%%#z%6#L#h|111
-Only@2|%6#/#C#{|111
-Solely@2|#(#l#[%*#V#+#O#T%&#g|111
-Merely@2|#Q#U#z#L#i%#%.#h#{#C|111
-Just@2|#K#}%'#N#]#z%.#C#{|111
-Purely@2|#B#(#D#V#[#l#U%&#T#g|111
-Simply@2|#7#T#>#L%%#{|111
-Persuasively@2|%'%&#7%6%#%.#h#C#{|111
-Convincingly@2|#U%6%.#L#{#C%##&#g#z|111
-Reasonably@2|#U#V#&%&%%#C#/#h#{|111
-Logically@2|#O#z#C%.#h|111
-Sensibly@2|#_%1#3#Q#2#O%%#i#{|111
-Firmly@2|#+#2#J%#%6#h%.#{#C|111
-Strongly@2|#O#+#&#>#J%0%##i#L%.|111
-Vigorously@2|#R###7%0%6%##i#/%.#{|111
-Disputably@2|#X%3#d#-#1#3#N#]%#|111
-Questionably@2|%1#O%&#J%%#z#L#i%.#h|111
-Anxiously@2|%(#1#M%'#s#N#;#Q#K#7|101
-Nervously@2|#s%(#1#K%'#2#]#N%.#{|111
-Tensely@2|#o#8#a#6#;#b#s#d#X%3|111
-Uneasily@2|%4#R#f%'#)#]#N#.#7%0|111
-Restlessly@2|#X#W#8#s#t#;#b%/#}#-|111
-Indifferently@2|#_#R#U#)%0#{|111
-Uninterestedly@2|#a%4#X#@%-#H#M#'#8#^|101
-Unconcernedly@2|#e#b#(#B#k#j#f#)#L|111
-Tentatively@2|#c#P#[#D%*#l#T#+#.#J|111
-Provisionally@2|#(#Y#l#T#+#.%6%0#L%#|111
-Urgently@2|#Q#j#+%6#z#/#h%.#C|111
-Imperatively@2|#z%6%#%.#h#{#C|111
-Instantly@2|#U#=%6#L%##/%.#h#{|111
-Appropriately@2|#Q%*%&%%#J%6#i#L#C|111
-Properly@2|%1%*###O#.#)%%#z#{|111
-Suitably@2|#y%&#D#Q#_#j#>#h#{|111
-Stubbornly@2|#-#R#&%0#L#i#/#h#{|111
-Hard-headedly@2|#c#0#X#S#I#(%2#1#Y#3|111
-Elaborately@2|#j#y#.%&#)#7#J%6#L#h|111
-Profoundly@2|#&#[#l#J#/#?%##h#i#{|111
-Deeply@2|#+#7%0%##{|111
-In detail@2|#v#=%1#y#.#z#L#i%.#h|111
-Desperately@2|#N#-#K%*#7#/#{#i#h|111
-Badly@2|%1#Q%&%0#J#z#i#h%.#C|111
-Awfully@2|%3#;#t#b#k#3#j#K#{|111
-Terribly@2|%4#s%3#;#I#b#?#-#}%(|111
-Respectively@2|#E#B#k#Y#[#Q#f#+#.%0|111
-Politely@3|#y%'%1#K#3#7#2#]#N#Q|111
-Courteously@3|#y%1#7###U%6#i#Q#z%&|111
-Kindly@3|#'%(#j#y#F%'#A#1%##h|111
-Considerately@3|#&%%%*#J#h#L#/#C#{|111
-Thoughtfully@3|#y#A%'#7#j#D#L%.#{|111
-Tactfully@3|#O%6#U#+%0%&#/%.#C|111
-Cowardly@3|%1#s#7###]#i%##/#C|111
-Fearfully@3|#R#b#t#j#A#7%0#/#{|111
-Cruelly@3|#4#-#U#i#Q#h%0#z#L#/|111
-Brutally@3|#R#I#z#h%.%0#C#L#{|111
-Severely@3|#S#?#c#4#Y#I#O#g#i%6|111
-Harshly@3|#I#Q#/#{#C|111
-Sternly@3|%(#d#Z#F#G%/#R#s%-#1|110
-Aggressively@3|#O%%##%&#L#C#/|111
-Violently@3|#_#4#Y#R#t#)#3#2#N#]|111
-Forcefully@3|#R#>#7#]#i%0%&#L#C|111
-Inadequately@3|%6%##h#J%0%&%.#{#C|111
-Insufficiently@3|#>%%%##h%&#z#J%.#C|111
-Deficiently@3|#E%5#B#r%)#9#>#.#)%%|111
-Scarcely@3|#&#1%##7#N#z#L%.#{|111
-Meagerly@3|#w#'#6#r#X#^#@#9%)#u|111
-Unclearly@3|#.#+%##h#J%&#C%.#{|111
-Obscurely@3|#5#*#'#e%4#k#@#X%3#?|111
-Indefinitely@3|#j%.#A%6#L#n#2%0#C|111
-Faintly@3|#@%'#.#)#7#Q#h%&#/|111
-Carelessly@3|%'#}#7#K#U%*#N#]#C%0|111
-Neglectfully@3|#a#;#G#F#3#2#7#]%#%*|111
-Negligently@3|#g%%%##i%6#Q#h#J%&#z|111
-Properly@3|%%#z#)%1%*#{#O#.##|111
-Decently@3|#y#1#_%&#Q#h%0|111
-Well@3|#<#p#%%/%3#j#y#A#u%1|111
-Nicely@3|#w#^%5#e#Z#M#p#q%)%(|111
-Adversely@3|#>%%#i%##h#J%&#{#C|111
-Negatively@3|#I#&#>#Q#i#+#h#J%0%&|111
-Unfavourably@3|#>%%#+#Q#h#J%&#L%.#{|111
-Slightly@3|%4#P#r#=%)#>#)#[#(#V|111
-Weakly@3|#m#k#_#t#h%0%&#z%.|111
-Softly@3|#d#Z#^%/#%%(%-#_#s#R|111
-Confidently@3|#R#&#y#7%0#z#L#{#C|111
-Securely@3|#p#9#e#<#R#%#7#.#>%0|111
-Assuredly@3|#'%2#G#y#j#F#s#A#1#2|011
-Previously@3|#x#v#Y#D#g#)#[#(%%#2|111
-Formerly@3|#B#m#@#v#r#k%/#=#4#9|111
-Before@3|#H#d#8#<#6#W#k#B#q#s|110
-Prior to@3|#x#H#S#E#P#?#v%)#=#4|111
-Unanimously@3|#*%5#?#n#c%2#y#&#G#O|111
-Harmoniously@3|#)#O%6###g%%#z#h#{|111
-Inevitably@3|#=#b#T#g%6#i#N%0#C|111
-Inescapably@3|%'#T#7#g#i%##h%.#{|111
-Unavoidably@3|#h#=#L#]%+#T#?%0#g#i|111
-Necessarily@3|#=#&#7%##i#z%.#{#C|111
-Initially@3|#Y#O###+%##i%6#h%0#z|111
-Originally@3|#v#M#p#k#j#=#y#9#O#)|011
-Firstly@3|%5#O#.#>#[#7#+#l%#%6|010
-Subsequently@3|#+#[#Y%6#D#2#O#J#i#h|111
-Afterwards@3|#C#2#J#i#j#l#D#n#]#%|111
-Consecutively@3|%3#g#)#>#V%%%6#i#Q#h|111
-Successively@3|#P#T#>#V#g%%#l#J#h#{|111
-Sequentially@3|#P#O#T#>#D#)#[#f#g#V|111
-Rapidly@3|#=#)#f#>#.#g%%#h#/#{|111
-Promptly@3|#m#_%2#G#-#F#D#I#3##|111
-Quickly@3|#U%%%6#i%##h%&#/#C|111
-Swiftly@3|%2#I#2#i%6#h#J#L#C|111
-Fast@3|#%%/%(#R#Z%)%-#j#A#s|111
-Gradually@3|%##Q#T#4%*#k#g#i#C|111
-Sluggishly@3|#h#f#2#I#k#.#i#]%0|111
-Leisurely@3|#w#a#H#6#n#v#=#p#4#b|111
-Hastily@3|#F#G%1#j#M#.%##C%.|111
-Hurriedly@3|#w#'#8#a#W#6#%#d#;%(|111
-Dubiously@4|#1#y###2%*#C%6#/#h|011
-Sceptically@4|#>#Q%.%0#J#C#/#h#{|111
-Suspiciously@4|#F#G#3%.#-#{|110
-Doubtfully@4|#1#2#N%*#]#C#7%6%&|111
-Evidently@4|%.#C%&#h|111
-Clearly@4|#C#7#J%&%##h#{|111
-Obviously@4|%'#N#]%.#7%0#z#i#L#/|101
-Apparently@4|#T%%#Q#>#g#J#7#C%6%&|010
-Defiantly@4|#1#3#K#R#2#N#]#7%0#{|111
-Extremely@4|#=%%#U#z#L#/|111
-Enormously@4|#T%%#O#>#g%.#7%&%6#i|111
-Incredibly@4|%1#j%%#)#l#7#z#L#{|111
-Severely@4|#c#S#4#Y#?#I#O#Q#]%.|111
-Brutally@4|#R#I%.%0#C#z#L#{#h|111
-Harshly@4|#I#Q#C#/#{|111
-Sternly@4|%-#s#q#d%(#F#1%/%2#K|110
-Oppressively@4|#t#T#R#2#)#C#z#L#/|111
-Hardly@4|#T#U%%#C%.#7#L#/#{|111
-Scarcely@4|#1#&#N#7%.#z%##L#{|111
-Barely@4|%'#C%.#z#i%0#/#h#{|111
-Certainly not@4|#N#C#l%.%6#g#z%##/|111
-By no means@4|#U#z#V%%#{#h#/|111
-Seemingly@4|#T#&#U%%%'#7#i#/#{|111
-On the surface@4|#y%'#U#z#i#{|111
-Accurately@4|#r#V#=#.#(#U%%%.#J#C|111
-Rightly@4|#2%.#C#J%&#i#L#h#{|111
-Precisely@4|#=#C#7%.#Q#z%##i#h|011
-Properly@4|%1#.###O%%#)%*#z#{|111
-Correctly@4|#n#B%/#U#]%*#Q#C#h|111
-Principally@4|%.#C%&#>%0#L#g%##h|111
-Primarily@4|%.#J#C#z%##i#L#h#{|111
-Mostly@4|%/#T#3#K%%%'#2#i#{|111
-Centrally@4|#<#V#9#[#(###>#l#J#g|111
-Unequally@4|#O%%#>#Q#g%&#/#h#{|111
-Unevenly@4|#0#E%)#r#@#t%/#u#.#k|111
-Unsteadily@4|#.#u#r#=%%#t#4#)#k#f|111
-Inconsistently@4|#Q#C#J%&%##i#/#h#{|111
-Densely@4|#5#H#v#<#B#b#@%3#-#%|111
-Intensely@4|#R%.#7%0#L#{|111
-Casually@4|#U#Q#7#C%&%#%6#i#{|111
-Informally@4|#y#D#7%&#h#{|111
-Reluctantly@4|#I#3#K#U#2#N#]%.%*#7|111
-Unwillingly@4|#c#U#Q%.%0#C%6%##z#i|110
-Hesitantly@4|#1#}#s#y%2#K#R#F%(#2|111
-Distrustfully@4|%'#U#N#]#Q%.#7#z%&%#|111`},pp:{w:"according to|at a fraction of the cost|at a rate|at all costs|at the expense of|at the expense of nothing|by definition|by means of|by nature|compared with / to|for one's self interest|for the sake of|in a sense|in abundance|in accordance with|in action|in advance|in an attempt to|in an effort to|in anticipation of|in charge of|in collaboration with|in common|in compliance with|in conjunction with|in contact with|in excess of|in favour of|in good order|in isolation|in line with|in many respects|in moderation|in no time|in place|in place of|in possession of|in preparation for|in pursuit of|in recognition of|in relation to|in response to|in search of|in terms of|in the course of|in the face of|in the hope of|in the name of|in the wake of|irrespective of|on behalf of|on the basis of|out of reach|out of the question|out of touch with|out of use|regardless of|related to|to a certain degree|to a large extent|to some extent|to this end|under no circumstances|under pressure|with a view to|with reference to|with regard to|with respect to|with the exception of|with the help of|with the intention of",p:"",
-d:String.raw`In line with@1|#P#J#?#9#d#)#C#H|111
-At a rate (of)@1|#X#?#9#P#L#S#U#M#O|111
-Irrespective of@1|#9#?#+#P#X#c#Z#F#C|111
-At the expense of@1|#&###@#6#7#/#d#e#F|111
-With respect to@1|#&#6#n#@#/#)#c#b|111
-In many respects@1|#'#5#g#B#^#G#3#;#T#K|111
-With the help of@1|#&#@#X#h#e#Z#C#b|111
-For one's self interest@1|#2#*#B#<#^#A#N#W#R|111
-In abundance@1|#5#'#g#f#_#l#Y#3|111
-In a sense@1|#5#'#g#2#B#.#j#=#I|111
-For the sake of@1|#&#@#6#J#e#)#F#d|111
-On the basis of@1|#X#?#6#]#H#c#E#C|111
-In the wake of@1|#&#J#h#6#P#Z#H#/#c|111
-At all costs@1|#1#*#<#-#^#i#D#a#0|111
-On behalf of@1|#&#@#+#h#L#H#Z#d#g|111
-In accordance with@1|#P#J#?#9#&#E#)#b#/|111
-With the intention of@1|#&#@#]#J#X#%#e#c#E|111
-In isolation@1|#1#<#*#f#E#Q#(#m#0|111
-According to@1|#&#L#h#6#b#F#d#Z|111
-With the exception of@1|#&#+#h#6#L#[#/#H#%|111
-By definition@2|#'#G#5#g#B#>#k#;#Y|111
-In advance@2|#*#1#<#-#E#U#Q#j#S|111
-By nature@2|#5#G#B#%#_#i#N#>|111
-In collaboration with@2|#&#@#h#6#4#)#c#e|111
-Compared with / to@2|#X#h#J#+#[#4#b#/|111
-In the course of@2|#&#@#6#J#d#[#%#E|111
-At a fraction of the cost@2|#*#<#[#f#A#O#I#=|111
-Under pressure@2|#2#*#<#%#K#a#.#m|111
-With a view to (+Ving)@2|#&#@#X#]#J#C#H#Z#)|111
-In the name of@2|#&#@#h#6#g#e#4#)|111
-In action@2|#<#2#f#%#7#T#i#j|111
-By means of@2|#V#8#@#X#F#4#Z#c|111
-To a large extent@2|#B#^#4#2#k#8#T#(|111
-In the hope of@2|#&#@#X#J#G#%#f#b|111
-With regard to@2|#&#@#6#n#1#H#C#E|111
-In terms of@2|#X#&#6#h#?#g#e#F#d|111
-Regardless of@2|#9#X#J#h#&#H#c#[#'|111
-Related to@2|#&#X#+#6#h#C#/#b#G|111
-In the face of@2|#&#@#X#h#6#g#[#F#f|111
-Out of the question@2|#5#'#2#G#W#R#D#O|111
-Under no circumstances@3|#5#2#*#1#b#Y#0#S#Q|111
-In charge of@3|#&#@#+#6#h#e#%#4#g|111
-Out of reach@3|#<#1#-#*#;#.#R#M|111
-In response to@3|#&#h#6#@#C#1#d#-|111
-In contact with@3|#&#@#6#h#+#Z#/#c#F|111
-In an attempt to (V0)@3|#X#?#J#]#V#'#/#)#1|111
-To this end@3|#<#^#-#2#l#U#=#(|111
-Out of touch with@3|#&#h#6#@#E#5#b#H|111
-In good order@3|#*#<#1#-#D#A#_#N|111
-Out of use@3|#<#*#'#F#>#k#n#m|111
-In anticipation of@3|#X#+#J#9#6#%#b#f#G|111
-In compliance with@3|#&#L#6#h#C#[#-#5|111
-In excess of@3|#X#?#h#]#+#6#E#4#e#Z|111
-With reference to@3|#&#@#6#L#h#)#d#%#4|111
-In common@3|#5#'#G#*#[#^#a#K#M#R|111
-To a certain degree@3|#B#^#4#2#W#7#U#Q|111
-In conjunction with@3|#&#@#h#6#g#B#G#d|111
-In favour of@3|#&#@#6#h#F#/#f#E|111
-In moderation@3|#<#f#^#-#l#3#A#8|111
-In an effort to (V0)@3|#X#?#J#]#V#C#Z#)#%|111
-At the expense of nothing@4|#<#[#f#B#^#O#m#D#0|111
-In no time@4|#*#<#2#-#I#_#Y#=|111
-In place@4|#<#*#-#G#V#8#l#T|111
-In place of@4|#&#@#6#h#+#[#1#f#4|111
-In possession of@4|#&#h#6#X#@###c#b#C#g|111
-In preparation for@4|#&#+#@#6#e#H#'#-|111
-In pursuit of@4|#&#@#6###F#^#e#E|111
-In recognition of@4|#&#h#6#@#H#[#'#c|111
-In relation to@4|#X#&#6#h#/#1#d#)|111
-In search of@4|#&#6#X###/#[#4#'|111
-To some extent@4|#B#^#4#2#j#;#M#3|111`},pv:{w:"account for|act out|back up|blow up|break down|break in|break into|break out|break through|break up|bring about|bring down|bring in|bring out|bring together|bring up|build in|build up|call for|call in|call off|care for|carry on|carry out|catch on|catch up|clear out|come across|come along|come out|come up|come up with|comply with|count on|cut down|cut down on|cut off|deal with|depend on|die out|dispose of|divide into|do away with|draw on|drop out|end up|end up with|fall out|fall through|fight off|figure out|fill out|find out|follow up|get along with|get away with|get into|get off|get over|get through|give away|give in|give rise to|give up|go around|go by|go for|go off|go on|go over|go through|go with|hand down|hand in|head for|hold on|hold up|keep away|keep off|keep on|keep out|keep up|lay down|lead to|leave off|look after|look down on|look for|look into|look through|look up|look up to|made up of|make do with|make for|make out|make up|make up for|pass out|pick up|pull through|put aside|put back|put forth|put in|put into|put off|put on|put up|put up with|rely on|rest on|result in|rule out|run down|run into|run out of|run over|send out|set down|set forth|set off|set out|set up|show off|show up|slow down|sort out|stand against|stand for|stand up to|step down|switch off|take after|take away|take off|take on|take over|take part in|take place|take up|tear apart|tell off|think over|throw away|throw up|try on|try out|turn down|turn into|turn off|turn on|turn out|turn up|use up|wear out|wipe out|work out",p:"",
-d:String.raw`Account for@1|#;#v#r#'#.#-,#7%E%+#t#;%X,#r%C%6#}%O%.,%%#s#;%*#)#e|111
-Make up@1|%.%N%##D%m#_,%I%A#6%b#5#S,#.%m%]#?%N%.,#V#u#O#S%[#Y|111
-Bring about@1|%p%G%W#v%F#p,#0#3%D%#%j%M,#i#h#'#0%_#3,#w#0%@%H#>#*|111
-Break down@1|#*#H%##z#p%+,%?#p#H#*%W%G,%p%F%I#m#)#z,#m#r%e%1%Z%R|111
-Make up for@1|%.#;#r%/%K%4,%/%.#7%+#q#3,%-%F%3%O#r#@,%U%2#k%k%/#M|111
-Pull through@1|#n#N#%#J#b%D,%8#p#E#y#g%@,#n#m#K#f%W%D,%E%a#Q#G%?#6|111
-Build up@1|%3%L%d#D%)#.,#[#5%d#?%h#',#&#O#B%C%d#S,#'#@#=#q#D#F|111
-Put off@1|%M#g%a%9%U#i,%5%8#5%a#P#z,%8%9%7%R%<%U,%I#R%4#+%l%J|111
-Call for@1|#9#8#j%C#v#N,#8%+%W%E%n#2,#8#Z#9#}#r%(,#-#?#C%C%]#x|111
-Keep on@1|#y#x%e%%%@#u,#u#P#y#A#L%G,%@%Y#x#L#Q#G,%c#A#j%h#c%6|111
-Keep up (with)@1|#t#v#g#A#L#u,#x#'%3#t%)%N,#v%)#&%l%3#g,%>%##p%S%.%T|111
-Look after@1|#e%d%]#Y%[#u,%'%(%D%Z%6#V,%K%5#n%b%c%l,#E%<#l#h#<#B|111
-Put up with@1|%6%<#q#E%9#F,%<%9%6%7%8#E,%9#Q#p%<#F%6,%n%M%(%9%8%+|111
-Take over@1|%W%X#x%5#f#R,#b%^%&%;%M%<,%[#q%Y%V#1%p,%m###]#[#/%b|111
-Carry out@1|#R#+%G%2#@#U,#U#8%2#M%/%X,#M%P#3%n#A%G,%X#W#.%G%i%N|111
-Rely on@1|#6#<#l%^%@#Q,#<%K%7#(#s#-,%)##%p#s#<%F,%A#{%K#y%7#S|111
-Come up with@1|#s%j#c#V#_#D,#B%##]%6#}#8,#]%##D#-#8%T,#_#U%j%D#H%.|111
-Run out of@1|%F%D%/#[%Z#F,#@#;#k#F%_%K,%M%[#'#2#S#},%V%4#R#D#V%%|111
-Cut down on@1|#>%%#w%@%'#s,#Q%@#J%<#s#G,#>#;#w%O#V%S,#%#&%Q%V%N%R|111
-Set out@1|%H%/#%%L%>%3,%p%o#Z%H%L%0,%P#T#b#3%B%;,%5%&#9#X%'%W|111
-Depend on@1|#l#[#]#^#e%2,#F%e#>#s%b%],%?#Q#G%<%%#n,#^#5#i%<#F%d|111
-Give in@1|#d#1#q%8#5#P,#1#d#g%R%g%?,#d#q%[#4%-#K,#4%;%Y%_#3%-|111
-Make out@1|%.%Y%k%-#D#6,#C%K%d%4#<%2,%-#3%P#U#K#0,#f%e#M#/#<#+|111
-Result in@1|%8#q#H#_#;%S,%8#q%+#1#)%C,#5%9#<#Q#(#e,%L#}%)%f#*%k|111
-Set up@2|%3#t%m#?#N%H,%I#&#[#?%*#u,%H%l%3%I#t%J,%B#b%0%g%A#k|111
-Do away with@2|#o#]#I#j#)%(,#]%>#F%U%1%I,%>#y#c#F#r%U,%O#O#r#y%1#[|111
-Take after@2|%[%b#5#<%5#F,%[%]#5#{#n%9,%X%^%W%Y%Z%m,#n%[%m%8%5%c|111
-End up@2|#T%W%&#X#3%?,%^%0%l%d#?#t,%0#X%&%^#T%L,#o#7#J%P#L%o|111
-Take off@2|%W#T%8%V%_%D,%V%Z%U%[%Y#9,%;%Z%]%[%a%J,%*%;#m%Q%b%B|111
-End up with@2|#S#F#]%V#w%R,%>%M#[%f%h%*,#S#g#t%e%@#v,#;#Y%M#&#}%f|111
-Take on@2|%e#N%I#e%_#w,%Z#(%P%V#N%],%]%?%V%@%X%8,%F%6#w%I%T%i|111
-Figure out@2|#Y#_%4#M%O#x,#C#R#2%f%E#Y,%K%o%n#2%W#K,#8#s%D#e#c%S|111
-Turn up@2|%L#4#6%h%=%j,#4%&%^%h#6%L,%h%j%9%g#n%0,%^#2%=#T#1#{|111
-Use up@2|#D%4%O%i%J#S,#'%/#V#&%_#.,#&#[#m%'#S#y,#>#?#9%a%O%U|111
-Wipe out@2|%K#Y%2#+%e#l,%G#U#%%K%k#=,%n%g%f#Z%p#},%2#D#U%l#y%m|111
-Find out@2|#@%n#M#R%k#Y,#c%G%9#U#Y#+,%o%R%1#Y#*%I,#a#-#W#B%n#u|111
-Take up@2|%V%X%N%l#.%a,%]%6#.#(#-%X,#D#S#&#[%V%2,#'#b%_%/#)#w|111
-Get along with@2|#^%b#i#h#p%A,#^%5#U#E#p%J,#^#P#_#c#t#b,#(#E%7#n%J#l|111
-Turn down@2|%i%k%T#B%O%X,%j%k#p%H%l%C,%T%h%H#g#c#/,%]#]#@%V%*#+|111
-Get through@2|#;%+%(%M#}#&,#V#_#]#a#-#^,#b#-#B%G#e%b,#z#C%-%X%j#*|111
-Turn out@2|%j%0%g%E%l#U,%h%n%B%g%j%P,#+%j#Z%i#%%f,#d#P#I#K#j#Q|111
-Give away@2|#e%C%##J%O#M,#e#R#;#'%_#@,#u#a#e#U#S#8,#h#x#>#@%S#u|111
-Give up@2|#d%3#6%^%M#&,%=%l#'#S#.#u,#e#4#[#D%Q#v,#.%G#N#(#0#8|111
-Hand in@2|#5%A%i#J%f#o,%J#w#h#5#{%%,%[#)#/#'%A#o,%9#o#f#i%d#%|111
-Keep off@2|#u%X#^%c#}#W,%U%Q%K#B%J#u,#x#a#J#c#W#},%T#M#O#]%J%e|111
-Hold up@2|#[%N#4%L#.%0,#&%N#S#D%m%=,%d%=%I#.#W%(,#z%)#q%l%=%d|111
-Back up@3|#x#?#;%X#+#>,#w%T%d#_#6%L,#.#?#S%V#a#],#_%U%k#h#a#W|111
-Pick up@3|#'#?%=%l%N#8,%l%m%d#D#6#u,#4#?#y%E%d%=,#V#R%R#i%b#O|111
-Break in@3|#1%A#T%0%g%@,#*%A%0%a%'#q,%8#L#G#r#%%6,%>#X#7#P#N#I|111
-Break into@3|#)#O##%A%;#1,#O%c#+%I#)#Y,#+#O#f%S#)#z,%p#1%Y%g#=#Z|111
-Put aside@3|%>%U#-#V%f%.,%6%7%9#g%_%G,#&%>#<%M#b#Y,#v%K#C#%#Y%a|111
-Break out@3|%/#X%D%o#m#*,%B#X%o#=#1%f,%o#X%&%8#L%f,%(%H%0#K#d#L|111
-Go through@3|#l#V#o#j%(#k,#i#o#j%4#-#8,#h#l#i#H#}%(,#5%@#J%L%]#6|111
-Take away@3|%Z%]%p#[%i#/,%X#d%V%G#7%c,#c%Z#u%V%]%Y,#Q#e%7#B%g#S|111
-Put in@3|%6%+%;%<#8#},%>#)%[%R#e%V,%7%[%A#e%;%>,#F#9%Q%.#s%[|111
-Put on@3|%>#s%S#w#<#k,%;%O#>%7%>#C,%7%Y%@%=#s#>,#/#k%N#r%4#U|111
-Stand against@3|%E#i#1%.%T#%,#Y#^#B#-#(%d,%+#y#p#F%i#z,#p%K#E#5%<%c|111
-Take place@3|%Y%V%Z%[%W%E,%W%[%>#G%Y#L,%Z%W%;%g#A%V,%&#3%E#2#^%+|111
-Send out@3|%c#U%##g%)#J,#Y#)#M%k#+#x,#@#R#+#x#U#Y,%##_#?%j%C%D|111
-Come across@3|#B#J#@#a#+#V,#C#E#y%I#B#D,#C%I#D#7%M#i,#l%T#Y#>%m#s|111
-Look up to@3|#{#V%A#B%R#f,#f#{%l#n%5#C,%)%'#d#{%(%W,#m#p#(#^%I#<|111
-Break through@3|#)#+#Q%A%6#f,%1#1%<#+#)#K,#)%4#w%K#I#C,##%O%n#K%;%A|111
-Make for@3|%1###7%7#y%R,#7%1#K###%#W,##%1#7#[%S#/,%p#f#q#o#X%2|111
-Head for@3|##%R#K#z#O#D,%+#;%X%%%L#[,#7%6%H#o%N%8,%p#I%G%H#&#)|111
-Step down@3|#P#p%P%=#q##,#P%g#T%o#b%Q,#0%3#H#z%H%g,%h%P#G#4%?#H|111
-Bring down@3|#z#p#/#2%T%g,#/%e#2%U%]#u,#1%H%C#z#%#J,%/#;#v#=%f%M|111
-Bring up@3|#/%c#n#>#p#V,%m#S#?%N#.#D,%4#-%k%m#_%#,#-#l#e#h%[#M|111
-Put back@3|%;%7%>%S#c#Q,%;%>%7#&##%i,%;%7%>%J%S%Z,%o#c%Y%Z%'#7|111
-Slow down@3|#0%H#H#M%c%&,#0#z%H#]#N%#,#A#0#z%g#K%2,%W%'%#%+%(%5|111
-Draw on@3|#s%j%e%b#w#>,#<%e#>#w#h%*,#>#N#s#'#?#R,#x%i#.#'#b#]|111
-Look for@4|#Q%*#Z##%]#X,%)%'%1%%#r#Z,%*%%#;%F%+%(,#R#&%V#+#C#Q|111
-Take part in@4|%C%M#)#q%W%X,%V#)%W%X#q%],%D%M%X%/#8#),%3#g#J%=%W%F|111
-Throw away@4|#c#y#U#S%O%R,%P#z%D%g#_%e,%'%d%P#d#I#u,#Z%Z%4%]#X#r|111
-Get over@4|%c%E%)#H%F%+,#a%F%g%C%j%.,#a#G%-#i%@#O,#t#g%?#H%)%C|111
-Try on@4|#s%%#>#Z#c%b,%%#>%Y#i#E#Q,%j#>#n%Y#l%R,#{%B%o%%#Z#n|111
-Keep out@4|%n%2#v#L%o#@,#w#u#y#Y#%%@,#A%n%p#=#%#u,#t%F#6#G%E#2|111
-Turn into@4|%'%i%k%l%G%_,#*#5#O%c#/%l,%D#O%l%g#F#C,#-#u#S#D#^#V|111
-Deal with@4|#g%?#E%-#5#J,#d%-#F%M#o#j,#^#F%9%]%T%8,%8%K#y#<%9%l|111
-Set off@4|#9%L%%#L%7%>,%H%;%L#J#W#3,%I%5%P%h%*%H,%h#3%^#j#F#E|111
-Look into@4|#O%)#*%T#H%H,%(%)%*#>%m%L,%*%%%(#3#?%],#t%_#1%6#v#a|111
-Fill out@4|%n#O#i%*#>#',%-#o#C%n#_%1,#x#'#U%k#{%f,#8%L%-#b%D%R|111
-Run over@4|%b%J%K#-#/#Y,#m%b#u#%#<%m,#e%m%4%<#E%b,#U%d%8#{#B#(|111
-Go over@4|#i%Z#h#o#l#j,#k#h#.%i#B#l,#k#l#h#+%J%m,%X%O#k#8%k%*|111
-Look up@4|%##?#;%C%m#S,#9%h%_#2#'%f,#[#?#x%Q#9%*,#}#w#W%S%U#.|111
-Make do with@4|%0#E%)%1#Z#],%>%1%A#F%.#],%.%_#k%/#V%M,%>#[%N%a%.%i|111
-Keep away@4|#d#w#*%o%F%0,#y#w%^#3%B%F,#w#d#y#g#T%3,#T#A#P%3%^%@|111
-Work out@4|#+#R#@%n#a%%,#X#=#%#q%&%B,%2#2#%#R#C#w,#;#r%e%%%[%.|111
-Hand down@4|#z%=#W%F#.%S,%O%T#W#k#B#?,%)%1%g%0%T#[,%N#]%j#s#>%U|111
-Stand for@4|%Q%.%S#r#9#p,%Q%E%B%+#b#d,#N%S#r%Q#4%-,%P%<%L%I#?%H|111
-Get off@4|#b#^#c%C###4,#b#^#c%J%;#],#W#k#v#%#l%I,#4#g#z%p%o#)|111
-Lead to@4|%p#X%i#N#i%-,#z#0#N%-#3%*,#g%g#t#j#a#1,#*#3%c%n%M#5|111
-Call off@4|#v#a#N#}%J#;,#J%##8%M%3#5,#J#k%3%J#}#5,#N#0%3#}#a#v|111
-Bring together@5|#/#h#n%A#6#Y,#_%D%#%U#V%.,#/#<#p#f%d#r,%J#M%m#u%e#D|111
+/* Collocation testlerinin yanlış şıkları: ifadeye ne anlamca ne dilce uyan kelimeler. Kelime@grup|şıklar (virgüllüyse ifade ifade, sonda üç ifadeye birden)|hangi ifadesi boşluklu sorulabilir|yan sözcüğün şıkları (ikişer harflik sıra numarası) */
+window.COLS={k:"#%&'()*+-./0123456789;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz{}",adj:{w:"abnormal|abrupt|absent|absurd|acceptable|accessible|accidental|accountable for|accustomed|acquainted|acute|addicted|adherent|adverse|affluent|affordable|aggressive|agitated|alarming|alert|amazed|ambitious|amusing|angry|annoyed|annoying|antagonistic|antecedent|antique|anxious|applicable|apprehensive|approaching|appropriate|arable|arduous|arid|ascending|assertive|associated with|astonished|attached|attentive|austere|authentic|avid|awake|aware|awesome|bankrupt|barren|basic|belligerent|beneficial|benign|bewildered|bewildering|biased|bilateral|bitter|blameless|blooming|blurred|booming|bothering|brief|broad|broke|broken|candid|capable|careful|careless|catastrophic|cautious|celebrated|challenging|changeable|charming|cheerful|civilized|clashing|cognitive|collective|colossal|combined|commercial|committed|commonplace|communal|compatible with|compelling|competent|complex|complicated|comprehensive|compulsory|concerned|concerning|conclusive|concrete|conflicting|confronting|confusing|connected with|consecutive|consistent|contemporary|continuous|contradicting|controlling|controversial|convenient|conventional|convicted|convincing|cooperative|coordinated|copious|corresponding|corrupt|counterfeit|creative|credible|creditable|criminal|critical|culprit|customary|cynical|damaging|decent|decisive|decreasing|dedicated|defective|defenceless|defiant|deficient in|definite|degenerated|delicate|delighted|demanding|dependable|dependent|depressing|deprived of|descending|destructive|deterrent|detrimental|devastating|devoted|diminishing|disadvantageous|disappointed|disappointing|disheartened|disheartening|dishonest|disobedient|disparate|disposable|disputed|disruptive|distinguished|distressed|distressing|disturbed|disturbing|divergent|domestic|dominant|dramatic|drastic|dry|dual|dubious|duplicate|durable|eager to|economical|effective|effectual|elaborate|elastic|eligible|embarrassing|eminent|encouraging|endemic to|endless|enduring|enforced|enraged|ensuing|entertaining|enthusiastic|entitled|equipped|equivalent|equivocal|escalating|established|eternal|evident|exceeding|exciting|existing|exotic|expired|extended|extensive|fabricated|falling|fan|fascinating|faulty|favouring|fearful|fertile|feverish|firm|fitting|fixed|flexible|flourishing|fluctuating|fragile|frank|fresh|frightening|fruitful|frustrated|frustrating|fundamental|furious|futile|gainful|genius|giant|gifted|glad|gloomy|gradual|growing|guilty of|habitual|harmful|harmless|hazardous|heartening|heated|heavenly|helpful|helpless|hereditary|highborn|hollow|honest|hopeful|hopeless|horrifying|hostile|humble|humiliating|idle|illegal|illegitimate|illicit|illustrious|imaginative|immediate|imminent|immortal|impaired|impartial|impeding|impending|imperative|implicit|impoverished|impractical|imprisoned|improper|inadequate|inborn|incalculable|inclusive|incompatible with|incomprehensible|inconsiderate|inconsistent|increasing|indecisive|indigenous|indispensable|ineffective|inefficient|inescapable|inestimable|inevitable|inexpensive|infinite|influential|ingenious|inherent|inherited|inhibitive|inhuman|innovative|innumerable|insensitive|insensitive to|insignificant|insistent|instant|instinctive|insubordinate|insurgent|intellectual|intelligent|intentional|interim|intimidating|intricate|introductory|intuitive|invalid|invaluable|inventive|irrelevant|irreplaceable|irritated|irritating|isolated|joint|joyous|jubilant|laborious|lack of|lasting|lavish|legitimate|lengthened|lessening|liable for|licit|linked with|lively|looming|lucrative|luminous|lush|mainstream|malfunctioning|malicious|malignant|malleable|mandatory|marked|marketable|matching|meagre|meaningless|mental|merciless|meticulous|mild|mindful|mischievous|misleading|mismatched|mocking|momentary|monetary|mortal|motivated|mounting|mutual|needy|negative|neglecting|negligible|neutral|noble|nonsense|notional|objective|obscure|obsolete|obstinate|obvious|offended|ongoing|opaque|opposing|optimistic|ostentatious|outdated|outmoded|overdue|overlooking|overwhelming|partial|permanent|perplexed|perplexing|persistent|pessimistic|picturesque|plain|plausible|pleased|pointless|poisonous|polite|practical|preceding|precious|predisposed to|prejudiced|preliminary|premier|preparatory|prerequisite|prestigious|prevalent|priceless|primeval|productive|proficient|profitable|prolific|prolonged|prominent|promising|prompt|prone to|proper|prospective|prosperous|proximate|psychological|pure|puzzled|puzzling|qualified|questionable|rampant|rapid|reasonable|rebellious|reciprocal|reckless|recurrent|reducing|redundant|regarding|relevant|reliable|reluctant|remote|renowned for|resilient|responsible for|rising|risky|robust|royal|ruthless|sad|satirical|satisfactory|satisfied|scant|scarce|sensible|sentenced|separate|shameful|shared|sharp|shining|showy|skilful|skilled|slim|sluggish|soaring|solid|somatic|sophisticated|spoiled|sporadic|stable|stark|startled|steady|steep|straightforward|strenuous|stubborn|subjective|succeeding|successful|successive|sudden|suitable|surprised|susceptible to|swift|synonymous|synthetic|talented|tall|tangible|temporary|tense|tentative|terrifying|thick|thorough|thrilling|thriving|timely|tough|transparent|trustworthy|twin|unanimous|unarmed|unavoidable|unbeatable|unbiased|uncertain|unclear|uncommon|uncomplicated|unconcerned|underfunded|unfamiliar|unfavourable|unfeasible|unfitting|uninterrupted|universal|unlikely to|unmatched|unparalleled|unpleasant|unprecedented|unprotected|unreal|unrelated|unresponsive|unrivalled|unsafe|unstable|unsuited|unsure|untouched by|unwilling|upset|upsetting|urgent|useful|vacant|valid|valuable|versatile|vertical|vibrant|virtual|visible|vivid|void|volatile|vulnerable to|wasteful|watchful|wealthy|widespread|willing to|worried|worrisome",p:"absence|access|accident|accommodation|achievement|achievements|activities|address|adulthood|advantages|adventure|advertisement|advice|agree|aim|amount|analysis|animals|antique|architecture|arguments|arithmetic|arrest|ask|assessment|assets|attacks|author|authorities|awake|award|awareness|baby|background|backgrounds|bacteria|band|bankruptcy|battery|beginnings|benefits|birth|blessing|bodies|boss|boundaries|brake|bus|businesses|businessman|businesswoman|buyer|campaign|cancer|candidate|candidates|car|carbohydrates|career|cases|celebrations|cells|ceremony|challenge|chapter|chapters|cheese|chemicals|chocolates|civilian|civilians|claim|claims|cliff|climb|clock|clothing|collapse|colleague|collection|colours|combat|comment|commuters|companies|competition|complaint|conclusions|conduct|consideration|consumers|contact|contract|contrast|contribution|cook|cooperation|copy|corruption|costs|cough|couple|couples|courses|craftsman|craftsmanship|criteria|criticism|crops|cry|cultures|cups|customer|customers|customs|damage|damages|data|deadline|debts|decorations|defeat|defence|delay|delays|departure|description|desert|design|dessert|destination|details|device|diamond|dictator|diet|difference|differences|disasters|discussion|display|disposal|distance|distribution|document|documents|doom|door|doubt|doubts|dream|dreams|dress|drinking|driver|driving|drugs|duty|earthquakes|ease|eclipse|ecosystem|ecosystems|education|election|empire|employee|employers|employment|engine|engineer|enterprise|enthusiasm|episode|equipment|era|error|escape|essay|event|events|exam|examination|executive|expectations|expenses|expert|experts|exposure|extinction|factor|factors|failure|families|fan|fans|fashion|feedback|feet|fibres|finish|fire|fish|flavours|flight|flights|flooding|flowers|fluids|follower|footnotes|footsteps|forecast|forest|forests|forget|foundation|fraction|fraud|fruits|fuel|fun|functions|funding|furniture|gases|gene|generation|generations|generosity|gift|gifts|glass|glassware|glimpse|gloves|goal|gods|gold|gossip|governments|grace|groups|guest|guests|guide|hair|handshake|happen|harm|headache|heat|hint|hopes|hospital|hospitality|host|hypothesis|ideas|illness|illnesses|image|immigration|impact|implications|incidents|income|infection|infections|information|ingredient|injuries|insect|instructions|intent|interface|intervals|interview|investment|items|jewellery|jobs|journey|joy|judgement|key|kitchen|kitten|landscape|languages|lapse|laugh|layer|laziness|leader|leadership|league|learn|leather|leg|legacy|licence|lie|lifestyle|lift|listener|location|logic|machine|machines|magazine|mail|management|map|margin|marketing|match|materials|mathematical|matters|meal|media|medicine|medicines|memories|message|messages|messaging|metal|metals|methods|migration|milk|minority|minute|modules|month|months|motion|mushrooms|music|nationality|navigation|negotiator|neighbourhood|neighbours|network|news|nightmare|nitrogen|noise|notes|notice|numbers|nurse|nutrients|obesity|occasion|occasions|official|online|onlookers|opinions|opportunities|original|outbreaks|outcome|pace|package|page|paint|pair|pandas|paper|paragraph|parent|parents|parking|participant|particles|passport|path|patient|pay|payment|penalty|permission|phone|photograph|places|plans|plant|plants|plastic|pleasure|pleasures|poisoning|politician|politicians|popularity|population|portions|possibilities|predecessor|predictions|preparation|product|products|progress|project|promise|proof|property|protesters|punishment|qualification|questions|queue|rabbit|range|reader|reasons|record|records|recovery|reduction|reference|refund|refusal|relatives|remedy|reports|reputation|request|requests|residents|resistance|respect|responsibilities|restaurant|results|retirement|returns|review|ride|rock|rooms|ruins|rule|rules|run|runner|salary|sales|sample|scale|scenery|scent|scholarship|schools|screen|sculpture|search|season|seat|selection|service|services|settlers|shoes|shop|shops|shoulders|sick|sign|signal|signature|size|skill|skills|skin|smell|smoking|snow|societies|socks|software|soil|solution|solutions|sorrow|speakers|species|splendour|sports|staff|stage|stain|staircase|stairs|start|statements|statue|step|stones|storm|stroke|structure|student|students|studies|substances|suggestions|sum|summary|sunshine|supporter|surroundings|survivor|suspect|sweeteners|swimmer|swimming|symptoms|systems|talk|talks|target|taste|tears|technologies|technology|temperature|temperatures|terrain|theft|thinking|threats|ticket|timetable|title|toilets|tool|tools|topic|tourism|tourist|towers|traffic|transport|treasures|treatment|tree|trees|trend|trial|tribute|trick|trouble|trust|tumour|twins|universities|university|vegetables|vegetation|venture|version|virus|vision|visit|visits|vitamins|vote|wages|wait|warning|waste|wealth|weather|wedding|weight|welcome|wildlife|win|wind|window|winds|winner|winter|witch|wording|workers|wound|yoghurt|youth",
+d:String.raw`Important@1|(<&O*E&5''*f,&;#H*9)s#K(3,%q)X&q#k'F&O,*<#N&u#J))*b,)b#/#e(o(C&Z'F**|1111
+Significant@1|&0%t*)(t(2)),)]#9(k*b(3*9,&C*D&h#J(t&O,#E*[#>(K(3(t,(A)T(o#Q(t*j)S&u|1111
+Critical@1|&?*s*r))(t*9,#.*o)K*k(K(2,#W%v%C(8''*f,#0%9%d&C)k&6,(.'[)d'F#B*1**(3|1111
+Vital@1|(D)q%o#J(3&O,&5'C#K&;(<#k,&p'w(])+#J(3,(r#U);(K'F*b,*X#^%C(''{#.)]*1|1111
+Crucial@1|'C#W%v)]%C*<,#T#P%a'F(t&O,#^#6%Y(2*k*9,#n#.#b(D#U'm,(Z)b(K&N(e(O&D(C|1111
+Paramount@1|*)'w)K'F(K*9,(J'p%9&@#b(},(8&5*E&;*f'C,&o&<(A(o)T#Q*k'(|111
+Principal@1|(](O*s&5*f(3,*Y*#(u#9&O(3,'%(k*D'&(8*b,'h#>&?#J&O(3,)d#w'{*g*)&p*1#k|1111
+Central@1|%C#H#K*E''(<,(O%Y#E&5'F&O,&p*[#6#J(K*b,&R(R*H*+'G)%,&**M**'((K(_#N'F|1111
+Pivotal@1|)s#k#H*<)]*E,%v%C&;)]#k#W,)s#H#W''(8#k,(.(6*p&D'F&**1**|111
+Necessary@1|)+%o&h(7*k)),)k(}(w'p%9(J,*o%q#N'&(7*',#^&u'h*b(t*9,#v*'%s#')&&<'5)B|1111
+Essential@1|&0);*Y*'*k'&,)q(O'%#P'F&O,)s*<&;#K''%C,#-#.#0'm)k(D,#q(0(o#l#J*b(3)s|1111
+Fundamental@1|&q(r)X(7))&5,(u*r#T*9*b(t,%t*[(r*k(K#J,%a#P(k*b*9(3,'4)q(o&?).&T#m(E|1111
+Required@1|)q#T*D(7(2)),*r#>*)'&'F*k,(u#N#E'F(t&O,)+*s'h(K*k(2,%Y){#d(u(z)6#q(k|1111
+Basic@1|*#&?#6#J(3&O,%o'%#9);*9&O,%q#^%a(8&5(7,)s'C%v#K&;*f,)Q()(o)/#^*l#>)s|1111
+Primary@1|)X&h&C(2))#J,%Y&p*o(2#J(3,#U)K*Y))(t*b,(]*#&0(8*k(2,#v%a(p(r(2)p#N(o|1111
+Indispensable@1|%t&u'%&?'F&O,#N&p#.(7#K(2,(w'm&@(}'p(J,&[#/)b)p)q%C&Z(C|111|&''I(Q#=(E,(S*4#h#J)',
+Prerequisite@1|'w*[(k(7))(K,(r*D)+*s*9&O,)K%Y%q*''&*k,#6*t#%){'.(f#&(0|111|)w&C#n'5)U,(g*U*m)^#L,&L)d)T(F#n
+Strange@1|#^*)#9'&(K)),%v#H#W'C(<*<,#n&E#b#0)k'm,*E(<*<)]#K)s,%W&H)0%9)7%l*U).|1111
+Unusual@1|#E#>*o(2))*9,&q'h#P'F*b*9,#n#U#-#.)k%9,&o)9&['[(T&+)S&n|111
+Odd@1|%t&q(u#J(3(K,#6)X*Y(D(3&O,&@(w'p#b'm(J,*f''(<(8*E%v,&@&{#=)g#W&O)s|1111
+Weird@1|)]'C#W(<)s%C,&@'p(w%9'm(},&@(}(J(w)k#H,%?'?%B%=*T'K%6*q|111
+Bizarre@1|(]&0);#N(3&O,'C%C*<*f#K*E,#k%v&5''&;#H,#4)=&o&6&c&*&}(>|111
+Abnormal@1|%C#H#W)s'C&;,*r*#%a*k(t#J,&h)q%o(K*k'F,'w&u'h*b(K&O,&C)=%9*c*h(Y&6(>|1111
+Uncommon@1|(O#T&u(8))*b,&E)+#0(D#.#U,%t)K#>(r%o*s,)R&_&>'_&R)j*n*p|111
+Peculiar@1|&C*r&0*f#H*9,%9#n)+#.#b'm,*Y&?#9'w&h&O,#z(+'z)/%C%l#W)]|111
+Massive@1|(u%Y&p(8*b(3,)](<*E#W&5'',*[#E(]'&(7(t,(k);%a*''F*k,#Z(z*6*)(_&e(>*e|1111
+Huge@1|#P*o%q&5'F*k,%t%Y*)*b*9(3,(O&C*D(7#J*9,(I)/&s(f'8)i,*_*&(o&q#l'F#X*9|1111
+Vast@1|())n'>)E'T*+,)X'%*#)k&5*b,)q#T&h*'))'F,*o*s#T&C*9&O,'Y&@'*'))_*&(B#i|1111
+Immense@1|#^'h#>*'))'F,*D#E(D(t#J*9,)K);*))k(7*f,&q'%&u*'))#J,&o&l#I')*X&d(o)_|1111
+Giant@1|*r#N%o*''&)k,#6#9)X'&(K(t,(5'>*(({(f'G,&0%a*Y(2(K'F,%G)9%o#C)_#c)/*X|1111
+Gigantic@1|*[#6(u*''&)k,&p)q(O#H(3'F,#k)](<&;*E#W,#)%'*D&1'X'j%1%<|111
+Enormous@1|#U(]#^*'#J)),&q%q*#*''&*k,'w#P)+(K#J&O,)q#>*Y)k(2'&,*'#Z%q)B%t*;*&)v|1111
+Tremendous@1|#K%v#k'C*<)s,&C%a%o*'*k*b,&h#E)X(t*9*b,(k'w*)*'))'F,#v&o(o(p#w#^)q);|1111
+Colossal@1|&?&u)K*f&5(2,*[#9'%(8#H'&,(r&0(k#K)k*f,&P)5'p*/&L(1#M#1|111
+Mighty@1|*s#6*o)k(t&O,(M%G'T*('8(5,*r%q#T'h*b&O,)n())i*(({(R,'t&9)w)>']'D)*'L|1111|'3*;)#)o(z,#0#>(c(#%<,*C)g'='i'*,%S(}%O#z'4
+Compulsory@1|&p%t(](2(t)),''%C#k)](<'C,(r(O#^);(K*9,(J#b&@'p(}(w,){*R(K#w)q#T'{#X|1111|((#q&f(.*s,,%D*P)Z&g*V,
+Mandatory@1|#P#U*D(7(8&5,#N&?*o#H&5*k,#b'p%9(}(w&@,&U(?*B%G'6(q(s*3|111
+Obligatory@1|&@(w'p(}(J'm,%Y(](k'h'F&O,#n)+(D#U%9'm,)()R*N&V)p*l(e&r|111
+Enforced@1|&;#k)s*<*E%v,*s%q#>#J(3*9,*#%o*[(7)k(t,#4*8(o*n#V&N(O&c|111|#w#/#4%Q%t,*_'^&l'B*},*G'r&N)j%?
+Imperative@1|#b'p%9&@(J(w,&q*r#^(8#H(7,(J&@#b'm(}(w,#J*b)h&*#S&Z#8)M|111|,#F*B#f'%#D,
+Sudden@1|);#T#N*b(3(t,(u'w(D(8&5(3,(}#b'p(J'm%9,&h#P*D(K(2(t,#v*8(_(o&N(e#m#B|1111|*F*a*D&-%8,%b%'%y&A'b,,#3'K(Q&'
+Abrupt@1|&p)X&C&u(u(2,&?*#%t*b(t(3,#6*)#.&5#J(3,%f*X*j#m%C&p*e*)|111|(r)1'L#8'T,#w#4*k#3&h,&%&T)1'u)Y
+Hasty@1|''*<(<)s#W%C,*Y(O'%*f(8&5,#W'C)]#k&;%v,&o#e#?)Z(o*s#0'4|111
+Urgent@1|%Y%a(r#J*9*b,*<'')]*E%v&;,%C)]'C''(<#K,%v*<%C'C#K)s,&Y#l#J#s#X*))]*9|1111|,)+'6'e)J)l,#J#O#<*o%W,*m(V(z%V%R
+Immediate@1|#k#W%C)s(<#K,%v&;*E#K)s)],&0#E*Y*))X&O,)%&s(M*H)/'G,&^&o#9);&D#B*1)s|1111|%k'E(a'w%>,%}'^'F'Q%i,*v'q(A*7)u,
+Close@1|&R)E'>)/(f&s,%a*o&u(2*k)),''#W*f*<)]%C,#k*<%v)s*E#H,&w(Y&Y*<#J&;(3)s|1111
+Approaching@1|*E(<#k'C*f*<,)K#U(k'&(7*',%Y'w#9#H#J(t,*'')#a(z)V%s'#(N|111|%p*d(3&t*x,#h#D)A&S%k,*f(0)<'}&e
+Near@1|&q)q(O&h&0&O,(I({'8'T&R%G,*+)E*H&R'G'>,%G(R)n)i*+(f,&[*;#S&*&e*e)g*1|1111
+Steady@1|*f&;%v*E(<#k,*D%t(u*k(K'F,)+'%'h)k'&*k,*##T*r(2(K*k,&R(u&o)9(6&{)B(o|1111|%c&.#K#+&*,*b&2&j&5(I,'3(m*O'U)K,%O'A%P&]&}
+Stable@1|&?)K#>'&)k(2,%q(D&p))(t*9,&;''%C#K#W'C,(w(J%9'p(}#b,#9#^#N&n);*o(t'9|1111|(-)b&v)@*p,)L#Z)i)V%>,)'%s*4&q&-,
+Consistent@1|#6#^&q'F#J(K,&6%d#0#n(D#U,(8%v''*f&;*<,(<#W)]%C*E#H,&o*s(o#J);*9'{#T|1111
+Fixed@1|#.#N);(2(K'F,(r#9*[*'(7#K,&C#P*s))(3(t,(8)s)]*E&;*f,(6&c&w(e#0&u'F*g|1111|'S#-(l#g&&,*A&p(^(<#{,%0((%N#b&&,%2'N'j*I'L
+Persistent@1|#W'C''*<%v)],%o'w%t*''&*b,(]#E#9))*9*k,&6#-#n#0&C(D,)))U(o*g*p(E*b#3|1111
+Constant@1|#>&q)K*'*k'F,&0&?(O*''&(K,'C#k)s#W''(<,'p(J&@'m%9(w,&4#v&C&o*8*##R(X|1111
+Regular@1|#^'%#T*'#J*9,&h)X*)#J(t(3,*D&u*[*'*k*b,(I%G)n)i())E,'+){#}&k%o'A'-&o|1111
+Abundant@1|)q(u(r(2'F(3,#P%a)+(7(2*9,*##.*o(7'&(K,)q%o(k*''&)),&8*)&@)M&O*o(r%l|1111|)v)O(''[)W,,,'Z%r'a(P'R
+Numerous@1|%q&p#N'F&O(3,%C(8&5)s#K*f,#E%Y);*k(K*b,#n)+#.#U#b(D,*R&o'1#Q&c*k(o&?|1111
+Plenty (of)@1|#H#k#W)]*<%C,*r(]*Y)k(7'&,*)#>'w(7(2*k,%v(<#K&;(8*f,(.'^(6&+*?'F)p#W|1111
+Plentiful@1|'h*s#E(7'&(K,&6#-#0#n&C'm,#6#P(O(2*9*b,&v'N'@(H%N(@%R#r|111|,,&8(8)=*;*S
+Ample@1|#k'C(<''#H*<,*#&q%a*['F*9,*Y#N)K(2*k#J,&u#9(u(k'F&O,&c(e#0'F**#B)g(3|1111|'M*_'v*L%4,&8#O(5'M*b,)o)s#f&m*I,
+Considerable@1|%Y'%(]*'))#J,&h)X*o*''&)),*s);)q#T(t&O,&p#6%t(K'F*b,#%&o#c*&%q#=)U#Q|1111
+Substantial@1|*D*r&0(8(t(K,%o#^'w#J*k*b,%q)K*[#J(2*k,'h(r#^#H*f#K,){&o&X)T#?*X*s(o|1111
+Copious@1|#k&;*E'')s#W,);(O#U(7(3*b,&q&u*Y)k&5(7,%8)y%(&'(@'.)f%U|111|*3%6&{*z%B,,)H#V(X'@'x
+Amazing@1|%t&?(k(t(3&O,%C'C&;*E#W'',(J&@'p(}(w'm,#9#T&?(7*''&,(S&>*_#Z&o&['2%}|1111
+Astonishing (at)@1|*o#P#6&C#T#^,*#%q*r))(3*k,*)'%&h(K(t*9,#=(p&d%Z(u&>&r#>|111
+Beautiful@1|)]#H%v(8*<(<,&0(])q(7'&(K,'T&s*H(M'G(5,&p*s%a*''&*9,(+&l%9#b&s(>*b#W|1111
+Breath-taking@1|(r'h%o)k#K&5,&;%C#W)s*E&5,#N)X%Y(7'&*',)y%0%X)N%J#6)n&>|111
+Brilliant@1|)](8#k#H*<%v,)%'8)/(R'>)i,(u#>(k)k*f(8,'C''*E)s&;*f,*m%b%V%S&&)F#b';|1111
+Fabulous@1|(r)K*r)k*f(7,(<#K''%v'C)],*D&?%a)k'&(7,)k%)(d#a'z&+#0*?|111
+Fascinating@1|%v#k(8%C#K#H,&@#b'p(J%9(},'h%q(O)q#.#E,'h'E(+)r&>*_&^(S|111
+Great@1|&C%Y)+)k*f)),)s*<)]%C#W#k,&5*E#k#K%v*<,)X&q#9))(t#J,(d(o&y#.#3&*#X)M|1111
+Impressive@1|*E(<#W)]'C&5,#E(D(u(K'F(3,);*o&p(7'F*9,%o#6*[*f*9(t,*_'%&>(u)B&o%t(l|1111
+Magnificent@1|%t*#'w&u)k&O,)s*E&;'C#H'',#.(]&u#J*b(7,&>#*)r%J*6)@'D)D|111
+Outstanding@1|%v&;)s)]&5#K,&h)+%q(7(t'F,#>#U*Y(2))(3,()*+'8*((M'T,*Z%t(l(t&q'9(p#X|1111
+Picturesque@1|({(M(I*()%'>,&0*D'%&C)k&O,#P#N)q&5)k'&,%2)8*P)y#+*K&9&3|111
+Remarkable@1|*)#9*#*b&O#J,(]&h(D(3*9(t,)+&q)K(r&O*9,);&?*D(k*b&O,%f'2'4#='C(>&T)]|1111
+Striking@1|*[*o*r*b(3&O,)X#6%Y%t#J(3,(O%o#U%a*b&O,'%(u'w*k(K(7,&@'4*V&q&0#S#8*b|1111
+Stunning@1|%C(<)]#K&;#k,#P&p#.(8(2*f,&@#b(w(}%9(J,)F#6)Q)K&0&Z%P%C|111
+Wonderful@1|*s#>'w(u'F*9,#H%C'''C*<(<,*)*s#E&5)k*f,(d(.&+(e#0'F&w)g|111
+Spectacular@1|'h#N#U#K&5*f,&0%o#N&5*k(K,#T&0*)(t#J*9,)G(Z##&>#%*_(u%I|111
+Charming@1|(f&s(I)/({*H,#W''#H(<%C)s,&R(I)E'T*H)%,%w%/)H#D)E({%9)7|111
+Alluring@1|*<%v''(8'C#H,#^(O'%'&*b(7,*Y(k)K*f(2'F,#Y'&(.%l'[&D)])M|111
+Marvellous@1|#k*<&;%C(8%v,(<)]*E*<#W#k,*D&h%q*''&(K,(;#b%9#^)2&8%t*o|111
+Hazardous@2|*o#9#P)k&5#K,#T&?*[#J(K(7,#n'm(D)+#b%9,)q%t*s))'F*b,#])0&8*'&p#s*)(X|1111
+Harmful@2|#^(]*r'F#J*9,'h*#%a#K*''&,#n#.)+#b(D%9,*Y#6*r(3'F#J,)0&8&p#s)M)g)K*;|1111
+Detrimental@2|#E&q&C&p*9'F,#n#b'm#.#U)+,%Y&u*s(2&O(3,&8&p#s*e*))M&d*;|111
+Perilous@2|*E#W(<&;)s#k,&q#9*)#H(8*',%q(r'h))(2(3,)&)0(>&8&p)g)M&[|111
+Malignant@2|);(]%a#H))#J,#>(u)X*''&(K,&@'p(w(J(}%9,(v*K'j(%%&%/(j)H|111|%S(V#w*>%K,%T&6(=&n&/,
+Malicious@2|'C%v'')s%C(<,(r#N&?#K))(2,&0'w(O(2))*b,'C)s*E(<#k)],*6&p(>&C#s(G'*)i|1111|*w)v(s)o&H,*S*T#b*>)5,'q#L#_%s(3,&T)[#/#J)L
+Poisonous@2|(5)/)E()(R%G,*#%t)X*''&)),%o*o)q&u'&'F,#P&h*r#K)k*',%p&9(c((#P'<)H(L|1111|(]*C)z)1(#,(t(y&b)}%),(x'{%-)Y#(,#))t).&;&4
+Harmless@2|#W*<(8)s)]'C,&C)K'%*'*k*b,(}'p(w&@'m(J,#6*D#T)k*f#K,)0&8)M*)'[(}#m%C|1111
+Benign@2|*Y&p#^#H))#J,#E*[*s*k&O*9,(k);(O'F*b#J,%Q'#'5)f(+#<%0)%|111|#g&l&(#D%/,#s'i'q'^){,
+Kind@2|*E''%v*<%C#W,#n(D#.%9#U#b,%d&6#-#0#.'m,%C)]&;*<''(8,(^)P(9)g)Q&@&>*V|1111
+Gentle@2|&0&p%q)k(7'&,#>%Y#6(K*')),%d&6#0#n&C(D,'C#W%v&;(<'',&&'A(>(.)Z*?&;*l|1111|(}&j)I%.#z,&8*.(z&2(B,*H#&%+(m)O,*l%#&%#m#4
+Helpful@2|#k%C*E(8#H&5,'p(w(J&@#b(},&@'m(w(}%9#b,)s#k*E%v&;*<,)g'})p&r*g)?)d*p|1111
+Innocent@2|(R*(%G(f)i&R,'p(w&@%9(J(},#N(]&?(8)k#H,)n*+)i&R(I)%,'t%Q#;'_)F*))g#I|1111
+Naive@2|%a*Y#P*''&&O,'p&@(J%9(}'m,'C*E''&5)s*f,#s&+(')M&I&}(3*9|111
+Talented@2|(M({(5'8)n(R,&s()(M)n%G)E,'G(5'>()'8*+,'G'T'Q'L(5*q(P(M|111|&1))(}%D)-,##*m(i(1#z,
+Gifted@2|'G*H'T(5)%)/,&s)/)n'8*(*H,({)%)E)i(5&s,)i#g)?#q)h)R(;(S|111|)0#Z(p*C'[,%O(]#I%}*O,%3#k&R#?']
+Skilful@2|*+(f(R'>*()i,'w'%#9*b))#J,#-&6%d#0#n&C,(@)6#d)X#q*R)g)m|111|'V'F(V#L'S,'K'-#u*'(E,
+Capable@2|%d#-&6#0)+&C,%G&R(f)n'G({,&6%d#-#0)+#b,#s(>&{&I%f*c*j*<|111|,)L'R'e*I'%,
+Proficient@2|#-&6#0#U#n(D,()(I'T&s*+'G,%d#-&6#0#n#.,)D#6(N#%&m%Z)B&>|111|,%5*))8'w'J,
+Versatile@2|(M*H%G)%'T'8,*D*o)X#K(2(t,%Y#E&u*f#K*k,'>%5'h&G*q#_*P%F|111|*c(L%S##%4,%((n'T(r%y,'t%c#1*X*L
+Competent@2|({)E()(5*(*+,&E#0#U#n)+#.,'>(I(M(f&R*(,)/*H&s)n)E(R,(7#](t&5)i)g)r(A|1111|(#)b%k#[(D,,'m)w(0&W%q,%5&d#q&D&>
+Famous for@2|'p(J(}(w#b&@,'p(w'm%9(J&@,(}'p&@'m(w(J,%5*['h'<&J(R%6(P|111
+Notable for@2|#b'p(w(}%9'm,'p'm(J%9(}#b,(w&@'m%9(}'p,*J#]*t#a*A)g(X'z|111
+Well-known for@2|#b&@'p(w'm(},#b(w(J(}&@%9,(J#b%9(w'p&@,*0*F*J%N'i)0*A(6|111
+Renowned for@2|#b&@(w'm'p(J,&@#b(}'m%9(J,(}'p(J'm(w%9,(s*J'3&#(6#6&w(-|111|#j*L(U,&c#j(U*L,%%#j(l(U*L
+Celebrated@2|()'>(I({&R'G,&;(<(8'')]&5,*#)K);(u)q*[,&w'}(e&Y(E&}'{#3|111|)K%U))'C)f,(H)Z(G'()?,#;*;&_*P'0
+Leading@2|#T&h#E(2(3&O,#k%v'C%C*E)],(f)i%G'T)/*(,(M'8(R)%*H)n,(p*c#^*<('&r*1**|1111
+Prominent@2|&s'8(M&R(R'G,*)#^#P%Y'F&O,&q(r#>&h&O*b,(5)E)/'>(I*H,)(#2(b&w&y*N*l(o|1111|&x)e%;%g*>,&H(]%J'P)v,)s&z%t'X)p,)F#%'-%_*'
+Distinguished@2|()({%G)%(5)E,#W'C)]%C&5'',)i(M)n)/*((5,%J(J'E'@#4(%'7*+|111|*R%A#r*r'A,#Y)?'b&v%U,*J(R*?*i)x
+Prestigious@2|%o(k(r(8(7(t,*Y%o#6#H&5*f,*<*E'C%C%v#W,*%*=#5(m'T)[*B&x|111|%e)X)C(v'1,*s(O'8)g*x,(@&X'_#;#2
+Illustrious@2|&;)s(<#k)]*<,*+)%%G'8)E)i,(f(I({&s()'G,#2'f)I%v)P%J%S#Y|111|*m)#*6'Y(Y,(j'4%t'=#T,
+Eminent@2|'T'>(R(f)/)n,*+&R%G'T(R(f,'>*('T(5%G(M,)N']&m)R(8&S(+&w|111|*^'3'L*o(},(&*U&A)e'V,(Z(k*u#Q&Z
+Distinct@2|);&?&u(2*9#J,%q*#*s*k(t(K,#9#^*r*f#H*9,#-&6#0#U#n)+,)g')*n(B#i*_'/&V|1111
+Notorious for@2|(}(w%9&@#b(J,'m(w#b&@(J'p,*D)q)K)k*f(8,#Y'p*e)g))#m&;#B|111
+Infamous for@2|'p%9&@'m(}(w,%t'h(](2))*9,%9(J(w#b'm(},*d&P(j'f*-%)%A*f|111
+Lucrative@2|'G*+)i(I({*(,'w&0%a&5*'(t,'h*))X'&(2(K,'p%9(}(J&@'m,*J(H&I%f(p#T#l*9|1111|(x*0)o*.*v,'E%W%s*-%f,'n%P&o'e)b,
+Profitable@2|())%&s'G({*H,*o&q'%*k*'(K,#b&@)k'p#H(w,*J(7(H(I(z(t'W'-|111|#R#f(a#J(u,*S&##C(3)E,
+Gainful@2|(k#>(O(t&5(3,(<''#W)s)]#K,#T(u&p&5(K(2,(6(S&w(t#Z*])B(k|111|%8#A([%V)9,&@'M%/#W(d,#A%Q'&%8*t
+Fruitful@2|&;#W%C#k%v#H,#W&;#k*E%C(<,(}'m&@'p)k(J,*<#k)]*E'C)s,*M)M*Z&?#=#^#N)q|1111|)D(z#X*g%D,#D%1'Z*V&w,,*b&#*D#K#_
+Successful@2|#W&;%v'C#K#H,'8*H)n(5())/,#-&6#0#n&C(D,#N%t(k(2(3*9,&{&y#O'4)h#8#.)s|1111
+Profit-making@2|&R(M'8)i)%'T,%t%q(O(3(K'F,)q'w&p(7*k)),&#*R'-)9&p(>(G*O|111
+Thriving@2|(f&s'>'T%G(5,(I&R(M'>*()n,*[(r*D*k'&'F,#<#O()(>(G&7#&#'|111|#v(S*T'U#O,)-'n)C'R#5,
+Flourishing@2|*[(u%o)k'&(2,'h*)#E(3(2*9,#^&h)K%a#N'F,#&'r&I##(l(O#T'{|111|#<&-&})X(o,&0%m'<*X&*,
+Recurrent@2|*Y%Y*s*k*b)),*r#T#>#9(3&O,(](O*)&5'F&O,)&)e&g&p(-(>*?)M|111|&W)d#l&C(;,&D)3*}%x(A,)_*k(E&h#=
+Repeated / Repeating@2|#P*o&q(8&5*k,#6)X'w*f(7(t,'%*#&?*b*9&O,*4&w%T&p*)(>)M)m|111
+Ongoing@2|&0);#^(8*k&5,&u)q*r(K(2(3,*<)s(<*E#W%v,&u#6%t*k(K(2,#O*R%q'W#v)d'w(T|1111
+Continuous@2|#>&q(k(t#J*k,&p*D#T(7'&#J,#P'%&0(t*b(2,(]&h*Y))#J(3,&p&8#s(A)M&7)m#Z|1111|*v'?(-*J#A,,'%#X&Y)L&>,&t%R(D#D'J
+Non-stop@2|);%o)K(7&5(t,(u#9*[*''&*b,%9(}(w(J'm'p,#[%d%&(L%L'X't'H|111
+Uninterrupted@2|#K'C%v%C*f#k,''&;)](<'C%v,*o#N(r(7(K'&,)=&p*)(B)Q);#.)s|111|&T(.*;(g*[,)F#3'K*k&',
+Little@2|%q*##N#K*f)k,#E%a*s*'))&O,&;#W*E)s(<'','h(r)X(t*k*b,)3(e)p*g(3*1**#B|1111
+Few@2|*+({)E*H())i,%Y%o#>(t*k(3,*)&u&C(7'F*9,*<#H)s(8)]#k,(q#*&F#O){&T(3|1111
+Small@2|%t#T*r*'))#J,*+'8&s)/(R)E,&?&h'h(7'&(t,'G'>())E)/(f,)e&g&p'*')*e#Q#%|1111
+Tiny@2|*D(k);*''&*9,#9*[&p'F(K#J,*#'%'w(K*9*b,)%(f(I%G(5(M,)e%o*M*))D*5%I')|1111
+Meagre@2|)q&q#E))(t(K,)X*Y#.(7(3&O,''*<#k(<)s%v,(u*o(D)k*'(7,(H'5&##]&g)e'o)V|1111|(6#/%O&.%<,)>#e&K(q&{,(6)z#&#7)+,*&*9(Z)*'H
+Minor@2|(]#^&p(8*f*',(O)K&?%q(3&O,%a*s%Y(t(K*b,%C#H)]*E#K#W,*?(>&*('(_'{*p&r|1111
+Slight@2|#U#P(](2))(t,%C(<#K'C#k'',*r%q(k#H*f(8,&0#T)q*b*9&O,&8&p)B)M#s%l&N(B|1111
+Slim@2|#6'h#U'F(2*9,&R*(*H'8)n({,#b(}'m'p(w%9,&h&?#6)k'&(K,(t#O#s)M'^*n(l&V|1111|(I%2#v(Y(&,(6*s'X%g&_,,(6*d(i&.(H
+Subtle@2|#9&C(r*b(3*9,#N%a*o(t(K*9,(u*#*))k'&#J,*D#.(D#K*f(7,&8&p#s)M%I)B)T*n|1111
+Negligible@2|%o#^*[*Y'F*9,#>)K#P#K*'*k,#b(J&@%9(w'p,&u#E&q*'#J)),)e#s&p%I)v*e(B)B|1111|#v%}&@#8&u,#b&o*x&2'?,'W&E'u,#s)q&)'S)3
+Trivial@2|%t%Y)+&5))(3,);)X'%*f&5(2,(O#U*#&O*b*9,)R)M&{#i)7))*h*?|111
+Insignificant@2|'w)K)+(8(t#J,#b&@(}'m(J(w,(}%9#b&@'p(J,&s(I&R%G*H)%,)e&g&p')'*(D*e)M|1111
+Unimportant@2|&0)X*r*k(7)),%9#b(w'm'p(},);#>#.'h&O*9,&[)M&?#l'C&o)]*9|111
+Valuable@2|&?%Y%q*k(2#J,*<&;*E)]%C%v,*[#^*o*k'F(t,(r&0#6'F&O*9,(t%q)K#%'1*k){%t|1111
+Invaluable@2|''&;)s'C)]#W,#b&@(J%9#H'm,(<*<)s''%v'C,(k%a(O'%(3&O,'z)g#%&?)q#^#>){|1111
+Precious@2|*s#T'w'&(3*b,*D#N#9(u'&&O,#H%C#W'C*<)],&;)s#k#W(8*E,#L'H%N(z#a*)&+*?|1111
+Priceless@2|#E*)(D*k#J'&,''%C#W#H(<*E,&h&q%o(7#J*9,&'(S#Z&@*])@(0'8|111
+Irreplaceable@2|&C*s'h(7))'F,(]*r*o&5*f(2,&@'p(w(J%9#b,%R)2)e*.(U*k%P(t|111
+Inestimable@2|%t&u*Y'F(t#J,#P%Y*[*k(K*b,&p*#)+))(7*k,&#)e(U*J(6*s)D%}|111|(-'O#W)u#h,)_&h&'(E#=,)<&{()*8&O
+Incalculable@2|&u&q%t*'(2'&,)q&?(O(3&O'F,*D(D)X(2(3#J,&g)e'*&8&p*))M*e|111|)f#-((%4)n,*w%k(u%5)?,)R(0%@&O&L
+Prosperous@3|'T*+({'G(R(I,)i()(M*+)n&s,*)#E#6&0#.&O,&R'8)E'G)%(5,#?';##*#*.);(C&T|1111|(B'{'&(H&V,(P#;'*(B'D,*o%X'j)Z'1,&('((V#;(x
+Wealthy@3|(f'>&R*(%G'T,(R)i'G)/'>)%,)E(M({*H'8%G,'f&#*()(*a&.##*#|111|'3&<)Y*<*>,#a'o%E%T*G,
+Rich@3|&6#-#0#n&C(D,&h#^'%*f(8(7,(R&s()(5'T*+,#T)K(]*''&'F,)t%D)X)2*M*Y#i(G|1111
+Affluent@3|)n)i*(*+)/(R,(f(I*H*('T)/,(I'G(M()&s)%,#i(G##*#)Y#/){&+|111|)Y'4(}))*M,(n*c%O&8)e,({*N%H%q&W
+Well-off@3|&R(f({'>'8%G,)n*H&R*((I(),(}'m&@(J%9#b,#n(5%i'f%S(?)J#K|111
+Flourishing@3|%o%a(u)k'&(2,#P#N&p(3(2*9,(r*Y);*[)q'F,#&'r##&I(l#T(O'{|111|&0*4#<'w)X,#2%J*?%s%L,
+Thriving@3|)E&s)i({(f(R,*+)i)/(M'T(R,#9#.(](K*k'&,#<()#i#&##(G&7#'|111|))*T(a'*#A,#4*.&#*S#O,
+Blooming@3|&p#N&C)q#P&O,(k#U*Y(7(K*k,'w)+&q)k(2'&,)^'f*F*S)t)k#*&-|111|'v'C(L*W*-,%d's*#(<'H,(s#m(r)7(9
+Instant@3|%q*s(u&5(K*k,*o)X#>))(7*b,'%(O(r(t*b)),*));%a#T'F*9,*o)v)3#^&u*<'9%C|1111|%p&F'%'c*J,%K((&w%'#b,,*P#Z*I#-)5
+Quick@3|#k(<)]%v#H#W,%t#6'w(7(t(K,&E#0#n#U#.)+,%v#K''*<'C%C,*Z(f'A*p'-#3())&|1111
+Rapid@3|%o#>&?*k(K'F,'h&h#E))(2(3,#k*E''&;'C#K,*r*s#^#J(t)),*U&.*X&u(Y&D'{#X|1111|#w'v'P%W(p,,,(%(]#w&Y#Y
+Fast@3|(k&u*##K)k*b,*D#9%Y)k'&*k,)%(I(R%G'>)E,)K(D#P*b#J(K,)B#&(k(7&Y#/%I)K|1111
+Swift@3|)s%v*E%C(8#k,*<&;)s)]#k%C,%Y);'w(t*9(3,*p*o#3%C'['('C#T|111
+Prompt@3|#9*Y&0&5*'(7,*r#^*)))(t(3,(<''#W%v*<#k,&;(<*E*<)s#K,(x)6#e*p#3*o#g&c|1111|'G#L%a*_(D,,,%x*{*0*U&X
+Various@3|%q)X#6*f&5'F,&C#>&u&O#J)),(r*D&p*b(K(3,'C(8#H*<&;%C,''*?*U#8(-*o'z&0|1111
+Varied@3|)]''%v*E(8&;,#N'%&h&0*#&O,(k*[#T(2(K*k,*&#8*o#]&V'1*k)/|111
+Diverse@3|(u#U*s(7*b(t,'G(5)%(M({&R,%t'h#E#J*b(t,)n'>&s()*('8,*&(f)X#i)2&l%s&e|1111|)_#u'K*'*k,'F)W)=('&<,*h'z*Y&i&e,*h*8*2(+*e
+Divergent@3|)s'C%C#k(<#H,)]#H#W'C(8'',*<#K#W'')s%C,*&#i#8&['z'8*k'}|111|%H&k)R&e*K,'})T%H);(;,
+Assorted@3|%o(])q'&(7*k,)K*o%q'&#J(7,(O&q%a*'(2'F,*['0*T)8&j'e'k(q|111|'h&3%u%z*A,)t(='h).(y,)2(t*A#?(y
+Miscellaneous@3|%Y#9(u*9))(2,#^%o&?)k*'(7,*o)K(O'F#J(K,'N%U%D'e#r%Y'.(n|111
+Separate@3|(])q%a*f)k#H,*)&u)+&5*k)),#-&6#0#n#.#U,'%#P);&O*9#J,)c&s*k#}(_&*#J&T|1111
+Versatile@3|(5'8'G)i)/)n,(r&p(k#K(2)),#E&C&?*f#K'&,'>*P%5&G#x*-#_&K|111|&T'((R(d*6,&1*[*l#s&*,(%'a(n)L*T
+Different@3|#N'h%t(3'F)),)s(8&;#k*E(<,#-&6#0#n#U#.,'w(D*s*b*k&O,&n(}#S%C%P'C&T&Z|1111
+Novel@3|#W&;)](<#H(8,%v*<&;)]*E'C,)X&0#>(7'&(K,&q*Y#T#H&5(8,)Z*o*])S#3(>#s#X|1111
+Innovative@3|&h%q*r(7(K(t,*##>'%(3'&(7,#6)K)X*b(t(2,%C#W*f*E*<)s,)n'&#8'A*p&w*o&7|1111|)x#&'B&l#o,'6%x)b#q)i,({*Q&W*u)w,#4#u)_(Q'I
+New@3|*s#9(u&5#J(t,*D)+#T*b(K(t,*[(D*D*''&(2,#E(k#6&O(2*k,#r&#(Z*&#d(]*?)X|1111
+Fresh@3|(r&h%a)k*'(7,&0*o#^(O);*b,*Y&?%Y)k*9'F,&C&u*[)k*'(7,#@)w)8(V(((@)k#z|1111
+Latest@3|%v(<*E&;%C'',*)*#&q&O(3)),#P%t#N*f)k'F,'h&p)q(3&O*9,(R#&'i#O&w()(]'A|1111
+Unique@3|*r#P#U%t'F*9,(w'm'p(J%9(},#n#.(D)+#U'm,%o(]%q*k(t(K,&w#6';'w%}){)3*V|1111
+Unprecedented@3|'w&q*s'&*b(7,(]%o*Y#9(3*9,&C)K*[))#J(3,&0#>#^#J(3(2,*p(U%s*e#3(6'r(X|1111
+Unparalleled@3|&?&p(u&5(K&O,*#*o%q(k'F*9,&6#-#0#n&C(D,)G(S&w#6'w';##&V|111
+Unrivalled@3|'')](<*<#K%v,%Y);'%#J(7&O,'h%a)q&p&O*9,(f#8*o#&*s)K*.(k|111
+Unmatched@3|#N#E#T))#J'&,'C%v#k#W*<)],&6#-#0#n#U#.,'3#8(6'z'r&>*o#&|111
+Matchless@3|(O*r&h*D*f&O,'w&u'h)X(t&O,#k'C#W''(8*E,'m*S*A#i*t(f#a&w|111
+Adverse@3|*Y&q%Y*b'F#J,(r(k#^*b))(3,*)#6#P*'*k(t,)s#K%C'C#k&;,*o*p)&'5(T'/%l&n|1111|)w&i#l*Y)H,,'K)_*'&h(E,)_'K*'(E&h
+Harmful@3|*o)X%t*b#J*9,&u&0&?#K*''&,#n)+#.(D#U'm,(](O%o(3#J'F,)K*;'/(T*o&n)0%q|1111
+Damaging@3|#9'w*))q'F*9,#n)+(D#.#U#b,%a*s);*k(2(K,&e#8*e*o)K*_*c(l|111
+Negative@3|#H%v'C#k)]*E,*D#>#E'F*b*9,(<#H(8*<)s#W,(}&@'p(J(w%9,)&*U)0)S#l).(}*b|1111
+Destructive@3|(u*#)K*[%q&O,%C*f&;'C(8#H,%v(<#k*<&5)],(O&6)=#f&e#3(r*h|111
+Detrimental@3|#6(r#T#>'F*9,#n)+#.(D#U#b,'%%q'w(2#J(3,(B*o*e*;(p%l&d'(|111
+Disadvantageous@3|#T'h#9(t(K*9,#N&C(k)q(3(t,#n)+#.#U(D'm,*o&?#0&Z#T(E'F#S|111
+Deep@3|)s&;*E%C%v*f,''#W)s)]*f(8,&h&p(O)k&5*f,#K(<#k)s(8'C,'_(1&M%O'H(4'j%%|1111
+Bottomless@3|%Y)X&?&0%o(2,(]'%%t&h);'&,#E*s*Y(7(K(2,#@#L%N&m%D)B(]%s|111
+Profound (impact)@3|*r)K&q(u'F*9,&u#N*D*b(K(t,*[*o*r(r&O*9,%C#K''(<#H#W,#3)?*<'C#k#X*9(o|1111
+Neutral@3|'p(}(J#b(w'm,*H(5&s&R)%(f,#^*)(r(K(t*9,#P'h*D*'(7'&,(B)D##*n'4#/#m(E|1111|,&x(-#s)i'%,%e&*'P&m&},(c%r#-&Y)n
+Impartial@3|(f*H'>'8*+)E,*<&5#W'C'')s,#6&u%Y(8*k*b,)6&w%T*4)_*n#e)i|111
+Unbiased@3|%v)](<#k*E*f,%v#H&;#k#W'',%a)q(k))*k#J,*p(/*o)T'%&m'1)j|111|*^)0%##I)q,#t*1#P*n,'G*T(c&o(/
+Unprejudiced@3|&;%C#K%v*E#H,'T)E)i(I()*(,)])s''&;*<*E,)f)F%0&y*p*<&D%9|111
+Objective@3|*Y)X);(2*k(K,&C*)*r))(2(3,%d#-&6#0#n#.,*##6(r*k(2#J,(Z#e(/*6*U*p#8*e|1111
+Fair@3|*[*o%a(8*k(t,#E#T&q(t(2(3,(<#k#W)s#H'C,&@(}%9'p(w#b,'5(6#O#Z(/*e#d%I|1111
+Indifferent to@3|&5#K)]'''C*<,&@(w'p(J#b%9,%t#9'%&5*f(8,)R'##8&e*e*5)j&+|111
+Overlooking@3|(}(J#b&@%9'p,'m(J(}(w&@#b,(O&h#^&O(3#J,&e&l*o)9)b)T(A#]|111
+Neglecting@3|%9'm(w&@(J(},%9(w(}'m'p(J,&@'p%9(w#b(},'f*')j*6#%){)b*l|111
+Unconcerned@3|%d#-&6#0&C)+,'p(J(}#b'm&@,%d&6#0#n(D&C,&H&{)7#/&+#s&;#B|111
+Insensitive to@3|&p#N%o(]&O*9,#P(u%q*f&5)),%C(<*<&;)s%v,'p&e*e&[*5*c(}&T|111|,(z*_*s#7%x,#h)5(O&j*w
+Unresponsive@3|'m'p%9&@(J(},#n)+#U(D#.%9,(M'G)/*+)n%G,*N&e#v*R*e'5(X&<|111|'W&E'u,,&-&f%e*D)u
+Untouched by@3|#>)K*r)k*f&5,'p(w'm(J&@(},%v#k%C#K)]*E,(8*(*f&.)a*e##)7|111
+Careful@3|%d&6#0&C(D#n,*s'w#^*b(2'F,''&;%C)]'C#W,'T(5(R({(M&R,*Z(k))#N#Q%q'^#c|1111|,(z*B%W(S'b,,(%#w%t&_'%
+Cautious@3|#K*E(<''%C)],#K%v'C&;*E(8,%d#-&6#0#n&C,'&(T#}(K&q#N(t'9|111|)p+#'Q(9%/,&a'*&s*-%Q,
+Watchful@3|)s*<(<'C#H%C,#H#W%v*<)s#K,#b&@'m%9(}(J,%n%**G%M#(&%%.)5|111|(w&7&U#E#%,(w)%&7#E#%,
+Alert@3|(w'p&@)k%9(},)+#n#U#.(D#b,'p(w)k%9#b'm,*U)a)7%a).(r(2&8|111|,(>*H)^%+,
+Meticulous@3|#k)]&5*<*f(8,&?*##>))*b(t,&p%a);*k(K(3,%d#-&6#0#n)+,#'*R'^&d)U#Q#}(e|1111|,(w#u)_'K*k,*m#o*i)X(.,
+Attentive@3|'G)i({'8'T)%,&;(<#H*<&5#W,)+#n#.(D#U#b,%w#q#}'[&y(K&c#l|111|%1)f&l#r)L,)=#q'[*P'U,
+Temporary@3|&0&?*s(7))*b,#E)X%t(7))*k,#H%v)]#k&;(8,''%C&5#H*E)s,#e)n&k)D#8*o#Z)B|1111|&&&@*W&Y%>,'P*V'M#R&u,*r&S'4(a&o,)F&'#=
+Momentary@3|'''C*f)]*<(<,)K*D&u(8&5(2,&;'C#k#K*E*f,%W)R*p&e#3*e*X*V|111|&((p&5)n*b,%*#%%_'K(Q,)p(C&5#1#2
+Brief@3|#K''#W%v(<#H,#N%Y#9'F(t(K,#W#k)s*<#K(8,'p(w&@)k%9'm,#p'S'n'x(8*0'_*F|1111|*6&%*o&9*<,'v'Y*;'Z#I,%#(d)Y#8&g,
+Interim@3|)/*(&s(I()*H,*E%v'C%C#K*<,*[%q&h'F(K(3,*F'6(x(8%_)9&5#?|111|'X'6#-#F(A,%r(x&m%x)E,(]*{)s*7%D
+Tentative@3|(k'h)q&5))(2,)s(<#W#k&;*f,'w*#(O(t(K&O,#0#w%f))#3#V(E*g|111
+Disposable (product)@3|*Y&q#6)k#H'&,(]#N#>*')k(7,(u'%%o'&(7#J,#T#P&0))'F(t,*A)2*N*&(B*'#i(U|1111|'z(0(+*e(F,'z&{)r*Q&O,,'N)o%N#v*S
+Clear@4|)]%C*f(<''*<,(w#b(J'p&@'m,#k%v(8*E'C'',)q*o%t*k&O#J,(O%l*X#0(T*U(}#s|1111
+Explicit@4|*)#E(k*'(7*k,(}&@#b%9(J(w,(u#P*Y*b(3#J,&0#6(r&5(8(7,&X'*(f)Q*t#C'%*s|1111
+Apparent@4|&?&p#T&5*f&O,(}(J(w'p'm&@,(]*r'w*9&O(3,*M(_&^#9&D&}*e**|111
+Obvious@4|*[%Y)K*f&5*b,(O*#(r&5*f)),(}%9#b'm)k(J,(w&@#b'p(})k,(/(_'(#T&*#X*9*o|1111
+Evident@4|'p(J%9(})k(w,#W&;(<'C*E)],#-&6#0#U)+#.,)Q)=#%*V*])m&{'z|111
+Transparent@4|'%'h*s*''&(7,);*)#9(2*b)),(f'>(R)n*(&s,'/*R'5(.*X&I))*j|111|#D*J#O'O#h,#C*d#<)L'J,*x(A)V'%*v
+Lucid@4|)s%v''&;)]#k,#W%C*<*E#K(8,)]'C*E%v#K(<,)s%C#H#k'C&;,&['['4%C*p&;)]#W|1111
+Hostile@4|#H%C*E&;''#W,(u)X*D*'(K&O,#n#U(D)+#.%9,&h%q#^*##N(3,)Y(K'9*b#X#3)s|1111
+Aggressive@4|%C*<#k'C#W)s,*+'>()'G)/*H,&q&p);*D*9#J,%a#^&q'&'F)),'A)U#N)p#m(>&r#X|1111
+Antagonistic@4|#K''#H*<(<#W,)E'8(R'T%G(I,%v(8#k''#H&;,&8&6*b&e'C&D#W&y|111|&P)W'q&-(D,,)P%B&6).&4
+Belligerent@4|)s#K)]*f*E(8,(5)i)E(M(f%G,#b'm(}'p(w%9,*a&.*8)/#V#9*b)]|111|#>#'%a'G&0,%T&4*G*]#k,
+Inhospitable@4|*o#P&h*k*9&O,%q&u#E*''&(7,)q*[%Y(7'F*k,'})K&m'C)9'r*c&0|111
+Random@4|%o*s*Y(K(t#J,&@'m(w(J#b'p,%o&?#>(K#J'F,(](k%a*'(3#J,%R#;&#(I'Y(n'+)Q|1111
+Haphazard@4|*o*))K'w&0&O,*r'h#E(2(K*b,#T#9'%(7(K*9,)/*l(C#J#8&;)]#W|111
+Accidental@4|%t)X*Y&5(8(3,(O&u*s*''&)),*D(u'w&h(r%a,(k*['%&5(2*k,(O(u%T%Z#Q#V#8#w|1111
+Incidental@4|#6#^#9)k*')),)q%t(O(t*k*b,#U#.(D#n)+#b,&X#Z'/*V)D(k&l#'|111
+Arbitrary@4|)s(<*E%v'''C,)X#6*o#H*f(8,#k%v#K%C&;)s,*#%q#N)k*b(7,*s)V)c)n)a)i)@)r|1111
+Poor@4|({(5*+&R&s)%,#P);#>'&))*9,'h*r)K(2&O)),'>(5'G%G'8(M,*J'-(X)U#I'/(l'1|1111
+Impoverished@4|)n(f(R'G(I%G,%o(]&?'F*b&O,&q%a%o*''&'F,(H*a(U%s'#(D)9)2|111|,'o''(X)>%T,'3(3(j#;*S
+Underfunded@4|)i*('8*+)E'T,#W(<*f%C)]*<,(J(}&@#b'm'p,(I'f(x)(&.'W%t'/|111|']'s(^'m'',,
+Broke@4|&@%9(w'm(J(},'p#b)k%9(w&@,)n()&s)%)i&R,(.(}%P'4#m&Z&T('|111|,,%-'t(@(}#5
+Needy@4|({(M*((R(I&R,'p)k(J(w(}'m,*H)%()*()n'>,%R(d)c&R&s#%#I(;|111|)#)+&P&<%5,,(h']*=({)*
+Humble@4|*)#T*#(t*b(K,'')]#H&;#W)s,&p&0*s*')k*f,%Y&u(u'F(t*9,'^%P'4)3#/(t&y%C|1111|'())&}#m&2,'a%S*6&9)0,*^#0'8&1%-,'l)P%3#B).
+Moderate@4|*Y(]*[*'(3(K,'h&u#>*''&*k,)]%C#K&;*<(8,(k(O);*'#K'&,(G#}*#(l(r%a)Y#=|1111
+Modest@4|)X'%)K))(t#J,%d#-&6#0&C#n,&q#T*r(2(3(t,)q%t*o#P*))k,'^*.(_(l&V*<(Y);|1111
+Average@4|'w%q*D*''&*k,'p(w(J'm(}&@,%d#-&6#0&C#.,#^&0#6%Y)X(t,'Y'.(H%Y%D%N&X%U|1111
+Real@4|%v''*<&5&;(<,&h&p#N&5*f(3,#E%q'h(O&O(3,(r);(k'&(7*k,(-)i#g&6#9*)*o)s|1111
+Actual@4|*Y*#&?)k*'(7,#T#6&q%o#E#9,*o%t#^)k#H*f,'C)s%C(<%v(8,&N*g&e#B#8*)*o)M|1111
+True@4|*E#k%C)]#W%v,%9(J#b(}&@'m,#k''*E*<)s(<,'p'm(J%9(w&@,&b'Q)J*W&G&3%E%+|1111
+Genuine@4|'w'%&p&0*9&O,(])K#N&5*f(2,#W&;'C)s)]#k,*E)s*<(8#W)],&o#J(o&*)M#X&})]|1111
+Authentic@4|%Y#>#9)k#K(7,&u*D*)&5(2#J,*r(u&?*b(K#J,#C&X(n%}(I(7*s'/|111|,*R*s&x&P*m,(?(J*A%q*h
+Original@4|*s)q#P#K'&'F,'C%C''*E%v)],)/(f'T%G()(5,&h(O&q*[*9#J,*V';*5*_)r)/#8&w|1111
+Unique@4|%a#>#N#E'F*9,#b%9&@'p'm(w,)+(D#n#U#.'m,#P*Y(r(7(K*b,%}#6*V';)3'w%t(t|1111
+Concerned@4|%d#-&6#0&C)+,*H&R'8)/&s*+,(J(}'p%9#b&@,#b(w(J'm(}%9,*M#i&+&8#X*b)g(o|1111
+Worried@4|%d#-&6#0&C#n,#k#H(<%v(8*E,#6*o&0)k#H*',&U'<%5%=%g&%#@%]|111|,,%((l#G%;&%
+Nervous@4|(u#T(k*s'%(],)X);%q*b(3#J,#W#k'C#H*f*E,'p#b(J&@(}(w,(g)B%f';*U&Y*p#3|1111
+Anxious@4|%d#-&6#0&C)+,#.(D#U)+#n%9,#K(<%C'')]&5,%('O%Y(g'i*4)V'o|111|,,)g(s&2*^(9
+Apprehensive@4|%d#-&6#0&C#.,#b%9'm(w&@(J,&;'C#K(<''*<,(z)j(O&C&m#&&l*V|111
+Fearful@4|%d#-&6#0&C#.,%d#-&6#0&C)+,({(f(I(M)E)%,&R&{(e&**<*e(')h|111
+Distressed@4|%9(}&@#b'p(w,*+'>(I({*H)%,%d&6#U(D#n#.,&l)@*M*N*c)?#}&y|111|,'x(X)>)]'},
+Disturbed@4|)/'G*+)i({'T,'C%C)s''#k(8,%d&6(D#U#n)+,%L#D(d%R(1'm*+(J|111|%0*['S#5&(,)##(&-'9*a,*H%F%+)O(m
+Uneasy (about)@4|'p(J)k'm#b%9,%v*f%C*E#K#H,*<#W&;)])s%C,%d#-&6#0&C)+,#8%P&6(E&e#B*e**|1111
+Prejudiced@4|)E(5(f&R)i'T,*<#k)]''%v'C,'p'm(w#b(J(},%A&_&.#O*Z)7#/#.|111
+Biased@4|#W&;(8(<&5%v,#H#W*<(<#k#K,(R'G&s()(M*(,&@(J(}(w'p%9,'o)S#l&e*b**#W(o|1111
+One-sided@4|*f)s'C*E#W)],&u*[)q)k*f&5,&;%C&5''*<#H,*s(O(0#})))Z(r(t|111
+Partial@4|'h(r#9))'F(7,&p'w*#(8&5(t,*r%a*D*'&5*k,#U(D#n#.)+'m,#r#C(z%}*s)D%s%I|1111|*V'e&q&D#/,&v&j'F#T#W,#1%8+#&@*r,
+Dangerous@4|(5*H)E&s*((R,#^%Y*o*'(2)),%9'm(w#b)k'p,&q(k(]))(2&O,*;&T*b(>)g*1)]#W|1111
+Risky@4|)n'>'8()%G)/,%v#k*E#W''&;,*)%t&h*'*k#J,#O#k&<#i(k*;&{*Z|111
+Unsafe@4|%o)K);)k*''&,(u'%#>))'F(3,(}%9'm#b(J&@,*A(S'&'/(-&l#]#k|111
+Perilous@4|'C(<(8#H*f%C,*D&0'w)k*'#H,&?#6#P))(2(3,)0)&&[%C&n'C'[&8|111
+Reasonable@4|%q#9*r(t(2(K,)s)]#K*<&;%v,(8)s#K&;*<(<,)K(O%a)k*f&5,&c)3#0'F*g*1*)(3|1111
+Logical@4|'C)](<#k*E*f,*s%o*#*'*9#J,(8%v#K)s'C#k,#W#H*E(<&;%C,&T*1(_('&p&D*g#B|1111
+Rational@4|)]#K''#W#k*<,%C)s%v'C*f&;,''(8)]#H%v'C,*E(<''%C)s*<,&^#8&D*g#B&**1(3|1111
+Acceptable@4|&5#W(8&;*<*E,*Y&u#T(t&O'F,(w(}&@'m%9'p,#K#H#k'C*f%C,*h#m#s&;#3#X*o)M|1111
+Plausible@4|#W#k)]&5(8#H,(<''#k&5)s%v,(}(J#b'm%9&@,#k&[%l*p#s%C&;#3|111
+Sensible@4|*E&;*f(8(<#H,#K*<#H)]'C%v,#N&h'h)k*''&,*E#W'')s*<%C,)n&{){).&Z%l%P#0|1111
+Practical@4|#K&;%v(8#k*f,(r&?%Y*b(K'F,#K''(<#H&;'C,%t)X*Y(7*b(3,%}#k(G(k'w#%*Z)B|1111
+Sound@4|%C)]#W&5%v'',#E*[&p(t*9#J,)s#k%C&5#K*E,)s'C#H#W&;%C,&D(.&y*p)0*)&N&;|1111
+Vague@5|*f*<*E#k#K)],*f(<*<'')]%v,#W(8#K&5#H'C,&'#y)f&K&&)P*4%S|111
+Ambiguous@5|%C%v&O*E(8*f,(<'''C*E&5#k,)q%Y#N(K*9(2,)3).&0&N)L'1&Y#S|111
+Unclear@5|&@(}(w(J'p#b,*))X(r*'*k(7,(J'p#b'm(w%9,)a)j&g*k&c).(/%T|111
+Obscure@5|)E&R*+)%)n({,(8*<)s%C&;&O,*r*##9&5'F*f,&s)i)@#g)7)?)h)g|111
+Implicit@5|)]*E'C'')s#k,&0&?*o'h*9&O,(<(8%v*<#K&;,#f(_'('}&{)b)m'1|111
+Blurred@5|%q#>#^*b(t#J,(k(]);'&(7*k,)q&q#E(K&O(t,)j&c&0#S'#%s'2)Q|111
+Opaque@5|*s*)#^)k*''&,)]#K'C#W)s#H,%a#6*D(2*b)),*P(s*Q(Z#7%Y*t&)|111|&8'=%2*.%K,'{#2'(*6*-,
+Difficult@5|*[)K&p'F(3*9,(D#U#.#n)+'m,%o(u(O*9(3&O,(<)s*<#W#H*f,)i)0)?)d(t#s(E#X|1111
+Hard@5|*E&;#J(<#W%v,''%C%v(<*E(8,#T*#);*k(2#J,&E#0#U(D#.#n,(3&+(e&D&o*9)g*1|1111
+Challenging@5|'%#P#^#H(3'F,'w&u&h*'(K*9,&@(}%9#b(w(J,)Y#>&Z)?&})d)p('|111
+Demanding@5|'')]#k*f(8*<,(}&@(w(J'm%9,'8(I)/(R*H&s,(3*N&I&q*?('#B'{|111
+Tough@5|'C&;'')]#K&5,%t&0#E))'F(K,&q%q)X))*b(K,%C%v(<)s&5)],*8##%P&D#8(C#9&o|1111
+Tricky@5|#W)s*<%C*f#k,%Y(]'h))&O(2,*r&h%o#9(3&O,).&Y(3)S)d(E&p*p|111
+Laborious@5|)q&u*Y*b(2'F,(r&?#T#H'F*9,(8*E(<)s%C#K,)m(k(3#=&?&u)?%C|111|)W&j%m*g'b,(B*0&q)W*r,#r*4#F'F'O
+Fertile@5|%a(u*)*''&*9,#>*s#6)k(7&5,#W&5%v&;*<#K,()*5*8#/*s&D*e)]|111|'C(&#g&<#5,'Z'3'X*W#1,#&(5'D%g#s
+Fruitful@5|'C#H&;*f''(8,#k)](3(8)s#J,&@'p(J(w#b%9,*E'C#K#H(<%C,*Z&^#=)q*M&?(3#N|1111|(z(['0&-&+,#K#o&P#2(a,,#q#;*B'[*?
+Productive@5|#k#J''#W#H%v,)i'T)n(f(M(5,#P'%*[*b&O*9,&#(X(U'()D&m'-)9|111|,%h)w)T*Q&N,)v%i*V#&*t
+Prolific@5|'G(I'>)%&R)i,({(M%G'G'>)n,(O)K(k(t(K'F,)N(8'n'I*^'x%7#_|111|*c'v(i(@)1,,*c'3'v'8&A
+Arable (land)@5|*D%t*o)k(7&5,'w#N)K(2&O'F,*)*Y*s*'(2*9,(]#a#S)2*5%Z&d*.|111
+Lush@5|%Y)X(k*'(K'F,&p(r%q*'&O'F,#T#E#N*r%a&O,%U#r%D&B(]*t'#(z|111|(n)=*S%L%',,%###)g%v(I
+Valid@5|#P&q);)k*'(7,#^'w#9*f&5(3,'C)]%C#k#W*E,#-#0(D#U#.#n,)c)e#w*U#9'F&D*e|1111|)z'G'L#v*w,'a'M'j'G(#,)o*R)?'G#W,
+Legitimate@5|&;)]*<(8#J#K,'T)E(f*H(R'G,&?*D*o*k(7*b,'((_&Y&5&<(3(p))|111|&H*m(.(C%X,*s*{%>*w%Q,
+Applicable@5|(D)+#U#n#.'m,&p#6(]%o(8#J,(}'p#b&@%9(J,&#&7(n#7'i#](k*3|111|,(O%5&&#J)u,
+Solid@5|'h*[(u*k(2#J,)q&0&h(t*b(K,*E#W(<*f)s%C,#e(0#?*n'1&N#9(O|111|)5&.){#D%N,&s(x(])K(9,(I#+#2*L'^
+Invalid@5|*#&u&p)k*''&,%v''#K*E&;#k,'p&@(w#b'm(},)f)3*4)c&0&s#S&Y|111|)+*;)0)D)o,)s*R(A'q(D,'W&E(/'u
+Hollow@5|%t'%*))X(r(O,''*<*f(3#k&5,%a%q(k*b(8(2,)#&Q&1%<*F%F(@%%|111|(%'=(r%c#8,%((c%;&9'-,&a'C#0%t'=
+Null@5|(}'p&@(J#b'm,'C*f#H(<%v&;,(w'p(J#b(}%9,#-*6(g*4)3(u).)c|111
+Void@5|(w(}'m%9&@#b,%d#-&6#0&C)+,)k(J&@'p(}(w,#S&0)T&N&?&n)?#V|111
+Illegitimate@5|)s#k)]&5&;%C,()*()/*+(f)%,%o*[&?))*b#J,*3)c)i(0*5(3#g){|111|'B*F*b'X)b,&f)9#s(v%e,)F'I'K&h&'
+Weak@5|#>*r)q)k'&(3,#W*E)]*<(<'C,'p(}'m(w%9(J,#P*s&u'&*b(3,#S&Y(3&N%a&n'/%l|1111
+Fragile@5|'%#^&q*k'&*','w*##6)k(7'&,&h#>%Y*b*9*f,(F%w(H#<)a)V)=&0|111
+Vulnerable to@5|#K%v'C#W''#k,*Y(]*o))(8*b,)K%t&0*''&(K,&B)V)a)C)j&g'p*k|111|'Z('#7&-)8,%i*7&s'B)@,
+Prone to@5|#N#T(O(t'&)),);#E*o*9(3&O,(k&q*#&O*9*b,(3'[)S'9'C&6&}*b|111|&T#G*[*C*l,(f%I(2(<%z,(O(N*D)[){
+Susceptible to@5|(O*D#E*k*')),(u%a'%*''&)),)s'C&5#W%v&;,(N)a'z*c*k#S).&C|111|'N&2%1#/#X,(s)n%p)-)O,%v#z%y*F(m
+Delicate@5|&h*r);*''&(K,'h%t*D(t(K*9,#P&0'w&5(3(8,#9#6*Y)k(7*',).(A)T*X)_%t*##9|1111
+Collective@5|#H*<)s*E*f(<,%o#9(r*k(t(2,''#k#J%C)]&;,*<(<%C*f)s'',&0&Y#v(3&N*s#}(t|1111|)V&t%/#R)E,#q)?%}'U'i,,'J'w%m#&%J
+Common@5|'p'm&@#b%9(w,)K*[(k#N(3&O,#H#W%v#k)s'C,#H#K#J(8#W&;,%9).'.&8)M*p)s&O|1111
+Combined@5|)]%v(<&5#K%C,&p&u#^)X'F*9,%q(u(]))(t(K,)3*1&e&n#^&o**)s|111
+Public@5|#>&?*s*k(7(t,*<*E#K'C#H(<,*)'h)X))(2*b,(J'p'm&@(}%9,&g)3).&0(/&Y)n&m|1111
+Communal@5|%Y*D);)k'&(7,#T%o*o#E*9&O,)]*E%v#J#K)s,%J(J*c({)2*8*#);|111
+Joint@5|'w&?*s)k*k(2,*<)]'C#W#J#H,*<#H&5''%v#k,*f(8*<''#K(3,'o#?&<#/#V*<(2*g|1111|&8(x*<)I&g,*)#C(c*-)E,&o*d*R(-)x,
+Cooperative@5|*)'%%q*k(t(K,&;*E*f%C#W(8,%d&6#0&C#U(D,).#}(K)Y&^&8);&T|111|,)i)p%k&z*g,#F%L(/)^&y
+Unanimous@5|*E%C#k)]&5*<,)q)K%Y)k*'(2,#-&6#0&C#U(D,'Y)V'o)3'().&Y(G|111
+Shared@5|'C&5(3)s&;#W,&h'h*r(t*b#J,(]&q&0)k'F#H,%Y)3&Y(6'2)B'8&>|111|)=*S%D)p)',(Z%7']'l)Q,)#%a%K(@'&
+Mutual@5|''#k)s*E)]%v,#T*[#9))(2(t,&R'8*H(M(R(),(<*f(8&5&O'',&Y(3#e#}#g(t*j(e|1111
+Eager to@5|%a#6*Y)k*'(7,(u#P#>*k'&*',%t'w'%)k'F*9,#@(i%y%((P'b%d'h|111|%-%2(&*O)Y,)z&8'C#G#0,%O)g%2'{(T
+Willing to@5|#^&p(O*'))(2,#N*#);*k))*',(r#P&q*k'&(K,%^)c*'#f(_).)0#S|111|(G&0%}'e%R,,)F'K'I&h&'
+Keen on sth / Keen to do sth@5|)q)K&h)k(7*k,#E*r%o*'(2)),#>#6*D*)&O*9,)_)U%q%t#l#I)m#>|111|*j*y'p(_*n,%-(H*a*^'1,#u'I'K&'
+Enthusiastic@5|%G(5'T)E)i({,%d#-&6#0&C#n,&;%v'C#J(8#W,(?(s(R'r)k(7&#(X|111|#5(p'b*b&w,&Q%L#F#&)^,(R'(%4'*%+
+Avid@5|*+(5'>(I({(R,%G)n(I&s(5)E,(])X%a(u&O*9,&c'(&l'^(A#I)T)_|111|*c#>#'%-%5,*c'8'v'V*W,)F#u'I(Q'K
+Comprehensive@5|#H''%C*f)]*E,&s)%'>)i)n(),&?*o(r*''F(t,(Z)3).'W&Y&m)n#6|111|&&%>)?*?&m,'U*r&q%W#f,
+Extensive@5|)q#^%t*k(K&O,(k%q&p'&*'(3,#N*s#9#T&O*9,'8*((M*H(f*+,#f'(#6#'*R&X#&*]|1111|'F&j(-&S%J,&F*g%k(S#2,'_*V%e%P*},*x%i*B&x'6
+Inclusive@5|&u(O&h(t))(2,'T&R)E()&s)%,%d#-&6#0&C)+,).#O*O#?(3(k*#*X|111
+Thorough@5|&0*[*#*k'F(K,&u%t&p(t*'*k,'h)X(k#J*b(t,*R(3%Z#c(k)T*Z'1|111|*T&l)Z*D&d,*v'%'^#s&X,
+Large-scale@5|#>*)&u'&*k)),*Y);%q'&'F(K,'h'w'%*b(K(t,#C'%*k%s&c&<'(*;|111
+Wide-ranging@5|#K*f(<&;)s(3,#E&q(]'F(8)),#^&0(r*k(2*9,*k)3&c(_*R*O#]'^|111
+Sophisticated@5|(O*o%o(7'&*k,%Y*s*D(7'&*b,*#(u*r*b(3(K,)/'G'8*(*+(I,&>(K#l'[#X&;#W)s|1111|#Z)u(O)b#K,#O*-'M%m%4,#]*X(1#D(','R#[*))i%G
+Complicated@5|)K#T*['F(2#J,*<#K%C#k'')],'p(w(J(}#b'm,(3#Q)Y))(2#8&?*U|111
+Far-reaching@5|%a*r(](2(3#J,#6*[*Y*b(t(K,#9)q#N))(2*k,*;&0).&Y'(#S#R(3|111
+Open to sth@6|%Y%o#>*k'F)),(<'C)s*<%C%v,&@'p(}%9(w(J,))*R#f(G*M)r#I*N|111
+Sensitive to@6|(O%Y(r'h)K&O,#H'C&5&;#k*<,#b(J(w&@%9'm,'['F'r'z#I#.)M&O|111
+Helpless@6|)n(5'G*H%G&R,'p(J(}%9&@(w,)i*()/(I)%'G,%#)##{%B(d(&#D&E|111|%.*_'<&M&P,,%0#5#w#+#0
+Defenceless@6|(R&R&s(5*+%G,)/'T(f)i({*H,#b&@(}(w'p(J,)=)i%a#S)Q(r&6*?|111|%s)7'<%8#5,)4#N#d*##i,
+Unprotected@6|#P%q%t*''&#K,'m(}#b'p&@%9,(M*(()(R'>)n,%]*3)<(=)t&F'f(I|111|(##/)9)o(g,,%7#i*G''*/
+Unarmed@6|(M'T({)i&s(f,#W(<*E'')]#H,'8'T'G)n)/(f,(n%4(g%A%G*+)C'f|111|&T'3*W(g%t,)+'9'L'a&9,
+Bad@6|)q&p&?'&*''F,(<*E'C(8)s#K,#b'p'm(}(w%9,#^*s&?*o'F*9,*8)=#R*;')*N)K*_|1111
+Bitter@6|%v#k*<*E'C&5,(u#6%a*f(8(K,#P#T(k'&*b*9,&;#k''%v#K)],)R'F)7*p*o)g)M(>|1111|%((}*;*l(N,&a%a'='3(},%b(l)5'D(L,*;(o(3&_([
+Adverse@6|)X&h&u*b#J*9,#N#9*D))(3'F,#E'%*)*'&O'&,#W%C&;'C&5#k,'F'5)&(T%l'/&n&8|1111|)H%j)Q'z*e,,)_*''K&h(E,)_'K*'&h(E
+Unfavourable@6|*Y&0&q*b))(3,'w);#N%q(t(3,*f#W(<)s#H&;,'F#B)e#})S&?'()v|111
+Unwanted@6|(O)K'h#J'F*b,*#)q*)(7(t(8,(k*s(u(t))(K,&l'^)T#I*h%P&Y&Z|111
+Unintended@6|&0*D*#&O(2*9,%t#>*[#6*9'F,(]%Y&q'&*'#J,#R)v(B'1)e*<).&[|111
+Unpleasant@6|&h%o#^*f#H&O,%C#K#W''*f&;,*o&?);)k&5*k,(Y()'r(e%I*<'2&V|111
+Dire@6|*r(r*Y(2(3#J,&p#P#T#J*b(3,%v%C*<)]#H'C,%a#9%q&5))&O,&g*;#N)S).%l*U)d|1111
+Side (effect)@6|)X&u#6*b'F#J,'%'w#N(8&5(3,(k&C*D)k&O'F,'F%a(B'/#N%q'9*)|111
+Natural@6|#E#^(O*'*k&5,%a(r&u(7(2&O,&0'w*Y#J(3&O,%Y&h#>(7(K(t,(e(z'*)r&g)K)e)T|1111
+Innate@6|*r#9'%*[*9&O,)]*<*E#K#W*f,*E)s(<%C'C&;,*V'2'A#k*<(')0#.|111
+Inborn@6|*#*s*)#E#P&p,#T(])q&?%o(t,(<#W#K)s(8'',&/'2&y*l&*(>(3(o|111|(i##)e%Q'v,)2'/%?(M*3,&U&7#3#4(*
+Hereditary@6|);(u)X(8))*b,&q)K#N*k(K(t,%t)q);)k(7*f,(H#;)L(Y&k)9*M#v|111|(j)I'4'A)X,)w'o&K*u)<,*R'X*6'J&Y
+Inherited@6|*o#^#P(K))(3,'h*)*r)k(7*f,&C'%(r*k*b&O,(f(Y#%'))K*5)_'}|111|%0%U%r*a*m,'9*S(m'Z&@,(q)B'@(X&{
+Inherent@6|&?)K(k*'*k#K,#-&6#0#.#U&C,(]*Y%Y)X'F&O,*&#e#T&Z&})h*9**|111
+Instinctive@6|%v#H#k'')s)],*E%v%C)]&;#k,*<)s'C%v#k#W,(Y)=%l&6&D(}(_&e|111|#r*T'b&q)@,&P)L)x*L*),'i)V'u%k#X
+Native@6|'8)E'>)/(R*+,*<#H''(<)])s,(D)+#.#n#U'm,(I'>)%%G({&R,)Y&x)D*&*n*5)/)q|1111
+Intuitive@6|&u#9'w(t#J(3,#T*s&q'&*k(K,*E*<#k%v&5#K,*V)?*9'C&O&o#k)M|111|,(6#o(Y'O%D,&J*1*n
+Mental@6|%a%q#E(2#J)),*E#W#H'C%C(<,'h*#(O(8(2&5,&p*D*o(t*b(3,%Y*6&g)&(A)K)6*#|1111|&j(G*_*s'E,'Q&u*_&X&F,)s'%%m*U*t,(g(S&@#Y*d
+Cognitive@6|#>(u&0(K(2*k,#P*o(](K*k*9,%o#6&h(t*k(2,(6#?&<#c)_#O*<(e|111|&+(()v'c#T,(q&W())6(X,)l#<&>(-'J
+Psychological@6|*[*Y%t))*9(2,*#)K'%#9'F*9,(<&;%C#k#W'','F(B)e(T&n(p).&Y|111|)B*]&i(F)Q,%x'?(C)s%8,)?*r#_#f(A
+Intellectual@6|(O&?*[&5(t(K,(<(8*E'C*<'',&u%q%t&p*9&O,*J(Y*<(0()*X#%%q|111
+Notional@6|(k(u&q(t#J'F,*f%C&;#K)]#H,#N*s%a(K(t#J,#c#C*O%I%}*<'F&@|111
+Scarce@6|(r&0)q(7(2(3,&@(J'p(w(}#b,%9'm#b(w&@(},(H'o(G(r#m#9*e**|111|#@#p#e*2%6,,
+Scant@6|*D)X%o*b))(K,%Y#E*D*k(2*9,&h*r%a(3(2*b,(Y(e&N(K#l&r)U(_|111|#-'P%X&H*D,){*I*v&2&],(**k(E#=
+Rare@6|*)#T);(8))*b,)s(<&;%C*<*E,&u);#P'h'F*9,()%G(M*H(I'T,(Y)j&+&u*?'(&T&r|1111
+Short of@6|#6*o*s)k(7*f,#W#K#k%v&;*<,%v)](<*E'C#K,(d'O*S'_(e(.*?*g|111
+Lack of@6|%C%v#H)s(8'',)]#k#H)s%v'',#>'w#^#J'F&O,*f(<'C#W#K*<,(Y&8);#J(E&T&O&o|1111
+Deprived of@6|&5)]%C(8&;#W,*r#N(]))(t(3,'p#b%9(J&@'m,)<)(*t%4#<)Y))&.|111|&1#g(l'G)Y,)D)J'Z(o)W,
+Devoid of@6|&5)s#W*E%C#K,'h*)(k#E%q&O,''&5)]&;(<%v,)@&y&D#9#k#8#.&O|111
+Deficient in@6|)q*[(u*''&#J,%o&?*Y'&*'*f,'%)X#>'&*'*k,%()n'.(U(I(z&B*'|111|'n'^)i'<+#,&i%j*e(F)T,(#)9'w)'&m
+Inadequate@6|&h&p(D(7*'(K,&0#T&C(7))(2,(J'p%9&@#b'm,(8*<#k''(<%v,%_))'o'5#'')#B(X|1111
+Sporadic@6|#H)s'C*E''*f,#9#6#^'&*f&5,*#)+(D'&*'*k,%A*a)C)%&_*8#Y%_|111
+Absent@6|#-&6#0)+#.#U,)n*('>'8(f*+,(w(J(}%9'p&@,&y(N*?&T'#)@#B*e|111|,&T'G&('9(9,
+Sparse@6|(r&q(O*'*9'F,%G({&R)E&s*H,(J'm&@#b(}(w,(f#;#c(U'+#'*M)9|111
+Credible@6|'C%C#K)s#k#H,)/'8(M'G)i*(,&;'C#W#k(<)],#l&^&T(O#k#T&O&o|111|)Z(3%k*X*P,%N&l(v&)(d,(u%N&y)Z&f
+Creditable@6|(8#H%v#K*f*E,&;&5(8*<)](<,)K%t*)(K(3(2,'F#B(p'(#>#T#8);|111
+Dependable@6|()(5)n(R(M*H,'w'%'h(u&O(3,*s)q&?)k*'(t,(f&(&C(z'-#Z'^#b|111|%<#b){'n)L,)_'I&'#=,(V*i*?&}'b
+Reliable@6|(]&q%Y*#(3&O,*r#P&p*b*k#K,%t#^#E*b*k#J,#9&C);))*k(t,&S)n&(#y()*O%f(/|1111
+Trustworthy@6|)%(5'T&s(I(f,)E*(%G'8'G({,(J(}'p%9'm(w,*f&<)i(0&5&{#e#g|111|'t'-)I(O%4,%b)0'{'1*>,
+Serious@6|(O*[&0(8))&5,#T)K*D&u(3&O,&h(k%a*f'F#J,()&g*?'(#w(_&Y)S|111
+Weighty@6|#6)K#P&0*9&O,)s''#k%C*f*E,%q%o#>*b'F(K,)@&?#8)?#m&o#l*9|111|'t*[%y'j*J,'a%S*.(r(L,'m%=%6(?&K
+Grave@6|*o(r'w*f(2&5,#N*[*D'&*'#H,#.);&?(2*f*9,#W*<'C*E#H&;,)j&5&g&N*h*j(2*?|1111
+Severe@6|)X%t*o))*b'F,*<%v'')s#k)],%C&;#K''#k*E,&h#^#N'&*')),'q%W*8#Y(e)j(Y)a|1111
+Obsolete@6|*Y#>&C(7'&*k,(w%9#b'p&@(},(O*r%Y(7'&(K,*L(a'&)n'3&#%G(Z|111|)1(6#4(I*.,,'X*l&&'6'L
+Out-of-date@6|*))q'h(t#J(K,%q(k%o(7(8*',#E&q)X*##T'w,%Y#y)n(n*O&s'%&S|111
+Out-of-fashion@6|(D%Y(u*s*9&O,'C#W)s*E''#H,&p%a#U)k(7'&,)1'>)O(m'<#A%6&3|111
+Outmoded@6|*<%v)s'C#H)],#9(])X#J(3*b,&u*r#U))(2'F,&S)n#c&X(]*O)&*L|111|#}(7';*%#B,(1%g)1&M#&,)/&R*A*h(0
+Outdated@6|#6(r*D(7*''&,*Y&0&?#J))(K,*<)]#k'C)s%C,)n)r*s&?&k).(K'}|111
+Overdue@6|#W%C#K%v(8&;,#E)+(r(8*9(K,%a#N(k(7*'&5,*F'%'y*B)f#<(Z&x|111
+Expired@6|'%%Y#>)k(7*',(D%o#^)k(7'&,(u#T*)(7&5(t,&f)u(q'k*0&='n(@|111|%2)0#(%O*o,#()0'3%2&9,%-(@%r(c#m
+Old@6|(5&R)E*+%G'>,&C'w*s&q*Y(t,#.%t&h#J(K&O,&;#W(<#k'C%v,%L*<(D)2*_&)(l&w|1111
+Redundant@6|#b&@(}(J'm'p,(]);#P*b*k(t,())/'T&R)E(M,*0&(*O#c(n))(I*'|111|,((#/'V'e)8,(<(^%7#d)m
+Superior@6|*##9*o'&*9*b,#n)+(D#U#.%9,(R)n)%&s'>*+,(w'm%9'p(}(J,*J&s#q'r#?(0(6(X|1111
+Dominant@6|*[(O#E*9(t(K,&p&u)K*b*9(K,'h(])X#J(3*b,''#W*<%C%v)s,*V(0&u#^&y(>#>);|1111|)7*}&V'X#2,(T%1(N#1(1,)n&A&Y'i*d,'?*7(9&d*J
+Powerful@6|#N&p&h(7'&&5,(k*D#T(8(3*b,(<*E#K#H#W#k,(f)/)i({(5(M,)X(B#e);(E#T*o(o|1111
+Controlling@6|(I'8)/'T*H(),(<&;*<*E)]%C,(R)%*('G)i(f,)Y)Z*Z#N#}(2#9'9|111|*T#A#_'B'^,(-&j(#)E%R,%8%i)q&q*0
+Influential@6|&s(I(5)%'G*(,)]*f'C#H&;%C,#-&6#0#n#.&C,%J*<&l*R(N)Q#]'z|111|%A&v&w&H([,#s)p#y*>(/,
+Strong@6|#K'C''(<%C#W,*f''&;#K)s#W,'%)q)K(7'F)),*E(8%v#k'C)],*<&6)?#S&D'C&;#3|1111
+Assertive@6|&5*<#K(<*E#H,(J#b(w'm&@%9,)i*H%G'8({'T,)Y)Z))(Y(k()(0#I|111
+Mighty@6|&?%q&0)k(t&O,)n*+'8&R%G&s,#>%Y#6%o&O*b,()(5*+'>)%(f,%{*I*^#G&z#h%;*7|1111|%{%O(l*^(8,%((}&<*C&9,&1(})g#G'=,%.#''1#G&%
+Robust@6|%t*#*))k(2'&,(u#6#^(2#J)),(O'w*s(7&5(2,*B*F%G*O'W#](X#?|111|(p*.&.#z%W,(a(6%s(V&z,'k'j&S#D%i
+Vigorous@6|*o%a&p*'))(3,#k(<#H)s*<*f,(<(8#K&;)]'C,''*Z&R*R(Y'F'[))|111
+Ancient@6|)n*()/(I(M)E,*[&u%q)k(7'F,*<#W''%v)]#k,'h#P&q'F(K&O,*Y#o*8#a(-)2)e&V|1111
+Antique@6|(r'%#9)k(7*k,*D#6'%)k(7'&,)q*#)K(7*'#H,'E*E%i%G)'(L'c%j|111|(s&8'N%K*6,%0)='8'v##,&a'C'N*O)v
+Primitive@6|);(u*[*k(7'F,)i*H'8(R)/'G,*Y*r'w(3'F)),(f*t)Y)D'F*]'**;|111
+Primal@6|%o#U'h#P)X&O,&5(8#K)s*<%v,%t&h(]#J(3&O,&R(Y)&(-#b&O('*b|111
+Primeval@6|)q&0(D*''F&O,*f'')]#k*E%C,*Y&C#9(K(3#J,%J(G({'z)=*#)2*l|111|'7#9%C%)'),%0'L){)O*V,
+Archaic@6|*f'C*E#W*<(8,*r#>);*b(K(3,#E#^%Y)k'&(7,*T#P)N'i#4)Q)r*_|111
+Original@6|&u*)&q*k(t'&,*9)]&;#k'')s,)E(5*+())i(I,(r)+&?*r*9#J,)r*5';*_)/*V&w#8|1111
+Earliest@6|&5#K*f%v''#H,(R(f())E&R(M,#T(]'w%a'F*9,(G##)3#?(7)G)j#/|111
+Solid@7|*##N%t)k'&(2,*o*s#T#6#J*9,%q(r*[)k*'(7,(O(u*s)k(7'&,#U)f)L#r(]%o#J'8|1111|(%&8#0(x'S,%<'P%g*l*[,(%#m&8#'(H,'+(P(r%]*-
+Firm@7|%C(<(8#W)s&5,%v*<'C*E#K(8,%q)+&q(7'&*',#W&5#H''%v&;,###/#i#0#w%P)p)M|1111|(c)[(((])),(&)E*v*p&),&A#/'V%s&v,'t#('9&M)[
+Rigid@7|*o'h#E)k(7(t,(k(D)q(t*9#J,%a*)&h(t'F(K,%Y&0)K'&*'*b,(T)S')&X#J&m*](A|1111
+Austere (measure)@7|*Y#>#.*k(7)),(<%C*E*f#k)],'%&p%o(K#J&O,(7#]'W&I#J'r#'%o|111|#H&='r#6)j,&1%2*M'_&8,'p)a(_#P*1
+Stern@7|(<#W)]''#K*<,'C&;#H)s%C&5,'>({)/)n'T'8,'#&*&6#V&e*e)h)s|111
+Hard@7|#9&C(k*''&*9,#U);&?)k(t'&,#b(w'm'p(J(},#E*D&h'u*[&v)I%E|111
+Concrete@7|#N&q%t(2*k'F,(O#^);*s(3#J,*E(<#k&;#W(8,#P(k(O)k*'#H,'}%q%a(O&q#>'{#S|1111
+Factual@7|)X*#)+))*k(2,)K)q%a&5))(8,)s%C&;%v'C*<,#y&)'%&k*6#C#J#6|111
+Tangible@7|&u*D#>*k(2(7,&u%q%o(t'F(3,#9#N(u(2(3*9,(H)V'1#Q(U(u#J&k|111|*=#n(b#e)d,(q%o#@(J)H,&p'2*=(b#^
+Empirical (science)@7|&p#.*r*k'F(2,&?'%)X*k(K(2,#6*D&C#K*b*k,(Z#Q(T*6)i(/*X&X|111
+Noble@7|*(&s&R%G'G*+,#U'h(r&O(2#J,*o#T#E(t*k*b,%Y'h*s'&'F*b,)=)e*5*h(e)p&e&T|1111|,'a%O#s)M&P,)z)N%2#G([,*&#V(2'2%[
+Royal@7|*H'>({&s)E)n,#^#P*)*#)k&O,)s*f#k#H%C%v,'Q'c'b'L(5'=(4'R|111|,%('8'L%Q*6,(K'd*@%n&[
+Regal@7|(D%a)q(t*9&O,(<*E)s)]*f#k,'w&0#E)k(7&5,)L%f*s&V&c#0*c%l|111
+Highborn@7|({*('>(5(f)n,(R(I(M({&R'G,)%*H(5&R()'T,'I(5)w'L%3'Q%S*+|111|%c'w'<&0)W,,(t's%d%7(X
+Imperial@7|)%(R*+'>'T'8,*f''#W&;#k#H,*)*[#.&?)k&O,%r%e&b'6)J*%&i'H|111
+Appropriate@7|'C%v%C#W#K)],*Y#6&C))*k'F,'C*<(8)]*E)s,#-#0#n)+(D#.,'C%v*Y#6*<#-#0|1111
+Suitable@7|)/(f)i)E)%&R,#-#0#n#U(D)+,&h*D%Y)k(7'F,(%(@#](.*s#0*j)?|111
+Convenient@7|*E''*<(8)s#W,#N&h&q(7(2*9,&u#>'w#P(u&O,#-#0#n#U(D)+,'8'z&V)3&+&u(C*)|1111
+Proper@7|#K''#H&5%C%v,(k#T(r*[(]&O,#9*r(]*'))'&,'%*Y#^(K#H*',&C#J'}%C&Z*l)]#3|1111
+Fitting@7|&;*f&5(<)](8,(O)K*s&h(k(2,(w%9(}'m(J&@,(@(6(.';&c*l&w&N|111
+Right@7|'C(<%C#k*f#W,''*<#K'C)s(<,)X*o);)k(7*9,)]*<''(3(<#K,(.&5#Z'4#0)p&+)3|1111
+Inappropriate@7|*E%v&5'C#K(8,*f%v(8#J#H)s,#-#0#n#.#U(D,&/#})i*>(0)p)r#m|111
+Unsuitable@7|#-#0#n#.)+#U,%q%o%t*Y*9&O,#-#0#n(D#U#.,*;#b*h#}*?(}#m&O|111
+Inconvenient@7|&;%C*E#k)](<,&p&0#P*k(7(K,&C%Y#^&u%a&O,)j'4#B*))g*1**(3|111
+Improper@7|)q)K*)))*b(3,#k&;*<'C&5'',(O'w*[*'))(2,&L*3'+&((I)6&k)c|111
+Unfitting@7|*o#6(r%o*r(2,*f%C&5&;%v#k,*E#H#J#K&;%C,&c*h*<&6#S*)&;*e|111
+Convincing@7|(8'C*<*f%v#W,#>);#N)k(t'&,#E%q(]'F(2(3,&I#f&*#J'}&N#e*h|111|(Y*<)C)f&],'6'Q)O&]&.,&g(9)f(C%V
+Persuasive@7|*H%G*()n*+(R,*E#W(<'''C)],'%#T&0%t*)&O,(;(G(.#^(O#0)Q*?|111
+Compelling@7|&?*D&q*f(3&5,(u)X'%*k#J*9,)s#H#W%v&;(3,&*'z&^(C#8&p&o*o|111|#O&u)S#T'O,&}'u*P&x%p,(a'_(-)3%f
+Conclusive@7|'h(r(u#J'F*k,%Y&u(k)k(t*b,#b&@'p(}%9'm,(T&I'1#Q*6&*#J)i|111|)?%1&#%r)M,#_)V&t*s*L,
+Satisfying / Satisfactory@7|%C#k)s&5#K*<,)]#k)s#H''*E,'h&p%a(t*b(3,&{&y(E*9*p#s('&o|111
+Arid@7|*#%q#6*k*9&O,'w)q*D(K*b'F,&h)K*Y)k*b*9,#<&-*Y&[)X)S*a&m|111|#w(s%y(n(],*G%T%3*/#p,(i%-)+)1'=
+Dry@7|#9*r*s*9*k&O,&p);*#)k'&(t,%o&q*o*''&)),#b&@(}%9(w'p,)f)%*a'r&H&-&I&.|1111|&1)-*W*F(z,%v%O&%'v'n,&a%{%c*c*l,
+Waterless@7|#T#9%t)k&5*b,#^#P&?&C*'&O,*[*r%a)k*'(7,&h(L*/&P)H%D'@(V|111
+Infertile@7|#E(O(]*''&'F,%G&s(M*('T)/,'%&?&0)k(7&5,#<(^%U'f&('t#U&)|111
+Barren@7|&h#>%q%Y*9&O,#N#>#T)k(7&5,)X%t*D)k(7'F,'e*L'@)C*a(](7#r|111|)#'C'3)1&<,%##>'-'{(l,%('k&5&%(o
+Useless@7|'h)q'w(K))(t,#n(D)+#.#U#b,(J&@'m(w#b'p,(I&*&s(;#X#f*M)b|111
+Pointless@7|(8%v#W*E%C#K,&E#0#n#U(D)+,(u);#N*f))(2,)7*s(2&n).)q);#>|111
+Meaningless@7|(<&;#H(8*<'C,(8*f#H(<)]&;,(J'p&@%9'm#b,&@'C#8&o)g#W(3)M|111
+Futile@7|'')]%v(<(3&;,''*E#k%C#W#K,#n)+#.(D#U'm,'&#J&*#v(G#&#f*Z|111
+Vain@7|#J%v%C*E(8)s,#H(8#K(3'C*f,%d&6#-#0#n&C,'y%d)'%^']%))E(.|111
+In vain@7|(w&@%9#b(}(J,#n#.)+(D#U'm,(}'p(w#b(J%9,*D#n#y#@([#7%1'3|111
+Fruitless@7|#J'C#H%C#W#K,(<''#J*<%v#W,#k)]*E*<)s'',#O(y)p){#Q)U#J))|111
+Ineffective@7|&;#k(<#J)]'',(r*s&0(K))(7,'p&@'m(J(w#b,&<(I#f#X){'}#g&d|111
+Inefficient@7|(]#6)X(K*b(3,%o*[#^))*b(3,)i'>'G)E(f&s,)S&(){*##J#^#v&Z|111
+Idle@7|&@(w%9(}(J'p,*o#E)K*k#J(7,*f*<)s#W'C%v,#H#K#k*f(<(8,%j'O*A&)%9'm#q'A|1111|,(7)t'h)k*#,)+(i%-)Y(p,%.%S))(g#2
+Separate@7|(O*Y(k)k(K'&,&q&p*#))(K(2,&6#-#0#n)+#.,#9&u&h*k'F*9,&s)c#J&*#}*k(_&T|1111
+Distinct@7|*)&?)X(2'F#J,#^#E)q(t))(K,&C#>%o*b*f*9,&6#-#0#n#U)+,*n#i*_')'/(B%l&V|1111
+Distinctive@7|#P*o%t'&(t(K,#6*#*Y*b#H*f,)s*E*<)]'C&5,'D*['E*Y%Y'3&l'i|111
+Different@7|#T'h(r*k))'F,&5%C(8''*E)],#-&6#0#n#.#U,*s*)%q(K*k'F,&n(}%C%P&Z&T'C#S|1111
+Disparate@7|)K&p#P(2(t*b,(O&q(u(K*k'F,*['%*D(7(3*k,#Q*6#C(f)D&s&*#X|111|*Q&O&r*f)<,&r*Q)R*f)T,*Q&O(F&?*f
+Single@7|(I(M*H(R)%'8,%v&;#K#W(<'',%C#k&;*E)]&5,&u#9%a)k#H&O,&2(V#[%3't&1#1'M|1111
+Individual@7|&0(](k(K*b*k,'w*r#N(3#J&O,%Y%o(]);*9*b,&g)Q#m){#0&Z#.)g|111
+Amusing@7|)s'C(8#k)]#W,#b%9'p(}'m&@,*<%C(<'C(8#W,%0%F%#%V#b&>%C#W|111
+Fun@7|)s#K(<*E&;*f,*s&0'%))(3*k,*D*[#>*#'h&O,'z'8&V&+)3&D&u*)|111
+Funny@7|)s*<#k''%v&;,(}(w#b(J'p'm,*<'C#H#K%C%v,'Q(*)o%[%c%;*W'R|111
+Humorous@7|&5*9#W#J''(8,'G(I)i({*(&R,(<#k*E*f#H%v,&t*Q&1%F(=)N*r*W|111
+Entertaining@7|#K)]'')s%v#H,*<%C#W&5*f'C,(}(J(w%9'm&@,(J'r#b&V)?%t'[#l|111
+Endless@7|*Y'w*)(t(3'F,*r)X#E)k*''&,&;&5#K(8%C*<,#Q)S(T)b#J#X&*%}|111
+Boundless@7|%a#9);'&'F&O,)]&;(<#k*9)s,'C''#k(<#H*E,&4%N({(]'&)S#I)0|111|)7)5(5#b)O,(s#A*X'k'1,%}%v'_&(#1
+Bottomless@7|(k(r&h#T)K(2,&?)q%q%t#P'&,#^&u(O(7(2(K,&v%D'k(c'c#@#L%@|111
+Infinite@7|(u*o&C)k*'(t,#J*f&;%v(8)],%Y&q&p#N%q&O,&[(F&6(+*l*.&w*n|111|,&@#X'T(D*M,#>'Q(T#K'?
+Unlimited / Limitless@7|*o'w%o*'(t(2,#6*#'%(t*9#J,&u#>*s(7(2*9,(T#Q#a&*#6(G#X#&|111
+Eternal@7|&5(3)s(<(8)],%C#W*E*<#K)s,())%'8(M%G({,*/(M#D%J({#O)@'z|111|%#'a%O'4)I,(&%#%{#w#G,(i#5&P'9&%
+Perpetual@7|*[*Y)K(t(K#J,#E(k&q)k*''&,#N&?#9#T&C*9,&7&c')*U#B)g*e'F|111
+Permanent@7|''&5*E%C#k'C,&p)X#6*'))'&,%Y(](u(7))(t,)/())i(I)n(R,%G(.&I#]&k%Z)K#%|1111|'B'J'P&S&o,'Z'F)['4&&,*i%k*4'i#F,&W*G''&N)d
+Mutual@8|%v#W'C#K(<)s,);)q(r))(2'F,(5&s*(%G'>&R,*<#J&;)]#K(3,#g(Y#e#}*j#8(t*V|1111
+Reciprocal@8|&h#^*D(2))(t,%v''(8#H&;*E,'C#H*<*E#W)s,*M(A*Z)Z*#*X%q*s|111
+Dual@8|()'T)E(5)%(I,'h#P*[(3'F&O,*f%C#W&;#k'C,(G(0)b*&#e(l#/)3|111
+Joint@8|(O*r#9)k*k(2,*f&5)](<%v#K,%C#H&5*9(3*<,''#J#W(8%v(3,'o#?&<#V#/(2&p*<|1111|(d&9(o'*'e,*^(c'*)p'V,#;&y'B(v'b,
+Bilateral@8|*f'C*9&;&5&O,%t&0*)))(K(t,*D(O'h(2(3*9,'+#?)U)9'-*M&<#Q|111|#6'r']'m%j,%Q&>&@(-*x,*v%Q)i)u'*
+Sufficient@8|#6%q#T*k'F(2,#k*<(<)])s#W,#-#0#.(D#n)+,'z)3#0'F#B)g**#W|111
+Adequate@8|%a)K#P)k'&(7,&u%t(r(7(K*b,*Y%o&q'&(K(7,#?(7)U#f'-&7%o'*|111|)F'K(E&h&',#J%8&l'R'q,
+Enough@8|(]*o#E)k(7)),(D#n)+#.#U%9,'p&@(J(w(}#b,)8%-(w%g%y)k#@%H|111
+Satisfactory@8|(8&O(<#H#K'',#N&0'%*b*k#J,*#);#^(K(2*9,&+(}*s&n(2#w'9&r|111
+Unwilling@8|&E#0#n(D#.)+,%G(M()*H(5(f,&E#0#n#U(D)+,)U#f)e#I'1)?#=){|111|,#s'D)Z&j*F,
+Reluctant@8|#U#.)+(D#n'm,&s({)/)E)n'T,&h#>'w))(t(K,&t#_#7&S)P*a%_*l|111|,)z#('3&8'-,*L&]%X)q)S
+Prime@8|'G*+(f'T(I)%,*)*r*s)q(3#J,)X&p&?*b'F(K,*H*+)i(R()*(,)h&*#J)g**#W(3)s|1111
+Main@8|&C(u#T'F&O*f,'G(5(R*H'>)%,%a%Y(])k*'&O,*E#K%v(8''%C,&[*<#l*U#k&o(>#W|1111
+Primary@8|%a*Y(u*b))(t,(k#P*o(2#J&O,);*[#6*b))(t,*#%Y(k*k(2(8,%a)d(r(e#v#N&e)p|1111
+Chief@8|'8({(M&s)/%G,&C)X#9(3(2#J,)i'T*H(M'>)/,#Y&B(/#v#R#g*N#Q|111
+Principal@8|)q&0#N&5*f(3,#>%o%q(O(3&O,&p)K&h'&*b*k,*s&?'w#J&O(3,*&)d#w#k#s*p'{#J|1111
+Major@8|%t*r*D#9&O(3,&;)]*E#W''#k,(5()({)n)E(f,&q#E'%'h*r*b,&r&*#W)])s('&}**|1111
+Mainstream@8|&u&p);(7'&)),(r*D(u*f&5(K,)X#N'%(K*9*b,*Y({(+*a'z&+)X#O|111|%}*d&l%y#L,#c)w'>%E&W,#&#h'(#_%s
+Premier@8|'G'8(M&R(R'T,#^*)#E(7'F(t,*)&h&q(7*k(t,&#(%'e#o#?(n&x)R|111|)z#4'{*C%{,*V*W#;*}*X,#a#6(^%q#k
+Fictional@8|*+(I)i()*((f,'h%t&0(k)k&O,)s#H%v*E'C%C,';&>)/*V)h|111
+Fictitious@8|*o*[%a&?(O#6,(r%q(]*9))&5,&s'>%G)n*H)%,)u&s#C'%*O'w##%}|111
+Imaginary@8|)E*+'G'8(f)/,)q*s)K'&(t'F,*<#k(<#K#W%v,(+';*V&y*g#J&6*<|111
+Fabricated@8|*Y'w%o*k'F(2,*f#H%C'C(8)],*#%q&h*b(t(K,'z#e*k%a(r&8&p(C|111|%i%x){*I'n,(I(n*l)A'M,'D(I'A(5*d
+Unreal@8|#T*s*[))*9(2,#N%Y#>*'*b)),(J(}&@(w'p%9,#T*s#N%Y(J(}|111
+Virtual@8|#P)K(r'F(t&O,&C#P)q)k*''&,)s*<&;''#K*E,)@'2%f*<&q'4&^#9|111|#m%+%N(Y**,,
+Non-existing@8|&u);&q*)(3&O,&R'8(5)n)E(I,#k)s#H'C%C*E,()#N&r'((>(E&}#3|111
+Illusory@8|(<#k'C#W(8&;,)s(<%v)]#k&5,*D#^(k*f*b(2,*E&Q'p'2*V*<#S#.|111
+Invincible@8|%G)i*((R*H)E,(}'p(J#b(w&@,'m(}#b'p(w(J,&%%e%{&j&b%.(Q(&|111
+Unbeatable@8|&s*+'T%G({'G,*o(u#>(K*9#J,&u&?%a*f(t*9,&v#o%('O'3(H#r(u|111
+Basic@8|'w*r&C#J(3&O,#^%o%t%Y*9&O,'w%a*#(7&5)),*<&;''#k)s'C,*l)Q())/#^#>(o)s|1111
+Fundamental@8|#9'h&p(7&5(8,)X#T#6*b(t*9,(O'%&C*k(K#J,&0(r'h*b*9(3,&?'4)q).#m&T#k('|1111
+Initial@8|&h(u#P'F(t&O,#H*<#K(<%C)],#E*Y)K)k*''&,(]*o*Y(K#J'F,)6#d(D&c&['/&u#l|1111
+Preliminary@8|);#T%q(K'F(3,#K%v*<#H*E#k,&;%C*<#W*f#K,*4(g#?)U)c(A)D'A|111|&=&R'm#6)U,'L*)&y'G(/,%?&=(^#6%B
+First@8|''#H)]#W'C&;,)s)]*E%C*<(8,(<'''C)]%v&;,(O*#*[(7*b#J,*?&c&w&u*g*)#B*1|1111
+Preparatory@8|(<*E%v%C&5#k,)i)%(R()(I&R,*s%t*D*k(7)),'}(6&@#c*k){#^&u|111|#q%i#Y*V&@,*W&o)q&z*b,*Y()&{%j*8
+Introductory@8|#>)q*r&q#6&O,#W*f#k(8(<&5,#H'C*f%v#W&;,*l'}#8#l&c%P&r)p|111|#o('%L)?)p,#4%g*g#s'B,&+(O%4&l)3
+Sad@8|'')s*E)]%v*f,#b'm%9'p(}&@,%9#b&@(J(}(w,%o(k(]#9'%(2,%+%[%x%S#z'R#D%j|1111
+Upsetting@8|(8%C*<)s)]#K,#K#H''(<#W*<,%9'm'p#b(w(},()#%%t#>%C)]#W&O|111
+Disappointing@8|)X#E*)'F(t(K,)s*E#k&5'C(8,&p#^#N)k))*k,&<'1&I*k(K%l'((p|111
+Frustrating@8|#H%C&5)])s'C,'m(J&@#b(w%9,&u%Y*)*''&(7,'}*]%C&?%t#>)])g|111
+Disturbing@8|(r)q*D'&*k(K,*Y%t)X'&*k'F,''*E(8#k#K*f,%+&P%F#b({(N&H)%|111
+Distressing@8|&;%C(<''#J(8,&?(u%q*k))*b,&h%Y*[%a#9'F,'1*k*c)v&8%C&u)]|111
+Depressing@8|&0#P*s*''&*9,#K%v*<)s&;#H,#W*f%C#J'C&;,(N&+*h*N)j&^&6)g|111
+Annoying@8|(<&5*<''#H&;,#N*#%o'&))(t,(}&@%9'p#b'm,(w#b'm(J(;&>%9&?|111
+Bothering@8|#k*E'')](8%v,(w(}%9(J'm&@,'h&?&C)k*''&,'z(N*h&C*M#I*N%9|111|*(&o(S%}%8,,
+Irritating@8|(<#K)s'C*E(8,#W*f*<%C#H)],#.)+#n(D#U#b,)C%W({'m'i)%)K(9|111
+Bodily@8|'w*o);*k*b(t,&p&q)K*'*b(3,#E#T#^*''&(2,#;)K&B)6)U*6%T(}|111
+Physical@8|&u(O(k*k))(K,'%*s%a(2))(t,*r&C(k*k(t*9,'h#E*D#J(2*b,)K)X#c&^(l&0&?(e|1111
+Somatic@8|#>#6(u*''&(K,&0(]%t*k&5)),#9%Y&p(3#J*9,)f%L)(%W(J#;(}(u|111
+Corporal@8|&5#W(<%C#k)s,#K*<#H)]#J(8,&;#K'C#W*E*<,*>&t'V'f*(#?*t*h|111
+Changeable@8|*##N)q*''&'F,%v*f%C''#k#K,'p&@(J%9(w'm,)Y'[%P(O'C#l#k*9|111
+Variable@8|*[);(r)k*'(7,%9'p(J'm(w&@,*))K&h*k*9&O,(]#&)K#?)U(}(X'}|111
+Volatile@8|'%%q)X'&(2(K,#6#T&u(2))(3,#P&?#>'F(t#J,'5)9(T&n%l#m&8'9|111|&1)=#z'8)I,*{'*'^%Q(x,&b(7*N%d%z
+Fluctuating@8|&0(]#^(2'F)),*o(O%o*''&*b,*r*o&q(3'F*9,'5)U&+(U'r#'')%s|111|&e&{&N)H(X,*e)H&N'}%@,#h*T)S'S(N
+Unsteady@8|&6#-#0#U#n#.,)]%v#H)s#W*E,%v'C#K*E''&;,&A(L%E'X)8#z*S%K|111
+Unstable@8|&R({'G&s'8)%,(J#b'p(}%9&@,*Y*##T)k'&(2,(T#s)M#X*9*o**(3|111|'n'%%1*U'i,,%p)n*4#C'w
+Inconsistent@8|'h&h%q(t'F(K,%d&6#0&C#n(D,&5*f(<#k'C&;,(})6&+)&)0)i&n&0|111|&C'@&K*8%j,,*_*0)J&]&S
+Wicked@9|'>(M)/)i'G*+,*<(8#H)s#k'',%v*E%C&5*9#H,&Q*E(d'p'i'A)@*V|111
+Awful@9|'w(u(]*''&(K,'p#b'm&@(w(},*[&0#>&5(3*b,&E&H'X&4'H)V(1%W|111
+Disgusting@9|'w#6%a*b*f&O,*<#W*f#J#K(8,(}%9'p(J(w#b,&P&H%A*f%W)6)L)=|111
+Terrible@9|)K#N(k(2(8(3,&q'%*s*b(2&5,'C%v%C''#k#K,(<&M)l(4't)*#1'_|111
+Horrible@9|&;%v(<#W)s*f,)X*Y*))k#J&5,)+#n#U(D#.#b,'v'6&a%K)l*d#P#)|111
+Dreadful@9|)q#9*#))*b&O,#P%o(O))*9'F,)](<&;'C#W*E,#;*8)a(Y(}(O#V*)|111
+Evil@9|*<(<)s#k*f(8,(f'>'T(5&s)n,&@'m(w(}'p(J,&Q)G'M#q)E'2&;#W|111
+Intelligent@9|*((f(R(5(M'>,'8)E*H%G)/(),#^#9'%(7*k(K,*J#Q&@)U%q#%(C(X|111|#K*{)b'_(z,({%3(?%E%H,%=&W({*h%E
+Clever@9|%C)]#H&O&;#K,(r*D*r)k'&*k,%d&6#0&C(D#U,&K';%9)2'8*_)E)7|111
+Smart@9|%Y&?(O*'(7'&,''%C(<)](3#W,*((I*+'8'T)i,%k%g*0%^#x#*)V)P|111
+Genius@9|'C#k)]%v#H*9,(J%9#b&@'m(w,%9(w'p(}#b(J,*4%})L'8)2#g%t)i|111|%.*6(&'j%2,,
+Ingenious@9|)X'h&?(7(K(t,&u%t);*'*k'&,*<#J)s''#W&5,(I)n(]&m*]'A&X%f|111|)x(1)i%s*I,(s#Y%D)A%L,#[(I%a#z&.
+Wise@9|*f%C*<(<'C*9,*+(I(M%G()({,&E#0#.#U(D#n,)@)r*N*j&+*h*l&;|111
+Bright@9|)n&s&R({'>)E,#E%o*[(7'&*k,&p&u*s(]'w&O,*o)q#N#P#E&O,(.*;*##0&;#>)h#W|1111
+Brilliant@9|(8#J%v*E(3'',(R)%)E)n({*H,%q*D(r)k(t'&,#K*E)]&;(8(<,*m%b%V&&%S)F';#b|1111
+Attractive@9|#k)s#J%C)]#H,(5*(&s(I)%'T,'m'p&@(J%9#b,%J'D#q%9&V'4&w)h|111
+Tempting@9|*9#k''&5&;(3,&E#0)+#.#U#n,*Y&q&h)k(7(2,)V#f%9)7#%)?#/(e|111
+Alluring@9|)s'C*f&5%C%v,)K#T);(7'F'&,%Y%t&p(2'F*f,#Y'&(.'[%l)M&D)]|111
+Seductive@9|*E#W#k(3'C%v,#K*E&;(8(<'',*<#J#W#H)s)],*4)Z(t*U*<&y(>&;|111
+Charming@9|)/'G()*+*((f,&O%C#J''*<*9,&R(f(R'>'8)n,%/)H#D%w)E({%9)7|111
+Appealing@9|(3#H*f&;#k)],'m%9'p&@(}(w,)+#.#U(D#n'm,#q'8%9&;*b(>(3)s|111
+Promising@9|#>(k*r)k'F*9,'G*H)/(M'8)n,%a*r&C(K(t'F,(N#}*h&D(}&;('#W|111|#F#7(3(-&f,,%H&L&e)d)w
+Hopeful@9|%d#-&6#0&C)+,#6*D#P(2#H(8,'p%9(}#b(w'm,(]&R#6&5'w(A&N#Q|111|&Q)^)O(/&y,&T&8#G#L#;,
+Encouraging@9|(<#K&O'C*f'',#^*)&p)X(3#J,(u*#&q(t(K'F,(p&c'[%f)v(A)T*e|111
+Heartening@9|*E#W&O%C&;&5,&E#0(D#n)+#.,*<)s)]#W%C&;,#I&+*c*p&Y&y)M#W|111|#?'x'>'@%=,,#X&_#L)@#D
+Mocking@9|#k)s*9'C#H%v,#K*E%v(3)s&5,(8#k#K*E*9)],'s#[%d)#(J(1%W)%|111|*J#''A('*l,(R#'&5(B#/,%+'Y%P)C(O
+Satirical@9|&0*[*o)k(7)),(<(8&O#H&5*<,%q#9%a)k(K(t,()'R'=%d(^'7%S(*|111|*.)p'6*o(P,&H*p%x([+#,*F(()s*S(}
+Scornful@9|*f'C(<)]#J&;,%d&6#-#0&C)+,#k(<&5''#W&O,(R'E%S']#q';)Y)/|111
+Ridiculous@9|#>)q(u(K(2(t,&@(J%9#b(w(},#K(8*<)s'C#J,)f%_*4'A)L#I';#e|111
+Silly@9|%Y#T&?*b(2'F,*<%C(3%v#W#H,(}'p(J#b(w&@,*-(j)F&{*j&c*e'{|111
+Foolish@9|'w)K*Y*b(2'F,'m(w(}&@(J%9,(D#U#.#n)+'m,%g%H%8't(<)}(M)#|111
+Absurd@9|%v#K*E*f&O(8,'p(}#b%9'm(J,#6'h&u))(2*9,*M'[*U)S&6(3)]*)|111
+Nonsense@9|)s*E'')]#W&;,'p&@(J'm(}%9,%v#H*9&5#k(3,*W*Q%j%E%S)o)N%Y|111
+Customary@9|(w(}'p'm%9(J,&E#0#U#n#.(D,#J#K(<*<'C(3,)L'2#g*V#V&N)q*U|111|,,'c&t'q*R(D
+Habitual@9|(5%G*+()(M)E,#N%t(r))*k*b,#k(8'''C(<%C,)R'm#;)j&C*M)0*_|111|&f&Y)?(C#X,,
+Traditional@9|(O&0(k'h&O*9,*));#E*k*b(2,#9%Y%o*b(t#J,*s*r%t)k(7*k,&#%N'*'.%o*J'-)2|1111
+Conventional@9|#^)q);&q*b&O,'%#T&0*k*b(2,#N%o#6*'(2(3,(](r'w))*k(K,)X%o(f#f';&@#&#?|1111
+Established@9|({&R%G'>)i)%,&h#>)X))*b(2,&u(k#^*o(u&?,)c)b#e*o'{&*'F(3|111|(n'X%D#1&A,(2(y(4')*A,'P*7&z(U)8
+Usual@9|#b(J(}&@(w'm,(w%9&@#b'p(J,(I*H*((5)i(),*[%a*s(O)K&O,)%'v)3(2#J#S&D&T|1111
+Creative@9|''*f%v*E*<&;,%C*f''&5*E)],*D&p(](7))(K,*##E%t(K))'F,(.))(C&N)Y(T)S#8|1111|,,(g)Z&}*X%f,(g#<*L*g*d
+Inventive@9|(f)/'T'G%G(5,)s#H#W*9#k#K,%q*Y#9))*b#J,'A#q(;)0%9*U)d*<|111|&x#K'c'b%L,*x#Z%G&t*{,#u)_(Q'I*'
+Innovative@9|*)#P%o(7'&(t,&h'%#^(7'&*k,*##P*r(7'&(t,*f(8)]#W&5#K,)n'&'A&7#&(X*O&@|1111|%i&v(v*b#C,)f%g*S&0%X,(q#@({)>%q,#u#4)_(Q'I
+Imaginative@9|&R)/&s'>'T'8,#>%a*o(7'&*k,)X&p(k)k'&(t,#W(0)P*l(t&w)h'8|111
+Subjective@9|#H)s&;(3%v(<,%C'')s*<(<&5,'p#b(}(w&@(J,)L#e'1&+&^(O#T)q|111
+Biased@9|'C#K)]*<&;%v,#W'C*f&O%C#k,(I*H*+)i'G)n,'m'p#b%9(}&@,'o)S&e#l*b**#W(o|1111
+Personal@9|#H%C(3#W*9*<,*[)K%q))(K*b,(u);*)(t'F)),#J%v'')s*E&5,()'1(T'})3#}&?&^|1111
+Simple@9|&0#T'w(7(K*b,#E(O)q'F*f*9,(8#k&;#J*E(<,#N'h&?*'(7(t,(C#9)h&o#k*)#.)s|1111
+Effortless@9|*Y%Y'%(7'F)),'p(J'm#b%9(w,#6&h(r*b(8&O,)x)''y#M(w%@&'*Q|111
+Uncomplicated@9|*D*s%q(K(2)),#H'C)]&;%C(8,&u#P#N(7'&*k,)Z'1#=))&?(O%P)q|111
+Straightforward@9|(]&q*['F#H*9,#K#J(3''(<*f,(J%9&@'m#b(w,'{'C%C(E('#s#k*9|111|'^'k+#(d&d,(a#F'^**)l,
+Plain@9|&u&?(](t(K&5,%Y(O*s*)(K*9,%o&q&C)k*''&,(u)X&p%t*Y&O,*P(5&W%x'.%i&)##|1111
+Pure@9|#9*r)q(7*b'F,*#*D#>)k*'(7,);'h'w(2'F(3,)K(r*o*k*b&O,*A#&)B(l&>*.#Q%q|1111
+Commercial@9|&h#E(k*k'F(K,#6&0%a)k*'(7,'%#^#T))#J(3,*)#^#N(7*k(2,'%#6#%*.*s#=(e)q|1111|&Y&+%k%5(D,(J)U'm*2'z,'A'6&u%R*X,)U'm*2&G&{
+Monetary@9|&?%Y(]))(K(2,&h'%*r(t*9#J,&0)K)q)k*''&,*0#C'%)<'o&n#?'-|111|'G(V&@#7)C,(##I&_%8'[,
+Marketable@9|&u%o&C'&*k(t,*[#>&q*k(2(K,#E)X%q)k))#J,&#'.'+*J(f(u&k#C|111|%i&o%e)'&>,*e'z&O%h*u,%M%j*8)<*u
+Effective@9|#K'C*E%C*<%v,'p(}&@#b(w(J,(r);*Y(7*k*b,(}'p&@%9(J#b,(p)B&d&I*k'[){&q|1111
+Effectual@9|*o*D#P(7))'F,)])s*<*f''%v,#9%a*##K*b&5,'W*Z&{*#){(r#=)q|111
+Prior@10|(O*s&p(r*9&O,&h(u'h)k'&(t,)+#.#n#U(D'm,#W(8#k)s(<&5,*R#')m'1#c%q)Z&c|1111|&]%1'Q([)p,%Q#w%t*>*o,,&z'k&d%m([
+Preceding@10|#W#H&;)]#k*f,(k#6*D(t(8*k,*E#K'C)]%v*<,*Y)N#U(Z)9#d'%(z|111|'F*r)?(o*},*W*?*F#X&Y,&s*B)3'U&g
+Before@10|'m(}'p&@(w(J,%9'p#b(}(w&@,'m(w'p#b(}&@,'m(}%9'p(w|111
+Earlier@10|*E'C#H(<(8#K,%t&u(u'&(K*k,#k''#H%C(3#W,(((N(6'2&w*p*b(3|111
+Previous@10|&;''#W#k'C)],)s&;*<*E*f'',(<)s&O#H'C#W,&5%C%v&;)]*9,&x#6'8'2(6%P&w#^|1111
+Former@10|)%(M)E(f)n&R,(<%C)s#H''*<,*('8&R)/(R)%,(5)9*+#4)%&.&C#R|111
+Antecedent@10|#T'w);(7'F)),*#&p#E(t))(3,#^)X#>(2#J(3,')&[(r#9#w#^&0)T|111|#k*]#x*/*G,(u)b'u'i%V,&m'Q*L&D'R
+Beneficial@10|%o'h%q(O'F*9,&@%9'm(w(J(},%a*o#N*'*b*k,&[#I)e*N(B%Z)v(T|111
+Helpful@10|%v&5#K*E*f#W,%9(J'm#b(}'p,%9&@#b(w(}(J,#k%v'C*f*E#W,'}&})?&o)h)p)d&r|1111
+Useful@10|(]'%%t(t(K(2,#T*r)q(7(t)),(J%9(w&@(}'p,#b'm(J'p%9&@,(I&S&s(0(;#f)i#%|1111
+Fruitful@10|&5%C#K&O(8)s,)](<#J(8'C#H,'m(w'p%9&@#b,#k(3*E&O)s%v,*M*Z)q&^#N#9#=&?|1111|'0(P)Z*>'c,)I#K#<)C'Z,,)D)e*b&((B
+Pure@10|&?#6&0(7*b'F,*))K&C)k*''&,#9%Y#P(2'F*9,*Y'h&q*k*b&O,*A#&#Q*.)B%q(l#=|1111
+Unmixed@10|&;#K(8*f#k&5,*s'w#P)k*''&,#T%Y)X*b#J(3,#5%N)E#*%I#a)R&C|111
+Natural@10|#^(k#>*'(2*k,*['%*r(7(2*9,*o);*##J(3&O,#6(r&?(7(t(K,&g(z)r'*'))T)_%Z|1111
+Simple@10|#E&C(O(7))(t,*[)q&q'F*f&5,%C&;#K*<(<'',&p%q%a*'(K*b,(C#9#k&o#.)h*))s|1111
+Celestial (body)@10|%o#9)K*Y(3&O,*s*D(k*'(K(7,&h(u%t*k*9)),(n#r(U#/(f%s(u)X|111
+Heavenly@10|&u(]#N*s&O(3,({&s(I'T*()/,&p*D*##H*f*b,*>*a(F(b%%(^'#(1|111
+Divine@10|'w*)(k(K*9#J,#N'h%o&5(t(8,&0*o%t#^(r&O,#N).&Z(})d(E)p*b|111
+Extra-terrestrial@10|*<%C(<)](8&;,*)'w#E*Y&u&O,&q#P);#J*b(3,&{*l&y&6(C#>#k)s|111
+Terrestrial@10|(5({'>(R()*+,&?#>)K*''&(7,*[#T*r&h%q&O,%R(%'@'#(n(]*'%o|111|)]'''@&i&e,''%H&i#l)B,)]'')R&G%h
+Earthly@10|)q'%#9(u(r*9,*E)]*<'C#k#K,#6(](k%a*b&O,#/*6#a)2)@*]#i*_|111
+Worldly@10|%Y*D#.)k(2)),&0(O&u#6*b&O,)s*<%v%C#K(8,(S#]*O)j#Q#V*<#l|111
+Apt to@10|)X)K&C)k*''&,)q(]#N*k'F)),)X&C&?(t*9*b,&?&C)&%l'')9))#i|111
+Inclined to do@10|*s%a*Y)k(K*k,*o#T&q*'(2)),%Y(D(O))#J*9,&g&C)Q%9#I#%)U).|111|#&&0&*'D&d,#h#/*7#y&),)f&A'[%x#1
+Predisposed to@10|'%#E#P&5(2(t,*#'w&h*'*f*k,*)%o%t&5))(2,)j(2).)L)r*6'*)d|111|%Q'e&s#b%k,*)(m'<%y*T,'^)7)J#/%p
+Inevitable@10|#^*r*[(K(3(2,'p%9#b'm(J&@,'m'p%9(}#b(w,)L(/(B)?).(2&D&n|111|(V%5'w'E*d,,
+Unavoidable@10|&p*D%t*''&(7,%q'h(u)k*''F,&0%o%a*9(3&O,)9)&)0*Z*;&{)m#c|111|#i(0)Q(F*K,#i&r#l)T%@,'}*f*Q*E)Q
+Inescapable@10|#W#k#H'''C)s,)+#U#9);#>&q,#>#6)K&5))(2,)b&N).&e('*o#B&o|111|*w&t&2*4%/,)5*[#](T#7,'O*B%G*}'?
+Certain@10|'m(J#b(}%9'p,*[%Y#9'w*9&O,)X*s#U(8&5(3,(k#E(D'F))*b,#V*)&+)g(Y*g*1**|1111
+Conclusive@10|&u(]#^*k'F#J,);*#*r)k(t*f,(w'm(J(}%9#b,*6&}(D)i)e)T*n#?|111|(-%r#O#T'J,(Y#_#F&F(v,
+Decisive@10|'%)q&h*f(8(2,%v&;%C#H#k*<,)]'''C#k%v*E,&0#N&?(K(t*k,#e(>'A%C(O*p#.(_|1111|#w)i(#%}'q,'**<%U)b((,&l*{#4(V&m,'b)e%1%4(N
+Definite@10|(<*E#W&;)])s,*o(u(r(K(t*k,*Y)+#.)k*f(t,(A'2'^%f*j)d&c(_|111
+Last@10|&p#P(O(2'F*9,#T%q(D'&(t)),(R&s'G(f'T*+,&@(w'm'p(}%9,&}(e&D*U#w#8'{*e|1111
+Final@10|''(<&;#W#K)s,(k*r'w*'#H(8,%t#>)q'F(t&O,'h#E)+#J(K*9,(x'Y#O&<&}#Z#w(t|1111
+Eventual@10|(M%G*H({&s(I,&C(r&?&5*k#J,&h*s#6*''&#J,(Z&x#o#Z(S(u%_'o|111
+Ultimate@10|%o&p*[(8*k(3,*)%q*o(2(3(t,'h)K(]'&#K*b,)n#v)b)Z#c)Y&{#e|111
+Extraordinary@10|*#&C*D*b#J(3,*<(<#H#k%v%C,*Y#N#P)X#J(3,#/)U(p)3#^(O&0(C|111
+Exceptional@10|%Y);*)*9(3&O,)E'G)i&R()(5,(u&u#T#E#6);,*n*;*Z#%&c)3'((Y|111
+Outstanding@10|#W)s%C*E%v'C,#U#9'%(7(K'F,&0%t'w'F(2)),(R*H'>(M*('8,&}*Z%t(l&q(t'(#X|1111
+Unusual@10|%a#^(r))(2*9,&q)+#U'F*b)),#-#0#.#n(D)+,)9&}&[(T'[&+&n)S|111
+Extreme@10|(O&h*[(7*k'F,*Y#9#^)k'&(7,*r(]&q&5))(2,*)%o&p(K#J*k,'#&g(u&})a)j#R(D|1111
+Acute@10|'')]*E*<#W%v,'%%q&u'&))*9,*s(O#>(8&5#J,'C&;'')]#H#K,(_*?*)#k('#X*9#3|1111|&T%2%#&%%c,(w#3#%%.)F,(%)N'G'9(j,(w#3%_#%#w
+Excessive@10|%a#N'h*f(K*b,*o*D&?*b#J(3,&C%Y)K*'(K(t,)V&}&@)0)&(X*5*;|111|,#3(E&'&h#=,(x)o#v%W&q
+Exceeding@10|&0#T)q*''F(t,(w#b&@'m(J(},(w'p(}&@'m(J,*a&g)6(z'%)n'-'&|111|,*H#F)^,
+Severe@10|(k#.&?*b'F*9,''*E&;%C'C)],(<%v#k'C)])s,*s%a);*''&(2,*8#m(B*h'(*b#R#N|1111
+Doubtful@10|&@%9'p(J(}(w,%d&6#-#0#n&C,)K(u%o'&(K)),&Y&}#s)]'{#l&p)M|111
+In doubt@10|)X#P(O*'(7#H,'m(J%9#b(w&@,#b&@(w(}'m'p,&{#V)q&?#w'C%C)d|111
+Dubious@10|*<#W#K#k(<'C,''#k*E*<#K%v,%d#-&6#0#n)+,)L()#e';)7&y#>&D|111
+Uncertain@10|*##U(k#P&h&O,%d&6#-#0#n#.,%C&;(<*E*f)s,*;)e(t&u&D(C)g#B|111
+Unsure@10|%d#-&6#0&C#.,#b(J%9'm(w(},'p(J#b%9'm&@,&1)k#z)E)F#b)7(C|111
+Suspicious@10|&p#N(r)k*''&,%d&6#-#0#.&C,#W(<%C*E'C(8,(]%Y*)&O*9(3,)&&{#m).*g&*(>#B|1111
+Cynical@10|*<%v(<&;*f#H,)])s''#k%C#W,%d&6#-#0#n)+,)F''%9)Z*l'[&y&D|111
+Hesitant@10|&E#0#U(D#n#.,)s)]*<'C#k*f,#K#H#W(8%v*E,%B)^'B(i&3'Z)}&K|111
+Indecisive@10|)i)%&s*+)E%G,%C''(<#H%v&5,(J'p(}(w%9&@,#)%Q)}'V'#*-&E&4|111
+Common@11|%9&@#b(J'm(w,*[*D)X*Y&O(3,%C)]&;(8&5'',#K'C#W#H''*E,'.%9).&8*p)M(o)s|1111
+Commonplace@11|'p%9#b(J(}&@,)q'%%q*k(8*f,*o%t'w*9(3&O,(f)X%l)?&Z&m**&[|111
+Prevalent@11|(f)/)E)i(5(I,#^#6#T(8*b)),&0*r#9#^#J*9,(H#<#v*n&7(E)q#T|111
+Prevailing@11|)s&;(<*<#W#K,%v*f%C'')s*E,&q'h#T*b'F)),*g'}(T(K%a(t)U)S|111
+Widespread@11|&u'w*D&5(2)),#E&p#P#J*b)),#k*<&;%v)]&5,)q#9&});#v'{&O#.|111|(3#/#W*7(O,#3)_'K(Q(E,(a'B(#(x&j
+Universal@11|#>(O(](k)K&O,*##E)X(t#J&O,(u&q*#(t#J*b,#e#%).&?*l)q#>&T|111|*S#Y#X'6%m,,
+Popular@11|*r);'h(7(K(t,%d&6#0(D#U#n,%Y*[&0(K*b*9,#q)X({*;*b#m&^&D|111
+Rampant@11|#9&u%o(K(2(3,)q(u*)(2#J)),'p'm#b&@%9(},)L%_(2%l)a*g'W*X|111|*-)A(6&5%s,%U*<%g)9*-,
+Anxious@11|%d#-&6#0)+&C,(D#U#.#n)+'m,*<#k)]#H(<&;,%('O)c(g%Y'i*4*j|111|,,%b&.(8*T#(
+Nervous@11|*Y#N#6#>(r(O,%a&?*o(K(3*b,#W)s'C*f#H(<,'p(J(}(w%9&@,(g%f)B';*U&Y*p#3|1111
+Tense@11|&h'%(k'&'F*9,'p(w%9&@(J#b,%t)q*Y*''&#J,(('r'3&>'m#U)=&-|111|&1%A#0%;%',,)2's(k%C*N
+Restless@11|)s*<&;)]*E'',(}(w%9'p#b'm,({(R)/*H(f'8,#D%R(1(F&F(J*A%%|111
+Apprehensive@11|%d&6#-#0&C#n,#b(J(}'p'm(w,#W#k'C%v#K(8,*.(z(N*R&l'z#'%I|111
+Agitated@11|'p&@(w(J#b%9,*<#K)]#W*E'C,)n'T&R&s)i*H,&&(1*4#I#e'4(>('|111|,(s&P))'c'D,%S&P*F'0&q
+Feverish (debate)@11|%q*s'w*k(K'F,&;%C#H&5''*<,(}'p'm(J(w&@,#d)X%I*j%T*R**'5|111|*S'Z#o(1%L,&a'3'-'8*O,
+Heated (debate)@11|%C(<*f)s#K*E,#W&5&;(8#H'',*o'h#P*)(t(2,)?''**#f)e##)b)S|111|*c*.&<(]&v,(z#-(S(9)[,
+Devoted (to)@11|'>)n*+(5)%(M,(D#U#.)+#n'm,%G*(()'G({(M,#q*.)@(0)7(e)Y&w|111|'C)g&8'&#',&B#j*L(U,'C't)D*6*R
+Committed (to)@11|(D)+#U#.#n#b,%G'G()'>(R(f,(D)+#U#.#n#b,#q*t(Z)/(7)?(6(0|111|,)b#;*X%U(v,)^#F%L&y(/
+Dedicated (to)@11|'T*()E&R(M(R,(D#U#.#n)+%9,)%)n*H(f&s)i,#2'3#q%J*A'.)/&m|111|'((@*m*o)W,,&z*w%g*{'U
+Identical (to)@11|()'>'T({(I)/,#U(D)+#.#n'm,(}'p%9#b&@'m,)Q)2*8(r&w(O#S('|111
+Same (as)@11|(<)]#k#K'C)s,);%o#>(r)K&O,*[#^%a&u#N(t,%J(+'8'z&V&u&D*)|111
+Duplicate@11|#E&?#6(7'&'F,&0&p)X(7'&(8,*#&q&h(7*k(8,#_#y#C&S&/#<(/#6|111|#Z&&*_%v&l,'N+#'i)3)9,#{)}(^*=&=
+Equivalent (to)@11|(D#U)+#.#n#b,*D#T'h*''F)),(]%q*r*'*k(t,'Y#r(n&Z%s'8&l%q|111|,(u*R&>)x#C,'P'_*x*p&V
+Matching@11|%Y%t&h)k'&'F,*s(u&q*'(7'&,%o#>'%(7'&*k,&h%&%1&v%O#L)8%j|111|#3*k'I&'&h,,#B#p%H*5%o
+Uniform@11|)K#P#9'&(K(t,*[*)(k)k(7(K,*o*r&?*''&*k,*]'+*n&d(}*s'%'F|111|%x%<#r'1%>,%[%u&6'2%),'(#z)l&m#A
+Akin (to)@11|(D#U#.)+#n%9,(w(J(}'m'p&@,#U)+(D#.#n'm,'D(-*V&y&Y('#J#m|111
+Alike@11|(w(}(J'p#b&@,(}(J(w'p%9&@,(}(J&@#b'm(w,*-'7'H)F%V)/*N#S|111
+Corresponding@11|#9)X&p*k(8'F,%C*f#k)]*<#W,(O&0*Y(K*9(2,(/'%)9#v(U#c(u&k|111
+Resembling@11|(}(w(J%9'p#b,&@(J(w%9'p'm,(J&@(}#b'm%9,)y(j(1(9'm#4'E(J|111
+Similar (to)@11|(]#T);#E'%&O,(D)+#U#.#n#b,'w(r%Y*k(2*9,)/&Z#/(C#8)3#J)]|111
+Counterpart@11|'p(}(w(J%9&@,%d&6#-#0&C#.,%d&6#-#0&C)+,'E*-&q'4*l#S&6&y|111|,#&)^&y#F%L,#&)^(/%L&y
+Indistinguishable@11|&6#-#0#U)+#n,'8(5*+'G*((I,(D#U#.#n)+'m,)@)/'*&Z'8(D&g*_|111
+Probable@11|&u*[#6(2#J(3,'p(}%9(J'm#b,*s#6#N(2*9(3,&H&C)V*j(2%l)L**|111
+Likely (to)@11|#U(D#.#n)+#b,%v%C''#H(<'C,(w&@(}'m%9'p,(T*g)b&Z(2#8(E#w|111
+Possible@11|(}(w#b'p(J&@,*D%t(O(7(K*b,(w'm(}(J%9#b,'p(w)k&@(J(},(z#v)_%f'[&u)d('|1111
+Potential@11|%G&R)E)n(f*H,#^%a#9*'#K*k,*Y'%)q(7*k(t,%w#6()&H*.&{'+%l|111
+Prospective@11|'8)i)n)/&s'T,)E%G({*(*+'>,&R'8(M)%*((),)b#%(l'-*Z%}'Y)Z|111|&W#x&i*Y*K,)u%k&)%f#<,&W#x&i*K&k
+Shining@11|*r(r)K(]#J(3,*E#k&;#H#K#W,(u#>%t)X%q*o,)/'2'4&u&;*l&w#W|111|'X#2#Z(P*[,(<(y%d%C'H,&*(@'&*S){
+Luminous@11|*s&h&?)k*''&,#N%a%q*)(u(3,(5)%(f&R*H*+,%k*E#C*t)N)P&))6|111|)#)+#g'3%y,%0*O(c)5*d,%(#g'v%A(8
+Lively@11|&5#k&;%v'C)s,(5(R)E(I(M)n,*#%Y&q'&(K'F,)W)J*(%J%)&.&_'#|111|)##;)p&9%c,(s'M#5(G)A,
+Vibrant@11|'G&s'>)%'8(R,&0*#&u(7'&*k,%o)q(k)k'&'F,#**S&x#<&7%s(-'r|111|##(i(g(r(l,)((h'h'/'l,##&1(g*6*U
+Visible@11|&@%9(J'm#b(w,(D#.#U#n)+'m,#^);*D*#(k&O,*h*b'C#S*p&p)M#W|111|,,)L)n'<&2*g
+Vivid@11|*E)]%C*f&5'',)s)]''*f%v*<,(<%v#H%C(8#k,**&[)r*s(}#k&D#8|111|(.'0%r#m#+,**#[)p&u#O,#.#*';(t(k
+Unintelligible@11|*E#W'C(<#K&;,&5*f)]%v#H%C,(}'p#b&@%9(w,&{&[&C&@'z&>)S&^|111
+Incomprehensible@11|'C(<#k&5#W*<,(D#U#n#.)+'m,)s&;''*E&5#H,%l*g)@**)b&g)3&^|111|'q(D)@*{'O,,)V#v%}#J*w
+Inconceivable@11|'p&@#b%9(J(},*)(r&0*'#J*9,'p%9(J)k(w'm,&Z*M*N(B#/*U(})p|111
+Tall@11|#T&p%t#J(K&O,'w#E&u*'(7'&,(w%9(})k'p&@,*L([%](q'N(R'u(Z|111|(_'p*n,(M%&)(#.'7,
+Long@11|*f(<''*E'C&;,#k*f#W)](8*<,'h#6#E*''&&O,*Y'h);)k*''&,'I#M'O#L%)*S%N(.|1111
+Lengthy@11|#9*r%o))(2*b,'%(O%q*'(7&5,)s#K%v''&;#H,*F(2'+*M*j%l&Z'5|111
+Long-term@11|#P#>)q'F*b#J,#K#k*<)s(<'',*E)]#K#W)s%C,&0#8(r*U*<(}&T&6|111
+Lengthened@11|&p*o(u'w*D'&,%C(8%v)]#K*<,'C*f#k#W(<%C,*L*t(7)@)D*n##*]|111|%?'f(t#N&6,,
+Prolonged@11|*[#T&h*'))(K,%a#N&u%t#P*#,&q(]#^(8&5)),(u&[)K#R&0'}&n*;|111|#3)F*'(E&',%v#w%S*F'*,%0*;#0'j)Y
+Extended@11|)/()*+)%'G(I,)K)X%q(t(3'F,'C#H)s(8)](<,*a'^%P*#);'4&V(U|111|,*V*4&z*.'M,
+Destructive@11|*s%o&h*o(O&O,*f*E%v%C#k*<,&;*E#W'C''&5,)=#f**(r*h(O&6&p|111
+Devastating@11|&?#9*)*b(8(3,%Y*Y)q&0*9'F,*<&5(<#H)s#k,#-'5(u(D'))K)v(p|111
+Damaging@11|*[#N(r%a*9'F,(D#U#n)+#.#b,'%#E(](7*k(2,&Z(l)K*_'1*c(O&0|111
+Catastrophic@11|*r(k*s*'&5*9,*D&?#T(2#J&O,#6)X#>))(2*b,%l*j(2#R***g(p%a|111|'7&p(<(k'H,)]*]%6)m*/,**%5(]*x(V
+Disruptive@11|*<'C#W)s*f#k,);&q#^#P*9'F,%G)i)/*H&R(M,&Z***U*N#R#l*;#s|111|)F*'(E(Q&',)_*'(Q(E&',*P(o&l&j#q
+Harmonious@12|%v#H#K(<)s(8,'w&p'h(u&O*9,'h*[*#(7'&*k,*b*#&n*s(}(r&?&0|111
+Compatible with@12|#N#6#E(7'&(K,(}(w(J'p'm&@,'p(}(w'm%9#b,(a'i({%w&(&S#*'.|111|,*q#j#R,
+Matching@12|%Y(u*s)k#J'&,(]'w&h*'(7(t,*)%a)K(7*k(K,&h&v%O%&#L'X%1)8|111|#3*k'I&'#=,,#B#p)Q%H%o
+Coordinated@12|*E&;)]%C*<)s,%v#K#H''&;'C,''*E)]#K%v&;,*b'r%a*k%f(p'[(_|111|%e&+(-*s&v,'S))(n#C&m,%='>*h%6&?
+In line with@12|(k#^&?*'*b)),&@(J'p'm%9#b,*D)q)K(2#J(3,*X&<)_#?)d#N*j#i|111
+In harmony with@12|*f&;(8*<*E#W,(J(}%9&@(w'p,%o%q*Y*b&O#J,*c&?&6%P#k(})g*9|111
+In alignment with@12|#T&0#>(K))(2,#b)k&@'m'p(w,#P%Y'%(t(7*k,*J'-&7#&#C%o#d)v|111
+Mismatched@12|*r);#9*k'&*b,)n(f(5'G'T(I,*o(O&p)k(t(7,%O%i*m'7&j%2'M)O|111|)c*9'7(<#V,(i*c*_%'(#,%.*O*T*-(n
+Incompatible with@12|(r&C)X'F*b&O,&u*o(O(t(3#J,(}(w#b%9)k&@,#o)Y%})/*V'9&y('|111
+Inharmonious@12|);(r#E(K*b'&,({&s%G)/(M*H,%t&q&h(7*k'&,*&({%V#D'M)Y&s*5|111
+Unmatching@12|#N#9%t)k*')),&u#P%Y(K*b&O,'h&p*[(t(3#K,%&%U'3'i#;''*_)6|111
+Unsuited@12|(D#U#n#.)+#b,#-#0(D#U#.)+,(D#n#U#.)+'m,(-&g&m#/(r'4%P'F|111
+At odds with@12|(J(}(w%9'p&@,(J(w%9&@#b'p,)X*D&0(t(3*9,%(*Q#4%%&_'_)c';|111
+Cheap@12|(k)K#>*9(3'F,#6(u#9(7&5(K,(}(J'm&@(w'p,#U)a)&(.*]&{#}%C|111
+Economical@12|)q&C#T)k*'(t,'w*r*)#^&q&O,%d&6#0&C(D#n,&u&C';'{*.&6#s)]|111|)'(z%4)s'n,)_'K*'(Q(E,
+Inexpensive@12|*Y*##>)k#H#K,&?%o#T*f(8*k,(J'm(}&@#b'p,*_(U)9(D*k*s&d){|111
+Affordable@12|%a&u&0(2(7)),'h#E&h(2'F(K,*D*s'w))(t#J,%G'+&.'-'5#?#]&X|111
+Reasonable@12|#^*r%t(K(2(t,'C%v(<#W*f'',%C)]#k%v&5#H,'%*)*o)k&5*f,#0)3'F&c*)*1*g#W|1111
+Cost-effective@12|(]%q*[(7))*b,#P#N&?(k%a&O,%9'm(J(}#b)k,'}#/&Z(C#S#8&;)]|111
+Showy@12|#6(O)q)k*f'&,%Y(]&q)k*'(t,*s)X(r*k(7'F,*C%>'='U'S#G)O&=|111|(}&1)g*C%2,%((}(H&<(r,(f)t)/%T'l
+Ostentatious@12|)K*Y(u*9(t#J,%C&;(<#H#K)],*<#k'C*E&;%C,(f#q)=&[)Z'2'**;|111|#u*k)_*'(Q,&}'q*-#q)f,
+Pretentious@12|(R)E())i(I*(,)s#W''%v)](<,(w(}'m'p&@%9,()&@)?(K*<&0(>)s|111
+Flamboyant@12|'8'T'>)%&R({,%o#9)X%Y&O*9,'C#W)s(<''&5,'M)H%V'E(9#q(0&>|111
+Urgent@12|*#%q'%(3*b#J,*<%C#k*f''&;,*E#W%C&5%v#k,(8*<#H#W&;)],&Y#l#s#J*9)]#X*)|1111|,)+%a)z'4*>,*m(G)l*?(#,(['Q#8*P&F
+Critical@12|'w'%'h(3))(t,&p%q%a*k(K(2,#K#H(8%v*E)s,%d&6#-#0&C#.,)d(.'['F#B*1**(3|1111
+Immediate@12|%C(<*<*E*f'C,(8(<&5&;'''C,&u*r%t*o#E&O,'T)E(f()*+&s,#9&D&^);&o#B*1)s|1111|*U#s#X&g*),'Q&t'F(a&-,)E(D&o)?#A,
+Instant@12|#P*Y#N'F*k(3,&q&h)q(7'F#J,);%o(k'&))*k,&p*D(r&?*9'F,)v)3*<#^);%C&u'F|1111|#2%p*w&})=,'+#b*_#h(A,,((#Z#<#-%X
+Existing@12|(O*[&0))*b(K,#T#>*)#J*b(K,'G'8'>({(5(f,(I&k)d)n#C&7#v%o|111
+Existent@12|(J(w'm(}&@#b,#6#^%Y*b(K#J,%9'p#b(}(J(w,%#)P%a'2*8&o*)&;|111
+Available@12|);*#*Y#K(7'&,)K(](u(7(2(3,(D#U#n)+#.%9,&'&s())V(;#]&@'8|111
+Accessible@12|(k(]*s*9*k(t,%d&6(D#.#n#U,(D#U)+#n#.'m,(G'+&(#;&)(n#d&k|111
+Present@12|)s*<(8#k*E#W,&@'p%9#b(J(w,&q#N(O*9(3(2,#m&+&u'F#B**)g(3|111
+Open@12|%q#T#>)k*'#H,)s#K%C#W)]'',(D#U#.#n)+%9,%#*X&R)7&N*U&p*)|111
+Vacant@12|&h&p&0(7(t(K,&?)K*[(t(K*9,%t'h'w(r*))k,)9##'^#/*?*<&w#S|111|%-&a(6'C%a,&&&0(])7*7,%-'t)+&M)1
+Timely@12|'C*E%v*f#k#H,(8*<)s#K#k*f,*o);&u*b(3(K,&<*b&^&n*U#9#V#l|111|,%#(d(Y**(g,)3'q#L*X'*
+Punctual@12|#-#0(D#U#n#.,%G)i({*H&s'T,*r)q%a*'&5)),(0&{*U(e*l)?*1(3|111
+Overwhelming (majority)@12|*((M&R)n'8*H,#6*s%a&O'F*k,'%#E#^*f(2(8,*&&N'1(2#8)3&q(O|111
+Innumerable@12|*D#P&C#T&O'F,(u)X)K(2*k#J,)]%v'C(<#k&;,)_)D)e*&&X%Z(B*k|111
+Inestimable@12|%o%t&?#J(3(t,&C&0#^*k&O'F,(u&h(O(7))*k,&#(U%}'-*X(X'^(6|111|+#%G&2#K%i,)_(E&'&h#=,(b())>*Y%M
+Incalculable@12|#9%q#E*''&(3,*r(]'%*9(3&O,*#%Y);#J(2*9,)d(X(B'**;)e'1&n|111|%4'^%/(U*p,&@)v#v(v&m,%6&G)d*K)Q
+Numerous@12|*s'w&u*b(t*9,#K*<)]%C'C#W,#6#>'h*b&O(K,(D#U)+#n#.#b,*R&?*k&c'1*b(E(2|1111
+Countless@12|%C(<''*<*f)s,#H)]%v&;&5#k,(8#H)]''*E#W,)C&F(+#o)K#a*Y)%|111|(0)R*f%h)r,,*2)R%h(0*f
+Durable@12|&q(r#9(7'F*b,*)#N(k)k'&'F,&p)X*[)k(2)),*0%U(n#r&s(f(I(7|111|(J(b#@()#n,#3(r'I*'(Q,&p(<'/#d*#
+Enduring@12|#K''%C&;(<#k,*Y%o*D)k#K&5,#P*#%q(7(2*k,)G*_*5(+'D)=({*Y|111
+Lasting@12|*r%t#N*f*9&O,);&0(k#J'F*b,)q(r*o*''&)),*b*s)Z(.&^(Y%C&o|111
+Long-lasting@12|'w%o#T*''&(7,*[*o(O'F*b*9,'C%v*E%C''&5,*5)='r)2&Z&6*o)s|111
+Resilient@12|%a)q*Y)k'&(2,(D)+#U#n#.'m,(}'p(w&@(J%9,'&&I(K#T'9'C)S*9|111|(T*S%s(z'B,,
+Strong@12|)s*E#H)]*<%C,(8%v)s#K#k*<,'h&h*#(7))(3,(<&;&5)]'C*E,)?'C*<&6&D#S&;#3|1111
+Obstructive@12|#W&;(<(8%C)s,#6#^&u#H))&5,'G)/)i(I'>(),)6)i*M#R*N#}#V&;|111
+Hindering@12|)K'%%Y*k(K*9,(}(J(w#b'm'p,(u&p*)'w'F*9,%s&d)v(p&n&u'9#^|111
+Impeding@12|*D#>&?#J*k(t,(J'm(}'p#b%9,#E#9)X*''&(7,%_&C#v)d*b)v)m&5|111
+Hampering@12|%v*f#k)s&;#H,#P&0);(2(K*k,(]*Y*)(3(t*9,)d&d(l(2(e#N#w&u|111
+Inhibitive@12|%t(r'h#P'F*9,*s%a*D)k*'#K,&q&C%q#J&O(t,*X'5#d#R')%I*;)B|111|#3*'(E(Q&',)U#n)H(b(),({*Q#n&I'z
+Deterrent@12|*o#^&h)K*9'F,(O*#(u))(K#J,)q%Y&q(7))*k,'5)&*N#I&n'1%q(p|111|)_*'(Q(E#=,'A&)'Q)b&t,&W'm'')B#i
+Increasing@13|#T%o#6)k*'#H,&?)X&C))&O(3,'%*[#>*'*b)),&4)V&-)&#]'5'9(U|111
+Rising@13|(k*r#N(2(3)),#9#E&u&O*k*9,(]#^(r(t(2(K,'Y#<)V(6#'(D'w)B|111|%')e)C%X)),,%T'x'o).)]
+Growing@13|)E*+%G'>(5&s,''*E)]#W'C%v,#6*o*D*b#J(t,'9*9)j#V(p#I(A*k|111
+Booming@13|*s&p#N)k'&(2,'%*Y%o'&*k(3,&@%9'm(}'p(J,)k&#%G#<(](U(K'W|111|&1*W(.(P'(,,
+Ascending@13|#E&C%a*'(3#J,*)&q(k#9&O(t,#W(<#k(8'C%v,(/&B&{%G&k)n%q%o|111|){#1'F*v*?,%y&5'<)'*b,)*%B#k%3*/
+Escalating@13|)q*r&h*f&5*b,);#T#>)k*'#K,*<*E&;''#W(8,'r*8(B'/(e))(r&n|111|*F*d%k)S&d,'m#e*]#x*Q,*7*T&s&Y*P
+Mounting@13|*#'h#P)k#K*f,%t&p&u(2#J'F,*s&0&?*'*k'F,*''9&g#v%a(r*9&N|111|'m&e*/%o'},&v*J%i&q'F,%g*4*-)7(5
+Soaring@13|%Y)X&0*''&(K,(O%q*[(t))(2,(u%a%Y)k*'#K,'3&4*A&-%N#r'#&.|111|%d(<'H(y#^,'s%d(<'H(y,
+Falling@13|(k&q*Y&O(K*b,'w)K&C))(K(2,)K*s#>%o'&&O,)4%&(v's'6#P#1&L|111|,(t*#%d)}#^,(t)P*#%T%7
+Decreasing@13|*##P*o)k#J(K,#N'h*D*'(3#J,)n({*+)%)/(5,&B&g&-*O'5#]&d(I|111|'''m);)<&N,)_(E&h&'#=,'n%f%V)9&>
+Lessening@13|(w(}&@'p#b(J,%d#-&6#0&C)+,(]&?'%#T&O*9,%I)m(Y&p(e*?*9&o|111|,,'U&l'_)l&j
+Diminishing@13|#9(](u*f&5(t,#E*)*r(7(2&O,'C%C(<)]#k#W,#f)3(C*&&Z(p#l#>|111|#l(;)d(+&e,#l*Y&O);(+,(N%m'B&#&g
+Reducing@13|&u*o);&5))(3,#N(])K*'(7'&,'m%9(w'p&@(},'o%y&L#<%Q*2%_&g|111|)x(g*[(8)q,,
+Descending@13|%q&h'w*'(3#J,(O*[(r)k#H'&,)X(k*[&p&O(3,*'%R&B#=#?&X')*8|111|&V&w#K#L(o,(9*b&V&x(5,'i(B(9'4*?
+Impossible@13|#U(D)+#n#.%9,)q%t&u#H'F(3,(J&@#b'm(w'p,&T&8%C#S)d#B#.'{|111
+Improbable@13|''*<%v'C)s%C,(w#b'm(}(J&@,(R())E)%(f'>,(N'z*k%f(O#T)]#W|111
+Unlikely to@13|*r(r#9)k*'*f,*s%Y&p)k*'&5,#6#T'h);'F*9,(%)a(@'O&D&Q*(&_|111|'a'G%A#w'k,,(&)O%r#8%}
+Impractical@13|#^%o*)(7*b(t,&0)q(u)k*''&,)]''#k'C*E&;,%})Z*]*9#8&Y#S&8|111
+Unfeasible@13|(}%9&@(w'm(J,''(<)s%C&;%v,(w(J#b&@%9'm,'}){#l#9#T#S)d#.|111
+Remarkable@13|&q#6*##J*b(t,%q*D%a*9(3(t,'w*Y'%%t&O*9,(O&?#^*D*b&O,'2#='4%f&T'C(>)]|1111
+Noteworthy@13|#>(k(r*b#J&O,'m&@%9(w#b'p,&h%Y*o(K'F*9,#=#C*9)K'1){*&*s|111
+Significant@13|#P*s)X(2))(K,)X%q*[*b*9(3,#T*r(]*k(t#J,#E&?'h(K'F(t,*j&u)T*9#Q#w&n*o|1111
+Notable@13|#E%t'w(K'F*9,&p*)&u(7'&*k,(8)](<)s%C#W,#='1(O(C#T#8&*'F|111
+Striking@13|(u#>&q*b(3&O,&0%o);(O#J(3,#P)K*Y#T*b&O,%a&h#6(7'&*k,'4*V&0#8&@&q)h#S|1111
+Marked@13|#9#N);*k(t'F,#^*#)q(K'F#J,(k*Y'w(2))(K,(K'9*9(T&d(l)v&c|111
+Angry@13|*('T)n(R()(5,%d&6#0&C#U(D,(8*<'C%v#H'','d*H#H'T'B'g'Z%n|111|%{)g%O(l*^,,(i'1)[(p(l
+Furious@13|*E*<#k*f(<&;,%d&6#-#0&C#n,%t&?*o)k'&*k,(K'9))*9#/)7''*h|111
+Enraged@13|(M(R%G)/&s(f,%d&6)+#.(D#U,&R*('G)E*H(M,*H)+'v'P'Z)}*2'G|111|&3#.'f'h'l,,%('9'L*C'D
+Aggressive@13|*E'C&;%C)s&5,'8(I({&R)i(R,'%)X&h(r#J*9,*[%q'h'&(2)),'A)U#N)p#m&r#X(>|1111
+Belligerent@13|*<)s#K)](<(8,(I)i%G)n*+&R,(J'p(}(w#b'm,*a&.*8)/#V#9*b)]|111|(s&<(}'=#4,#a%T%E#k&4,
+Even@13|&q*r#>&O'F(K,(O#6%a*''&&O,*D#^(u(2*b(t,#='##R&@*9*_'^*]|111
+Equal@13|*#&p%o(8&5(7,&0#9*)(7*k)),(D)+#U#.#n%9,&#&k%G(.#=&?(U'9|111
+Equivalent@13|(D#U)+#n#.'m,(]#E&u*'))'F,#N)q'h*'*k(2,'Y(n#r&7%s&l(6'^|111|,(O*.(A&v&>,*R*V&g*b(-
+Synonymous@13|%d&6#0&C(D#U,#W*f*E*<%C'C,&@#b(}%9(J'p,&0'C(>&*#8*o*1**|111
+Twin@13|*(()(5)n)E(I,*s%Y%o)k*'(7,#P*r)X)k#H'F,%*#E'g'>%.(W%m'l|111|(h*%*+#M(7,)c*&(M#M&/,##'{%(&%(@
+Relevant@13|'%#N*[(2*b)),)+#U#.(D#n#b,#k''*<(<(8#H,%Y&?(K#=&l#6*9(G|111
+Related@13|'G(R'8&s)i*(,*#%t&?*'&5*k,#U(D#.)+#n%9,)t'f&k'Y'.#Z&B%A|111
+Concerning@13|'p(J&@(}(w%9,&@'m(}%9'p(w,#>)K'w&5(t(K,&<'**k*.&+&^'('W|111
+Regarding@13|(}(w'p'm#b(J,&0);#9(2))#J,&@'p(J'm(}(w,*''9(I)c(/&<*9'W|111
+Connected with@13|#b&@(}'p(w(J,&u#^)q#P%Y(t,#b%9'm&@(}(J,%Q)r)@(D(k)/*c*l|111
+Linked with@13|*s#T&q(8))*b,)K(r*o(8*f&5,%q(O(]&5(2(3,*7*d%+%c)J#-%L&F|111
+Associated with@13|'%(k#N(2*k*9,%v)]#W''#K*f,%a*D#E(3))*b,(K'9'^(A&[(X*9%Z|111
+As to@13|#b(w(}(J&@'m,*)*Y(u(k#6&O,'p'm&@#b(w(J,)b&c#w#l(C'{*g*p|111
+Pertaining to@13|%9'p&@'m#b(},#6*o&h&5(K#J,#E#P%o*b(2#J,)r&0&r#J(E(>&*)h|111
+Irrelevant@13|*D)X'%(7*k(t,(D)+#n#.#U%9,'p(w(J&@(}%9,&?)j&[%P%q*<%Z*&|111
+Unrelated@13|&p);*s&5*k'F,(D#n)+#.#U#b,%t*#%q*f&5*9,)R&/)N&_%T#g%_)c|111
+Legal@13|*E)s#K)]%v'C,#k%C*<)s&;(<,#>&p&?(7&5(K,(2#g'C)6(K&Z#^#e|111
+Legitimate@13|#W*E)]#H''#k,)/%G'T'G*+'8,'h%Y*r(7*k(3,'9*9&5&<*j&N))#V|111|(Y#[)Z&Y)J,*m*a'w#T#r,
+Licit@13|#^&h(r#K*f(8,*)&0(](3(2*9,&q&u#9(t))*9,#_*F*J*9(X'5&<'w|111|*+&b#Q#{)k,)g#''G&8(g,*^#8)g*M'Q
+Illegal@13|'w#T(O&5(K*b,(u*[#T#K*f(8,&C)K%q)k*''&,*B*+(K'o)X%_'#%T|111
+Illegitimate@13|)s)]%C%v#H(<,(M'>)/&s(f%G,*Y#9%o))#J*b,*3)i#g)c*5(0){)p|111|'V*<&A'q)7,(j)D%t&P%r,)F'K'I&'&h
+Illicit@13|)q(O*D(2(3*9,&0*Y'w&O*k*b,)%({(f(R*H*+,'W#f(r(e*k&c&0*b|111|,*c&M%-&a)Y,
+Mortal@13|(w#b'm'p(}(J,%a%t)K*''&&O,&p&?#^*f&5&O,%F)#&Q%%%A(-%Q%W|111|,%.'Y#G'9&M,(%'3)#***C
+Immortal@13|)%*H)i()(f(I,#W'C''*E#k&;,#W%v'C&;''*<,&W*L&G%x%E'7(^(j|111|(e#9&;)h%?,%0%O'-*O(d,&Z*+*Z(k#c
+Disappointed@14|%d&6#0&C#n(D,'m(}%9&@(w#b,&R)E)%(I'8'T,)L(N(B#}&+)S(2(}|111|,,(e%?#Q)h'l
+Frustrated@14|(J%9(}#b'p(w,%d&6#U#.)+(D,'T'G)/(5&R*+,(6*+%_(B(x'o#R'/|111|,,'r#6&^%3%=
+Disheartened@14|'m'p(J&@%9(},%d&6#n(D)+#.,)n)%(M'8&s'>,&/*((g(x(S'o%4%T|111|,,%u#?(k'r*N
+Upset@14|%d#-&6#0&C)+,#N*));*''&)),#b'm%9(w'p(J,)L)f''*4'/*g('(0|111|&Q)O#F&y,&T%]%{%S'8,
+Disappointing@14|*#&q(]'F(K(t,*E)s#k#K)]#H,*r(k%a)k#J*k,&<%l(O'1(t)S%t*k|111
+Frustrating@14|%v*<#H*E(<'',#b&@(J)k(w'p,&u(u#6*'*f#H,'}*]#>&?%t%C)g)]|111
+Disheartening@14|#W#k&;%v*<)],#P#>(r)k#K*f,%9'm(}(J&@'p,&H%0()#b&>(;&{%C|111
+Upsetting@14|%C&;#K'C%v#k,*<(8#W(<*E%C,'m(}'p%9(J#b,#>()#%%t%C)]#W)s|111
+Worrisome@14|'h&h);'&*k(K,%Y'w#E&q#J(3,'%*o)q*b*k(3,'/'{('(A*M%f*X(p|111
+Distressing@14|%C)s)](<*<#W,*#&0%t(8&5#J,*s&?)q#N%a'F,)v&u*k'1&8%C*c)]|111
+Annoyed@14|%d&6#0&C#U(D,(}'m(w&@(J%9,&;''(<#H#W%v,#t%h&2%6(W)[%2'P|111
+Bothered@14|#.(D)+#n#U#b,%d&6)+#n#.#U,&@(}(w'm%9)k,*K%/#j(@'G%K'_*+|111
+Irritated@14|(u#P&p*'#K'&,'C%C''*E#K)s,%d&6)+#U#n#.,#b#I&y*b&;(>(o)s|111|%#'a%c'Y*I,%v%##w%;(p,*q#j#8(U
+Offended@14|#b(w'p(J%9)k,%d&6#U)+#.(D,#b(J&@'m(w%9,#{#K%#%E&t'H(@(g|111|,&Q*H(m%F&y,
+Jubilant@14|*(({*H'T()'G,'>*()i)/(I)E,%d#-&6#0&C#n,)I#G*d%=&a%[#E%<|111|%Z)c'f(=(W,'t%O%'(}%y,&Q*H)^#F&y
+Joyous@14|)s*E#k#H'C%v,#k*<(8)]''#H,*[)X#E(7'&(t,(%*H)G'R*Q)L*Y)R|111|#>'v'&'+'-,)4*z's#N#c,##)z%0%K(l
+Vibrant@14|({()'8(f(5)n,*D'h#T(7'&'F,(]#9*[)k'&'F,*S#<#*&x%s(C'r&7|111|##%b(L%2'1,'.)4'/(2&6,'3(L##(r)1
+Cheerful@14|&;'C(8)]*f#K,(M(R*H)E)%&s,(k*)%Y(7'&'F,'2#q({#I)Z&>'C&8|111|(s)0&%&8%],*_'D#&&<#b,#9&b&;(=#B
+Far@14|%G)n*+(M'G'>,%q&u'%*'(7(t,'p#b(w'm&@(},)V#a(C(G(-*c&l*5|111
+Faraway@14|*s%o)X(7*9&O,(r&h(O)k&5(7,%C*E*<(<&;#W,'c(b'@'b%U&('e#U|111
+Remote@14|*((5(f)i%G&s,#6(O#>*'#J&O,*o*r#^(2*9(3,#>(C'{#0(_#N).&T|111
+Distant@14|)K*Y#T)X(r%t,({)E'T)n'G)i,#6&q*o*r*'&O,#w#>'2)2&V#S&e(E|111
+Inaccessible@14|'>)%*+(R(I(5,%d&6(D)+#n#.,%9'm(J'p#b(},*t*]%q(z#C%s#w#Z|111
+Isolated@14|&R(M*H'T(R*(,&@(J#b'm%9)k,(]*)#E#N'h%a,'{)r&r)h#T&o&*#J|111|)s&u#2*B%G,,'M%A*W&&)[
+Close@14|()%G)/*+'8&s,#^#P&?(t(2*k,&;)s#W'C(<%C,''#k'C%C)s&;,(Y&w*<#J&Y(3&;)s|1111
+Near@14|(u*[&p#>);&O,({()(R(M(I)i,%G*H({)n*+'G,&R'T'8*()E(R,&[)g*;&*#S&e&O*e|1111
+Nearby@14|'>(f(M%G'T)n,%o&h*s)k*'#K,)%)/'G)i(I(5,)>%t'q#[)<#o#2'Z|111
+Proximate@14|#9'%'w(2#J(3,%q*D&u(K*9&O,&R*()E(f)%'T,'p'_)V&+*5*h')*c|111|'N#/&A&t#W,%K'N+##1'k,(t'l&6*G#p
+Controversial@14|)K&0*Y(8&5'F,*f)]#W%v(8%C,)]%v)s''#k#H,*4%T'')i&5)b*g#g|111
+Questionable@14|(O*)#6(t*9'F,(<*<'C#k''&;,#T'w*#))*k(2,#w'{('#e&{#i*.#0|111
+Disputed@14|%Y(k#N#P(u*9,)q#^);)k#K#H,*E(<%v'')s#k,(='Y&B%K']&/%4'q|111
+Equivocal@14|*<*E#W*f%v%C,)q(r'%(K(3#J,%o*#)X*k(2'F,(/(')e*g'{&@)i#g|111
+Confusing@14|#>%a*s*'(7)),(}(w&@'p#b(J,&?'h%Y))(3(2,()%C*p#s)])g#W)s|111
+Extravagant@14|&;*E)]*f)s(8,#W)]'C#K(8#k,*o&q&u#H(8*f,(S)7*f%4*]'}*J%q|111
+Overgenerous@14|%d&6#0&C#U#n,'8)/*(({&R(),#E%t&h(7*b(t,(n#7*n#a'#'%#U'-|111
+Wasteful@14|*Y%q*D))*b#J,)]*f(<*<'')s,%d#-&6#0&C#.,#w'{#>(;&C#&'5*;|111|)F#u'K'I(E,(e#)(7#}(2,
+Lavish@14|'>(f(I({*H)%,&0)K(k(8*f(7,(]#9#^(7(K(t,)k#x*('q'o'w%4)9|111|)#%O#(##*6,#S*%%&&b#M,
+Moderate@14|*r%t&p*'(K)),%a(u)K*''&*k,#K#H(<%v'C)s,*[#N'%*'#K'&,#>#w(G(l*#%a#}#=|1111
+Modest@14|'w%Y#>))(3#J,%d#-&6#0&C#n,'h)X(](K(t*9,*Y#T*r(r&?)k,*.(l&V'^(_*<(Y);|1111
+Humble@14|&0#6#9*b(t&O,#W''%C*E)]'C,#P&p*))k*'*f,*[*D(k*9'F(t,'^)3#/%P(Y&y'4(t|1111|(.#m(B)M%X,'t*O)X&9&P,&1%-#0*^(*,*3#B(4*A)*
+Mild@14|);*s%q*k&O*9,(O&q%o&5(8*b,*#&h*D)k*''&,)G%Q#<(+&R)%#Y*'|111|*[(V%O&M'D,#9#S)c&Z#Q,)z'+#w(p#(
+Insane@14|&@(}(w'm#b(J,&;*<)]*E'C#k,'p(w%9'm&@#b,)7(;*5)r#J#S&D#s|111
+Crazy@14|&;%v*<)s#K)],'p(}%9(J&@'m,%d#-&6#0&C)+,(w(M%b%F'T)L%V(g|111
+Mad@14|(w'p'm(J(}%9,%d#-&6#0&C)+,*H*+'>)/)n%G,*^#(%n%m(Q%7&G%k|111
+Insistent (on)@15|#-&6#0#.#n#U,#E*o)X*b))(3,#H*<(<%C&5#W,(.%P*?(t&y*b&;(o|111|,(W(Z%I#c'H,)N([*>*_*t
+Persistent (in)@15|#H'''C%C#k#K,)q&p#E*''&*b,&q&h%a*k#J(3,#-&6#0&C(D#U,)))U*p(E*g*b#3)]|1111
+Determined (to)@15|(D#.#U)+#n#b,%v#W)s%C#H*f,&s(5(R'G(M)i,)i*h(C&y&w&e)h(3|111
+Stubborn@15|&s&R'T'>%G(5,%t*s)q*''&'F,(}(w'p%9#b&@,%@(V(c(b*E(J(F)I|111|'a%S%-)5*C,%b(L'-'0%c,
+Obstinate@15|())E'8*((M(5,(<*E(8'C*<#K,&u)K*Y*'&O(K,(N(D#i&g(k*N*h*j|111|,#>&a(c(z)[,)o&P%})e'*
+Alien@15|)%*+'8'G)/(),&;#k(<*E'')],&0(O&u(K*b*9,#8)2)@&V*#'z)h'4|111
+Foreign(er)@15|#W%v(8#H*<'C,'w#9(u(2))(K,*H(I'>(R*()%,'-&<*M#?)Y#e){%a|111
+Unfamiliar@15|%q(k);(K'F&O,)s&5&;''#k#W,%d&6#0&C(D#U,'[*n&V).#0#V%l#S|111
+Exotic@15|(r*#&?)k*9*b,)i&s({(M(f'T,%Y'h#N(7(2*b,)y%8(b&h)t'i'@'N|111
+Extraterrestrial@15|%C(<&;)s#W*<,*o#T*)%o*r&O,*[#6#^#J(3*9,*l&{&6(C#k#>)h)s|111
+Optimistic@15|%d#-&6#0&C#.,*f(<&;'C*E#W,&@'m(J(w%9(},#0'C#l&D%C#k)]&;|111|#&(/)^#F&y,#m)f(3%x%f,
+Hopeful@15|%d#-&6#0&C)+,(O*r(](8#H(2,(w(}'p'm&@%9,(]&N&R&5#6%f&D'w|111|&Q)O%F(/)^,&T#G'1'Q%a,
+Positive@15|%v#K&5%C)]#H,''*E&5)s#k(<,'%#P&u*''&(t,(w'p(J&@%9(},)&)Y)Z)S).(Y(t(}|1111
+Pessimistic@15|''%v'C#k*E&5,%d#-&6#0&C#.,)K&?*)(t(K#J,&N%t)9(T&I(K#V(t|111
+Negative@15|%C#K&;*<#k*E,);#N#>'F*b#J,)](8''%v#W#K,'p#b(})k(J&@,)S(})&&0*b&8#l*U|1111
+Gloomy@15|#P*Y*s*''&(K,%a'w'h*''&'F,(k%Y%q)k#H&O,(?*K(L%0#R'3#U&C|111|%0'v(I&M#5,&1'&)0)Y#v,%#(}'+&%#'
+Hopeless@15|&p#^#6))(3(2,#b(w'm(J'p(},%d#-&6#0&C#n,'5#m)0#}(2)S&+&[|111
+Unique@15|&q*[#T)X'F*9,'p&@'m(J(w#b,(D)+#U#.#n#b,&h)q*D(7*k(t,%t&r#6'w';(t%}){|1111
+One-of-a-kind@15|*o*#(u'&'F&O,)s)]*<*f%v%C,&0#9'%(7'&*k,'3)B%t(]#&#6'8'r|111
+Original@15|%o(]#P#K*k'&,*f&;''%v)s%C,)E%G()'8(I&R,(r#E'w&q#J*9,*V*5*_)/';)r&w#8|1111
+Real@15|(<#k*f#H*<&5,#>)q%t&5*f'F,(u#^*[)K(3&O,);&p*s(7'&(K,&6(-)i#g#9*o*)&O|1111
+Authentic@15|*D%o(O)k#K(7,(r#T&0&5))(7,'%*)&?(7*k#J,(n)B#r(7%Z&s(I)v|111|,'(*R(g'M(O,*A(J%q)U)H
+Irreplaceable@15|#9#E*o))(7*b,&h#N*#*f&5(2,(}(w%9'm#b)k,%R(U)2)e'2'^*c(D|111
+Genuine@15|%Y%a*r)X*9&O,*Y%t&0*f&5(2,'C(<%C&;)s#H,*E(8'')]#W*<,#J&}&*&o)M#X**)]|1111
+Rebellious@15|*H)E(f'G()'>,'C#W%v)]#K&;,(8*E%C*<#H)],#4'V#m%A)L&;&O)s|111|%b(}%D(p%Q,(V*X(z(s#w,%{)g&('-*C
+Insurgent@15|(r&u'%))(t(2,#9*o(O*D'h(3,(<#k'C''#W(8,*2%4#o&s%G&d(x%_|111|#a'r(^%T)>,'f%u%I#a'H,)N#z'4%t*7
+Insubordinate@15|*+)n&s)E*H*(,(<*E&;)s)]%C,'p%9&@(J'm(w,'p#m*5%9)7*h|111|%s*v)9*J#7,)l%1*0*D'w,
+Disobedient@15|({(5)/(R)%'G,)i&R(f)/(I'>,(D)+#.#U#n)k,(b&F#j(F(n%4*f&Q|111|&T#G%S'=*6,%S*l#G%{(B,
+Defiant@15|&;(8'C%v)s*E,#k#H%C*E*<)],(}&@%9'p)k'm,&Q%%&6&D#q(0#g)Z|111|&1*;'G'4([,(&(@%]*O(R,
+Narrow@15|(]#>*Y)k'F&O,#6#T)X(7*k'&,#N#P&p)k(2(3,((#A#L)C(^#U%1&-|111
+Slim / Thin@15|)K*s&?*'*b(t,%q'w(k*9(2'F,)q(k#6*'(7)),(H(Z*S(F(d#6*'*E|111|)%#E%*%_'-,(&%<'Z&8'L,
+Shallow@15|&u#>*))k*''&,#E'h*[&h'&&O,)i({)n&R%G'G,&)(1&('p#g*N*U*<|111
+Qualified@15|'T*+&s'8(M&R,#-#0(D#U)+#.,(R)n)%*H*('T,#x&a*=#**%(g)P%^|111|(n'{#q%W(v,&Q*H(/%L)^,%?*N*=&R#6
+Capable (of)@15|%d#-&6#0&C)+,)E(5())i&s(R,%d#-&6#0&C#.,&I(o(C('#3*p(>*<|111|,)7%G'^#<#O,
+Proficient (in)@15|#-&6#0&C#U(D,({'8&s()&R(5,%d#-&6#0&C#n,)B)D#6&l(f'i&>(N|111|,*t%e)V(-)',
+Skilled@15|%G*H)i'T*+(I,(M(5(f)/)%'>,*r%Y&q*9'F(3,)k(7&.'W%Z&d(X)E|111|#d'o&^#i)>,(O(5&8'*'u,'&'n(1*T*X
+Eligible@15|(D#U)+#.#n#b,#-#0(D#n#U)+,(R*+(I(M)n)/,#p%z'S&f*F%k*B(n|111|,,*+#Q(Z']*=
+Entitled (to)@15|(D#U#n#.)+%9,(D#U#n#.)+'m,(D)+#U#n#.%9,&N&l'8&r#'&@)@(;|111
+Equipped (with)@15|(J'p&@(}%9(w,%d&6#0&C(D#n,%t*#);)k#H#J,(9&<*h&y'['C*b#W|111|,,(%###z)f'8
+Decent@15|(u%o&0(8*k)),'h)K#>(3*b)),'8)E({(M(f(5,#2'p)I%i(^&.)@#b|111
+Civilized@15|)n%G*(&R({(I,(]#^)q#T)k&O,&h'%#9&u)X&O,)E&V)2({)/';(C&u|111|%A&*)s&A#A,(m#Y)e(x#_,'D)b)K&>(P
+Polite@15|*f%v#K#k*<#W,(D#U)+#n#.'m,#k&;(<''*f#K,)v&r)9))(k)j*s*X|111|)#'q%Q&P%X,,*F*{*o(z#;
+Honest@15|'C#W)s(8&5'',#b(w&@(J'p(},%a*['w&5*f#J,)o#{'X(<&P(&%E&M|111|)z%#%{)x#w,,)0%#*^'9*P
+Candid@15|%v&;(<*<%C#H,%d#-&6#0&C#.,#W'C#K''(<*<,%T&N)v%Z&r)9)j)b|111|)z'v*<&(#;,,(Y'[((&H&g
+Frank@15|#k'C*E(8%v#W,(}#b(J'p&@%9,%d&6#0&C#U(D,(Z)(%T&/%Z)v&N(7|111|*s%U'6*)&X,,
+Fair@15|%q&q#P(8(t(K,*o&?*#(t(2#J,''%C(<#H)]#W,&@#b'p(w(J'm,)B%Z&r#O(/'5#d%I|1111
+Just@15|#E*r#^(2(3#J,(f'G(R)/*+%G,&;*E)s#K'C#k,&6&r*c*j&^&e***1|111
+Cruel@16|%v)]*E#H#k*<,#.)+#U(D#n'm,(<)]&5*f'C&;,#8&_&^)@)R(C%W*5|111|)q*R'X*g&.,,#>)1(l(j%S
+Brutal@16|)s%v#W*<*f#K,)s#k#H%C'C'',(k(O%a*s#6&O,&A)+)N*f)W(=)f'_|111|*c%v%#)g*l,*c%b'L&9#1,%.&%(H*^*C
+Merciless@16|%C*E)]''#k#W,%q*D(u)k(8'&,'G'T())E*H(f,)5)>#+%<(<'X(V)W|111|%()5%R)-%y,'t%O#(*O(*,%](s)z(d(@
+Ruthless@16|)%'8&s)i'>)/,*Y%t(](K))*9,&5%v&;)s#K%C,*a#o'#(.#U)L##%}|111|&T%c*w(#(I,&x%/'i)f#Y,*4'b%R&f#2
+Inhuman@16|&5)](8)s#W*<,#N#T*r*b'F(3,(<*E''%v&;*f,%o&V'1*#*s);'(*U|111|%m#C&&%g&v,)j'o#i*u'',(i(p'O(o'=
+Bankrupt@16|(}(J&@'p(w%9,&s'G*+)E(R*(,#b(w&@(}(J'p,&f&z*i*%'b)k'c&5|111|,)v+#)[%s#g,
+Broke@16|(}'m(w(J%9#b,(}#b'p'm&@(J,*((5(M'8)n)i,(.#m'4%P(})s&Z#s|111|,,%-%b*-'P'L
+Penniless@16|%9(w&@'p'm#b,%G'T({(5)%)n,%9&@(w#b'p(J,)F'T(b)l'x%J%v(M|111
+Flexible@16|(<)]%v#H''%C,#K&;#k(8&5*E,*)(r);*'(7(K,#&(X%}#c'&%I(T&I|111|,*U%J*-&z#<,'j%5)o*.%4
+Elastic@16|&p%Y*D(7#H(t,*o(u%t))#J*9,);#>'%(K(7*k,'^(l(U#a'&&7%s(D|111|'C*V*.))(L,%'(T(S&q'A,(q*A(?#p*2
+Malleable@16|*s#^%a*'(7'&,(<)])s*<*f%C,%o*[(r&h)k*9,'.)C(J*J'i)2)Q#b|111|#v'N&2(8)5,#B#d)*#@'5,#D('#1)'%G
+Resilient@16|)X)q'h)k'&'F,#.(D)+#n#U%9,(}(w'm(J'p)k,'&&I)S'C(K'9#T'{|111|%i%W*B*D)A,,
+Complicated@16|&q*Y(O(K*b#J,%v(8&5#H#K#W,#b(}'m(w&@'p,&8&?)Y))#8)s*U*o|111
+Complex@16|#9#6#P(k(3&O,*#*)'w*b(K(3,%9&@'m(}#b(w,%Y&p#N*'*k'F,(-)B'(&q)S*b)g**|1111
+Elaborate@16|'C&;*<)s#k*f,%o*D#N*k(7)),#K'''C*E(8(<,*%(y#-(](l'w&m'A|111
+Intricate@16|%q&u'w(t'&*k,)K#E%o*b(K&O,*H'>(I*+)i%G,'3%T'}'*)_#c'A(A|111|'+'v%>*g(R,*Z#{(q#?&=,%_(r)_'I*'
+Puzzling@16|)]%v*<&5*f&;,'C(<#W#H)s#K,'p(J(}(w)k'm,())6#k)7&I&+&n)s|111
+Perplexing@16|&0(]#P#>(3&O,&?(O%t'h'%(3,%9(}#b&@)k'm,)6(/)d#w*V)s('&r|111
+Confusing@16|#T*Y%q*'(2(7,(J%9(w#b'p&@,%Y#E*r(2))*9,()#W%C*p#s)s)])g|111
+Bewildering@16|)K&?&0'&(K*b,)q*o&u*'(t*k,''*E(8#k#H*f,'3#k'r#&)v&>#W)K|111
+Misleading@16|&h*#*[(t(2#J,%a&p#6))'F*k,*));*Y#J*9'F,#k&@)Z*s'1&^#0)3|111
+On the brink of@16|%C#W#K&5)]*<,&q(k(u*b*9(3,)X(]*s*''&(2,&_*a)X)a*c*j&^#m|111
+On the verge of@16|(<#k%v*<&;'C,'w%o*s)k(8*f,(}%9#b'p)k(J,#a(z%I*n(e#8*V*p|111
+On the edge of@16|%9(J'm&@#b(w,(}(J&@)k(w%9,'p%9(}(J&@#b,%7'b(c(L(q%3)>'c|111
+On the threshold of@16|'m(}'p%9#b(w,)s#k'C''%C#K,#^%q)X&5(K*k,&5)Y)7'W)s&w*V(_|111
+Be about to V1@16|#P#E&h)k(t*f,(r#9);)k'F*9,'%&?#9)k#H*b,'Z'a'b%X*K)w&J'<|111
+Gradual@16|*o'h&q))(t(2,(r*#*[#J(3)),#6(k*)*k#J(t,)T(A)p#k&k#'&7#Z|111|&+)e%8(V%k,'?)V&Y&V'^,))#W%m#A&o
+Step by step@16|'m(w%9(}#b'p,'8({'T()(M(I,&@(w'm%9(J'p,)c&t(A)P)b&5)T)6|111|,)+#0&@&8&m,
+Slow@16|#T)K&p(K(2)),#.#n(D#U)+'m,&u#>(](t#J(K,*4)&'''A)a#k*M#d|111
+Sluggish@16|(u#N%a)k'&(2,*r*D%t*k'F*9,(J(}'p#b&@(w,)^)<*B%y'o#*%Q*F|111|##*O'3#O'T,'C&+*}&-#7,
+Ambitious@16|%v(<#W)](8#k,)n)/&R(I(f*(,(O%Y&0'&*k#J,(l*N*U#W(3)9)s&;|111|'1#s'Q*m(o,,'()p*{&H%4
+Determined@16|(D#.)+#U#n'm,*E&;)s*<''#K,*H(R&s)%()*+,)h)i*h(C&w&y)s&e|111
+Motivated@16|'G)E&R'T'8*(,%d&6#U#n(D)+,*E#W&;)s'C(<,%4%_(l)p'&)h#f#]|111|'r%3*](?)>,,'r%3&W)>%=
+Thoughtless@16|''&5*E%C*f%v,%d#-&6#0&C)+,%C#H#k)s'C#W,%W)7#I*f*M&I&o)g|111
+Inconsiderate@16|(R'G&s)/(f(),'>(5&R(I(f)%,&E#0#.(D)+#U,*3%K&s)V%4'_)b*'|111
+Insensitive@16|(<%C&;#H*<'',(D#.#n#U)+%9,(J#b&@(w'p(},#k&[#W*Z'C(}&}*o|111|%x(O*w*L*_,,
+Careless@16|)q&p)X&5*f(2,#P#T&0*'*b(3,%d&6#0&C#n(D,'&#R#b&g#i*c#/))|111|)C)N&_*(#f,,
+Reckless@16|%o(k*D*'&O*b,(8#K*E)])s*<,#^*r#6(7'F)),))&I)p(Y*Z)Y#k*;|111|,&T%S(j'P(*,
+Sharp@16|#N*[*Y&?&u(3,(])K#^(K))(t,)]''%C*E&5#K,#>*));&O*9(t,*8*?'/*c(}#X&}*b|1111|%(*;&s)=(9,%O'V&.'j)K,%0#g'&){&9,(m)v(B#D&s
+Dramatic@16|&q'%#9*b*9(t,*o)q(O(2))(K,'w(r*#'h'F*9,(A#k*8*;*X#I(T%l|111
+Drastic@16|(u%Y%a(7*k(K,&?*r*o*b(3(t,*)%t%a&O*b'F,(A*'%s#v#')9)&#R|111|)j&='o%6#i,)j)}*N&=#n,#_(x'B&Y'S
+Steep@16|%q*s&p&u(k(t,#E(O&h(](3*9,&h'w'h)k*'(7,#G'l#E%7'x'k'n&A|111|&a&%'C'3'k,%^&U#E%*#%,(f(M&/'h)t
+Vertical@16|*Y#N)K'&#J(K,'%#9*[(2&O'F,#T#>&0)k*'(7,)X#&#]';'r*.%Z'w|111|#v*7*l%J(S,,'X*J(n*r%g
+Stark@16|*s*D&q#J*b(t,'C(<)](8%v*E,(u)q%q(t&O'F,#k)h)Z%l&q(O&8).|111|#3%_*'(Q#=,,%'#4&l'1([
+Close@17|)n'>)E*H%G)i,#6%Y#^*k))*b,#H(8%C&;'C*f,#H#k&;(<#W'',*<(Y&;&Y&w#J(3)s|1111
+Approaching@17|*<)s#k&5%v(8,&h*o);)k*'&5,#E#6*[#H(3#J,%s%I)_&x)m(U)V(z|111|%W*U*g*7*v,%k&S#R'F*?,(0'>'}#l*f
+Imminent@17|(r*r#E*f&5#J,&@'m%9(w(}'p,#W&;''%C)]#k,#j)^#{&E%/%<)*%K|111|'9(D(A#s%/,,#w'4'L%A)S
+Impending@17|#P*)%o)k*'(8,*##N);(2#J(3,#K*E)s#W&;)],#-'V(8*(#4*a%T)j|111
+Looming@17|)X%t#9(2(3*b,*<(<%v*E'C%C,&q'w(r)k*'(7,%A%G*(*a*f)m#4&R|111|&T(g(P%c*<,%*#%#3%_#w,)+'w%O(p&A
+Wide@17|&p'%*#(7'&*k,(u&?(O%Y&O*b,(k*s#6&5(8#H,'u&J'h&h(q*[%1#@|111
+Broad@17|#>*D%q'&(7*k,&u%t)K*''&&O,*<(<#k'C%v)s,(7%s(6&.'&%o)='#|111
+Large@17|%o&0)X)k*'#K,#P%a'h#T*9&O,({(M()*+)i(f,*6#f*1*.(e);(Y&e|111
+Thick@17|(]*[(r)k'&)),%v#K)]#H%C*E,*Y#^#>*'(7'&,*r*@(y%i#-%x&j'd|111|(%'a%](}*6,*c't'{#g'-,)(%&*%#*(7
+Fake@17|''*f#K#W*<%v,)q*s&?)k*'*f,*##9*r(7(K*k,&%)u%u%;'0#t&h(m|111
+Forged@17|'''C&;)s(<*<,#N(k*Y(7&5)),%t&h#T*9'F&O,'8#q#])D'%&m&@#%|111
+Counterfeit@17|);#E%a)k#K*f,*)(]&u)k))#J,)q)K'%*'*k)),&'&((0'8(S(I(u'o|111|#O'G(#)q'R,)})]&L'@'',%6'@%j'm''
+Imitation@17|&q)X'h(K'&(7,(u&p#P)k*f'F,'w%q(r)k'&(7,*0(h#7*[*D([%D*F|111
+Familiar (with / to)@17|)]#k%C'C#W'',%d&6#0&C#U#n,&@(J(}'m'p(w,%0'&'z'r#b%9)2'[|111
+Acquainted (with)@17|%d&6#0&C#n#U,%d&6#0&C(D#n,%d&6#0&C(D#n,(Z*J)n&s(E)@(;)r|111|,,&Q*H(m%F)O
+Accustomed (to)@17|#.)+(D#U#n#b,#.)+#U#n(D'm,*D#^)X)k(7'F,(F*S(7(@)2(.*5'4|111|,*H(m#&%+%L,&1#q(G%N(H
+Malfunctioning@17|'%)K%Y'&(3(t,(O*o%Y*'(2(K,&0%q*Y*'#K#H,'O'@*L'3(S#r&C(-|111|%5%P'%*D*d,%5(D&@&l((,
+Broken@17|&q(k#E*'#H'&,%o#P%a*'#H(7,(<%v*<)s&5&;,#3#M'p*B)E(3&;%C|111
+Defective@17|(]#T*s*k(2#J,(u'h&u(K*b(3,*o*#%o)k*9)),*0&('-'.(0)_#;'+|111|()&N*8%6%j,*))9)q*I#q,&r(;*Y);*Q
+Impaired@17|&p(O&?(t#J&O,&s)/&R'8*H)n,(8'C''(<%C&;,*1&{#%'4&T&e&*#W|111|([(z&)(o(B,)g*_(9&+#8,*;&T%e'[(Y
+Faulty@17|'w);*[*'*k(7,*D#9*r*'#H'F,#>)q#6*b#J(t,%G'8'i'.)_#;'')6|111|%l*1*n,(%%-#y&M)N,(i'v*o#/'4
+Out of order@17|(J(}&@'p(w#b,%9(J&@(}'m(w,%t#^)q(8#H(2,&U*>&L)<'Y#;)m'o|111
+Out of service@17|%9&@(J(}#b'm,'m(w'p(J&@#b,#-#0#.#U)+(D,'g(4)l'c)8'R'b(<|111
+Gone off (food)@17|%9'p'm(J(}#b,%9'p(}#b(w&@,(J#b(w'p%9&@,*G#+'h'N*=)A%M'a|111|%w%Y(P%+,,
+Spoiled@17|*)*Y#>)k#K(K,'>(M(R'T&R'8,&h&0'%)k*'(3,%p)c(b#x#j&i%@(a|111|(&)X'N(1(*,%0(})e)0%c,)g'N%{(l%f
+Laborious@17|#N&h(]))(2*9,)X%q'h#H*9'F,*E#k)]#W)s(8,)m(k(E*1#=&?)?&u|111|*a&z)Z&j*r,)W*t(v)M(u,)x'_*B#Y)@
+Hard@17|*E#W#k&5*<'C,)]''%v#k%C*E,*D(O(r*k(2&O,&E#0#.(D)+#U,*1(e&+&D&o*9)g(3|1111
+Difficult@17|&?#E%a#H*9(3,#.)+#n(D#U%9,#N&q'w&O*9(3,)]&;%v(<*f)s,(E#.)i)0)?(t)d#s|1111
+Challenging@17|&u#T*s#H'F&O,%o*#*o*'(K&O,(J#b'm&@(}%9,)Y)p)?)d&Z#>'{&}|111
+Demanding@17|#K#k*<&5*E'',(}%9(J&@'m'p,(5(R)E)i({*(,*N&I&q*?'{('#B(3|111
+Arduous@17|#W%v(<*f*E#k,(k%t#6#H&O'F,(8#K#W)])s&;,*%(y&/'f%I&x*(%G|111
+Strenuous@17|%Y#P&p*'))(K,)]%C(8*f%v&5,*r#^*)#J*k'F,)m*R#.(E(X#f*1(k|111
+Malicious@17|'C&;%C''(<#k,*[#^);#K(t'&,)K*[&p*b))(2,''*f&5*E#W)s,*6)i&C(G'*#f)Z#g|1111|(s*c%a'=#u,%v&x)#*-'-,%p*s&P#L'M,%.(g*['k(O
+Malignant@17|(u*)*s#H))#J,)X(k#9*'*b'&,(w(J(}'p&@'m,&&(v(j*K%&%/&4%Q|111|(&'D*;*L*F,#*(W#})/#N,
+Malevolent@17|'C&;*<)]#K%v,(8*<&5*E%C#W,);%o#N#P*D(3,*2'D';)E&s)Q&d#/|111
+Mischievous@17|&s'>(M%G(I)%,)s(<(8#k#W&;,'G(5*()E*+)n,)-%k*q%u%b*/&i%@|111|%((@'9'1&(,&1%2&8)C(},(i'{(p%2*m
+Embarrassing@17|#E#>&u*f&5(2,'C(<%C%v*E*<,'C)]#K)s''(<,)6&N''*M&Y)7(}#V|111
+Shameful@17|*Y(u#6)k*b'F,'C''*<*f*E#k,%q'%#9(8&5*k,*>'V&/%A*f(0#4)=|111
+Humiliating@17|%t&0*r)k(8*f,)]#W%C)s&;#k,&;(<'''C*f%v,'r&V*c)m*Z#O'}*1|111
+Corrupt@17|'G({'T&s'8%G,)](<''#K&5'C,(r&0&?))*b(K,(0';'W(E#l)9*R(G|111|(M'7#.*+#M,*^(I)o'X(6,'r%E&^*2*]
+Deceitful@17|)%*H%G'>'T(I,%v)s)]#W%C*<,#W#K*E(8)])s,'8)r&c&e(>*g&*&;|111
+Dishonest@17|)/(R)E&R'G)n,*o%a)K#J&O(3,%d#-&6#0&C#.,'8*j#.#V#w)d*)*g|111
+Degenerated@17|())i(5*()/(f,)q'w(O*'))*9,#E#N#^(t(3*b,)2*#*s#?(E*O(r%P|111|#Z'n'w(9#f,*W)s)L&D(1,%7).(J(X'@
+Formidable@17|*+*H)%({()&s,#T(]&q#H*9'F,'h#9&p(t&5*k,#*)m#]*1##%}%f*j|111
+Frightening@17|*f*<''*E&5&;,%C&;#k#K(8*<,&u%a'%*'(7'&,'4'z)?#B&*)]'F#W|111
+Intimidating@17|%Y&h(u'&*9'F,(w'p#b(J'm&@,(<#W%C*f#k%v,(;()%9&?#>#s)g)s|111
+Dreadful@17|)K%o*)(8))*b,&?)X'w))*b'F,'C(<''#K#k&;,#;*8)a(O#V(Y(}&p|111
+Scary@17|)s#W%v*E*<&5,#H#J#W%v)s*E,#H'''C&;%C#k,'I(J%t&>)?'['F&D|111
+Fearsome@17|'G)n(R(M(5*(,(<)]'C''#H)s,*##T*Y*'(2#J,*J';'#(f#%#e#/)/|111
+Alarming@17|(O&0*#(t*k(K,*r%Y*o(2(K(t,*f%v)]#K%C#W,)m#I&V(u#l(E#.'5|111
+Horrifying@17|*<'C&;(8*9*E,'h(]%q*k'&#J,*s(r*[#>(O%q,*1#Q&T&r#>)h&}*o|111
+Terrifying@17|%C)s(8)]#K*f,(k&h);)k(3&5,(M(f)%%G&R)i,&V'z()*_'2(O*c%C|111
+Innocent@18|)E'8({&R'G)/,(w'm(}#b&@%9,%o&p*D)k(8(t,*+*H'T(5)/(f,'t%Q#;'_)F#I&T)g|1111
+Guiltless@18|(w'p#b%9'm(J,()(I)%%G*(&s,%C(<*<#W#k#K,(w'p()(I%C(<|111
+Blameless@18|%v#H&O''*9#J,(}#b(w%9'm(J,#-&6#0&C#U#.,%a(r'4&0*l&6*o#.|111|(i(T)K(j*7,,*H%F%+(m%L
+Deliberate@18|'C&5&;(<#H#W,%v#k*<)]*f(<,)s*E*<&O&5%v,)c(.(G#g&5)Z)a*j|111
+Intentional@18|#6(]*r*''&(2,'p(}&@(w%9#b,&q)q*#'&(K(8,'')6%a&q*#(r*6#^|111
+Conscious@18|&;'C%C#k#K*<,*f''(3%v(8#H,(M'T(I())n(R,#N)q#T))(C#w)b&^|111
+On purpose@18|'p(}&@'m(J(w,#b(J&@(}'p%9,(}'m'p(J%9(w,(9%W%9)=#O({(;)&|111
+Premeditated@18|'')s#W#k(3*f,*E)]#K'C#J#W,&5&O%v(<#K*9,(<)G%v(1'T%Q%)(8|111
+Following@18|&;)s(8(3%C*E,)K#N'%#^#J(3,#H)])s*9''#W,'%(N'4&;(E&w)g*)|111
+Succeeding@18|%t(k);*k(K*b,#k)]*E)s%v(8,*o#6#9(7*k(t,*Y&x*#%a(r#8(6)2|111|%T'o&G%o*K,%T#k*G'o*],#k*G&C'>&r
+Successive@18|%C&O#K'C*f(<,)i'>'8*H(R*+,#P*s'h(t*k(K,%a(r*#&x*8(t(p&V|111|*2*/&i(;(+,*2*Q*/(+%o,&K*2*f)d&?
+Consecutive@18|&5*<#H*f''(<,&q(u*D'F(K&O,*Y&0%a)k(2'&,(D*U#U'w#Z*X%K)e|111|#Q%C(^']%T,%C(^(J)])U,(A(n'G'Z#/
+Ensuing@18|&h&u#P'%*9&O,%C'C*E%v(8#k,'w#>*)*'(t'F,&]'P)l%)%d%v#n)+|111|(e*&%?(W*9,'L#8&H'Z#(,*%*+'7*Z';
+Respectively@18|'m&@'p%9(w#b,(}(J(w'p#b'm,%9'm(}#b(J&@,#'#I)X(6)_'Y&<(z|111
+Favouring@18|'p&@%9#b(}'m,)X%t#E*k(K*9,*[(u);(t*b(3,(k)q#T#'*;#m*<*?|111|#&%F(/)^&y,%U%p(o'J(x,)q&#*b&f'U
+Supportive@18|({)E'8*H*+%G,%d#-&6#0&C#.,%t#>&h*'(K*9,#9'8*&)b&})h*1)s|111
+Sympathetic@18|'T'>*()%&s(),#n)+(D#.#U#b,&;''(<#H&5*<,'H'_&H%9&C*N#I*h|111
+Glad (with)@18|&E#0)+(D#n#U,(J&@(w#b(}%9,%d#-&6#0&C)+,*S(S&{&>*U&Y&y*l|111|,,(>*H(m#&%F
+Pleased (with)@18|%d&6#0&C#n(D,)+(D#.#U#n'm,%d&6#0&C#U(D,*4(N#Y'4&+&y(C*g|111
+Satisfied (with)@18|'>'G)/(5)n(M,%d&6#0&C#n(D,#W&;)]#J*f#K,)'&'&)'A&s#q)0)Q|111|(7&p'))k%[,&Q*H#&(/&y,'N't*_'j%a
+Content (with)@18|%d&6#0&C#n#U,'p(w(}(J'm%9,%d&6#0&C#U#n,*E);#9'2&V(t&D(C|111|&B)M#R,,
+Delighted (at)@18|%d#-&6#0&C#.,&E#0)+#.(D#n,)i&s()%G(5)E,'I%4%w%9)F#b*_#I|111|,,'+'1#m#y&<
+Delightful@18|#J#k'C(<&;&O,(r#N*o)k(7'&,&R({(f(M)i*H,)I%J%w&H&.*5&y#W|111
+Conflicting@18|)]&5#W*f%v#H,%Y)q*r(2*k(K,#k'C)s*<&5#J,#N&s*n#}))(Y'9('|111|&O&i)r&?&C,)R&O*f)T*E,&i)r(F);'}
+Clashing@18|*D)K'h(7'F'&,%C*<&;''*E'C,#T*Y%a*s#9#P,)R&s&q)@#]'z'*&[|111|#?)P%B).'x,)k(4&4'x&k,)k)P(4#?%B
+Confronting@18|)/)n'>({*+'G,(w&@#b%9(J'm,&?*[)X*b&O'F,*('###*V#m(}&T&6|111|&F#f%/*d'e,,
+Contradicting@18|&?%o%Y(O#6)k,'p(}(w#b(J%9,%C(3(8*E#K)s,#4#8';&y*g(C&;)s|111|*r'w&D%i'%,)^#F&y,'z*8'@*e*Q
+Contradictory@18|*<&;#H*9)s(8,&u(r&0(2*k'F,)]%v*E#k#J%C,(T#9*k(D&_(E*s)m|111
+Contrary to@18|''(<(3#k#K&5,*)&q#E*'))(2,&@(J(}(w'm'p,);#T#9&X*n)_#i'1|111
+Opposing@18|)]%v*f%C#J(8,(I(R(f'8&s'>,(k&p%q*b(t'&,)J)W(+)%)E#N*a&m|111
+Antagonistic@18|(3#W*f*<''&5,)n({(f)%'T'G,&;(<*9*E*f(3,&8&y'C&6&e*b&D#W|111|%e'q)i#K)V,,&6)P&4%B%E
+Conscious (of)@18|%d#-&6#0&C)+,%d#-&6#0&C)+,&@#b)k'p(J(w,)7)p&N&;#B'((o#X|111
+Aware (of)@18|%d#-&6#0&C#.,%d#-&6#0&C)+,'p(}#b'm%9(w,);#9(>*h(B#s(')M|111|,'y)&)G,
+Mindful (of)@18|#-%d&6#0&C#.,%d#-&6#0&C#.,)q#^%t))(K(2,#N&l(G*M#]);*N#%|111
+Awake@18|)]*9&;)s#W#k,&@(}'p%9(J'm,%9'p#b&@)k(J,#L%0(L(F%w&-'](9|111
+Alert@18|(}'m%9(w#b&@,#.)+#U(D#n)k,'p(w'm)k(}(J,%a(r)a);(2)7)d*U|111|,(>*H%+)^,
+Artificial@18|*##T'h*b&O*9,(]&h&q(7'&)),'w&?#9#E(u'&,&q#&(z);*s#Q%f#=|111
+Synthetic@18|*Y&p*[(7*k(K,)K(r(O*''&*b,)q#P#T))(2*k,(I(k&C%U&@(%(D(N|111|)H(b*A&=#n,#V'/(W#d)},%z(W#d)H&=
+Man-made@18|);*#*s%Y%q'&,)X)q&q*'*b*k,#6&u%o*''&*b,#1)X&F)C'q%R(D%a|111
+Surprised@18|%d#-&6#0&C#.,%9(J#b(}&@(w,(}(w(J'p'm&@,(i'?)z#x%H&j&M)#|111
+Amazed@18|#-%d&6#0&C#.,&E#0)+(D#n#U,*((5&R(I)/*H,'d*S#M*Q'O%j*E(d|111|,,%{&T*O#g'8
+Startled@18|'8)E)%()*+*H,%d&6#U)+(D#n,'C%v#H*<)]%C,%>&='l%-*@)4)O*m|111|%.#')1'k'D,*H)O(m%+%F,
+Astonished@18|%d&6)+#.#U(D,#W(<*E)s&5*<,&R*((M)E)i'T,&c'4#V&N(O(}*e#B|111|&Q*H(m(/&y,%#'a*6#+*W,(f(M)t&/%z
+Bewildered@18|)i(f&s*()n)/,'p)k&@(w#b%9,%d&6#.#U#n)+,(w&4)8&S%N&@'m*f|111|%(*l(l'<&%,,)O(m%+%L)^
+Perplexed@18|'')s(8#k#K#W,%d&6)+#U(D#n,(w'm)k(}(J'p,*e&r)p)g&D#3#W*9|111|+#*s#b#y#Z,)O#&%L(/)^,
+Puzzled@18|#K&O#H#J(<%v,%d&6#.)+(D#n,'T(R({()%G)%,#O)Q(G';*X*n(.&c|111|,'#*q#j#8*L,#a&R%q*=#?
+Exciting@19|'w&0*D)k(t'F,'C*f&;&5%C&O,#>*o(](k'F*9,)G'y%^#O&R(S#/(7|111
+Thrilling@19|%a'%#9)k))(t,*)#N(r)k(7*',%a*o%q)k'F'&,%d)O(i%X)^#1(y'<|111
+Awesome@19|#T&p*Y(u*r&O,*[&?'w(t(2*k,#^(k*##E*D&O,(C)]#0&e*)*1&;#3|111
+Guilty of@19|(8#H'C#J#K(3,*r#>#N)k(7*',(O(]#^)k*')),#F&W#u*G&%%'*@)'|111|(@(s%Q%]#w,)z%v'k*<(@,&1(}*c&5(V
+Criminal@19|#6*s*)))*k'F,%Y)K);(t*f*9,&u%o#P'h#J(8,#V(k&T*_(O&X%a#w|111|)v&&(x(##1,*o&&(3#L#O,)I%5#s)X)q
+Culprit (N)@19|&@#b%9(}'m'p,#b%9(}'p'm(w,#-&6#0&C#n#.,'m(](;)]&>&{#%%9|111
+Accountable for@19|&@(J(}#b%9(w,(J#b&@'p(}%9,'m&@#b(J'p%9,'o#0'W*M&<#e(X%a|111|,,*H(/#F&y)^
+Responsible for@19|(J(w&@'m#b'p,)q'w#9)k(2(t,(w'p(}'m%9(J,%4(n(U)c(D)Y*k*.|111
+Liable for@19|%t)X);*'(K)),&@(w%9#b(}'m,&0%o#T)k(2)),&U&L%<*3'6)<*0*F|111|'H*#(q)H)],*H(/#F,%}*0)E'<#h
+Sentenced@19|(D#U)+#.#n%9,(D#U)+#.#n'm,(I(5(M)n'>'8,%r&L#u*7&]&a#[)-|111|,,)g)Y*c#0((
+Convicted@19|(R)E%G(5'T&s,#-%d&6#0&C)+,(J#b&@(}%9(w,'V(8*+%A*f(g&_'p|111|'Y*m)#(A#/,,
+Imprisoned@19|#-#0(D)+#U#.,)i(M*+)%(I'>,'p&@(w#b'm(J,(=#D%))@&{#b&^*l|111|,%O'{'G&]'Z,
+Modern@19|'%#6&p(7'&(K,*E#k'''C#K#W,&h#>(u*b*k&O,)C#/'&#r)2'8#](-|111
+Contemporary@19|*)*[#P*k*b*9,&R'G())E%G(f,*D&0*o(K*b&O,%P&u%C)])2)@*#){|111
+Up-to-date@19|)K'%#E(t(3(2,'p'm&@(J)k(},#^&q(O(K(t#K,%Y&S(7'+#/%P%C(I|111
+Dependent (on)@19|#-&6#0#.#U#n,*H&R'T(f'G(I,#-&6#0#U#.#n,*'#R%P#m(l).);)p|111
+Addicted (to)@19|)+(D#.#U#n%9,)+(D#U#n#.#b,(D)+#U#.#n%9,(G&l'8&d))&X)])_|111
+Attached (to)@19|)+(D#.#n#U)k,(]'h*s(7(2&5,(D)+#n#.#U#b,'W)9##*.&w*l*<#S|111|%9'#*q)+,))*D*R*7%g,
+Adherent@19|#-%d&6#0&C)+,*(({*+(R&R'8,%d#-&6#0&C)+,*6#/'^)Y&;*j)b(O|111|,'[#7)J'R&l,&Q#&%L#F
+Fan@19|(w'p&@)k(J(},#-%d&6#0&C#.,*Y%t%a(7*'(2,%?%z)A)1(#'K'U'J|111|#U)y'g,,'+###>#G'&
+Native@19|)/({'8)%'>&R,)X(r%q*''&'F,(D#U#n)+#.%9,(s'e#;'@(H%L%D)t|111
+Local@19|)i&s*H)E(5*(,*+'G()(M)n%G,)]%C*<#J'C&;,)c&5(C'4&c*1(3*9|111
+Indigenous@19|(I)/())n*+%G,*r#^*s(3(t*b,(D#U#n)+#.#b,(+'D'E*J#/(7#r%P|111|&4&^*u'x)6,%3&^%j%@*Y,
+Domestic@19|&u*r%Y*f))*k,&?#N(k)k(7*',*#&?&q))(K'F,(R'8)/)i&s(M,'r)r(G#&(X)K*s&d|1111|%U*U(V'M'n,#e'o)w'm*u,)9#A#]*v%8,%j&N*K&e&L
+Endemic to@19|'p&@(J(}(w#b,'m(}(J(w'p%9,*[*Y#6'&'F&5,&z#p&]*I(c*2)>((|111|(>*H)O%F(m,(>*H%F)O%+,
+Harsh@19|)]*E''(<%v)s,%o%Y&h*''&'F,(<%v*E#k*<)],#T(O%t(3))*b,'#&+(Y#l#k(}#9'F|1111
+Severe@19|)q%a%q))*9*b,#H&;%C(<#J&5,'')s*f#W#K)],(k*)'w*'(2#J,'q%W&g(;)j#Y)a&+|1111
+Acute@19|#H'C#k''%C*<,&0*D'h'&(3*9,*o&p#>(2(8&5,#H*E)s#W(<*f,*?(_('#k#X*)*9#3|1111|(%*;'j%<*[,(w#%)F#3(*,%K(%)=&M**,(w#%#3%_#w
+Dire@19|);&h'%(2&O'F,#E#P*#*b(3#J,(8%v#W'')]'C,&u#N#E&5(2(3,*;&g)S%l).#N*U'(|1111
+Grave@19|)K#9*r*f*9&5,(u#6);*'(t)),)X%o*)#J'F(3,#H'C*E#k*<&;,#V&5)])j&g*h)d(_|1111`},verb:{w:"abbreviate|abide by|abolish|acclaim|accomplish|accumulate|achieve|acquire|activate|adapt|adapt to|address|adhere to|adjust|administer|admit|adopt|advise|afford|aggravate|alienate|allege|alleviate|allocate|alter|amaze|amend|amplify|annex|anticipate|appeal to|applaud|appreciate|approve of|argue|arise|ascend|aspire|assault|assemble|assert|assist|associate|assume|assure|astonish|attain|attend|attribute|augment|authorize|avert|ban|bargain|battle|benefit from|betray|blend|block|blossom|boom|broaden|bump into|cancel|capture|caused by|cease|certify|cheat|clarify|climb|coincide|combat|combine|command|commit|compliment|comply with|comprehend|comprise|conduct|confer|confirm|conform to|confront|confuse|connect|conquer|conserve|consume|contribute to|convey|convict|cooperate|cope with|curb|curtail|debate|decay|decline|deduce from|delay|demolish|demonstrate|depend on|deplete|derive from|descend|detect|deter|deteriorate|devastate|deviate|diagnose|diminish|discard|disclose|disguise|disintegrate|dismiss|dispose|dispose of|dispute|disregard|disrupt|disseminate|diverge|divide|divorce|drain|dwell|ease|eliminate|emerge|emit|emphasize|employ|empower|enact|encompass|encounter|endorse|endure|enforce|engender|engulf|enlarge|enlighten|enrich|ensure|entangle|envisage|eradicate|erect|escalate|establish|estrange|evacuate|evoke|evolve|evolve into|exceed|excel|exchange ideas|execute|exemplify|expand|expend|expire|exploit|explore|extend|fabricate|facilitate|fade|fade away|finance|flee|flourish|forecast|foresee|foretell|formulate|foster|freeze|fuel|fund|gather|gather from|gaze at|generate|glance at|glimpse at|grade|grant|grow|guarantee|hail|halt|hamper|harness|highlight|hire|hunt|hypothesize|ignite|illuminate|imagine|impair|implement|impose|impress|incorporate|indicate|induce|inhabit|inhibit|initiate|inspire|instigate|institute|interfere|interrupt|intervene|introduce|invade|invalidate|invent|isolate|justify|label|launch|leak|lessen|magnify|maltreat|mandate|manufacture|mask|mature|merge|mess up|mitigate|mix|modify|negotiate|nullify|obey|oblige|occupy|omit|operate|oppress|outpace|outweigh|overcome|overpower|overwhelm|perceive|perform|pin down|pledge|plummet|plunge|ponder|populate|pose|postpone|practise|precede|predict|prepare for|presume|proceed|procrastinate|progress|prohibit|promise|prompt|prosecute|prosper|provoke|purchase|quarrel|quit|raid|raise|ratify|rationalize|realize|recollect|recruit|reform|refuse|regard|rehearse|reign|reinforce|relieve|rely on|remove|repeal|reside|resist|restrain|retard|retreat|reverse|revise|revolutionize|rise|roam|sack|safeguard|scan|scrutinize|seize|separate|shatter|shelter|shield|shift|shoulder|shrink|signify|slide down|soar|spark|speculate|split|sponsor|spot|spur|stare at|stimulate|stir|stress|struggle|subdue|subsidize|supervise|supply|suppress|surge|surpass|surround|survive|suspend|sustain|symbolize|tackle|tear apart|terminate|thrive|torture|transform into|transmit|trick|trigger|uncover|undergo|underline|undermine|undertake|unearth|unite|unravel|unveil|uphold|urge|utilize|validate|vanish|verify|visualize|wander|waste|widen|withdraw|withdraw from|withstand|worsen|wrap|yield|zoom",p:"access|accidents|account|accuracy|accusation|address|advice|agree|airport|alcohol|allegiance|alternative|ancient|animals|apology|appeal|appetite|application|appointment|arrest|art|arts|asleep|asylum|attacker|average|award|awareness|baby|background|bacteria|ball|ban|banisters|batteries|beauty|behaviour|birds|blame|book|books|bottles|bread|breakfast|breakthrough|breath|bus|butter|butterflies|campaign|cancer|candidate|car|career|carpet|cars|celebrity|champion|chapter|charity|childhood|chocolate|choice|choices|claim|class|cleaner|club|clues|coach|coast|collection|command|communication|competition|complaint|complaints|computer|concept|concert|conference|conflict|consequences|contract|copy|corruption|cream|creativity|criticism|crowd|culture|cure|custom|customers|damage|data|database|date|deadline|debate|decision|degree|demands|desert|design|details|diagnosis|diet|digestion|directions|disadvantages|disappointment|discipline|discovery|discrimination|discussion|dispute|document|dolphins|draw|dream|dreams|dress|duties|duty|effectiveness|eggs|election|electricity|empire|employee|employees|employment|environment|estimate|euros|event|everyone|everywhere|evidence|exam|exams|expectations|experience|experts|explanation|falls|feedback|fever|files|findings|finger|fish|flames|flight|flour|flow|flowers|forest|forget|fortress|forward|fraud|fridge|frog|funeral|furniture|genes|ghosts|glass|goal|goals|goods|gossip|graduates|grammar|guests|gym|habitat|hair|harm|headache|headaches|headlines|heat|holiday|homework|horizon|hospital|hostages|humans|hundreds|hypothesis|ice|illness|image|impact|improvement|income|information|ingredients|injury|innocence|innovation|instructions|invention|investigation|invitation|invitations|job|jobs|judges|keys|kitchen|knee|knot|late|launch|lawyer|laziness|leader|library|lifestyle|limits|link|lorry|machine|majority|marathon|medicine|memories|memory|mess|message|method|milk|millions|minorities|minute|mistake|mistakes|mistreatment|monarchy|monument|neighbours|newspaper|nightmare|noise|norm|notes|notice|nouns|objects|obstacle|obstacles|offenders|onset|opinion|opponent|options|orders|origin|origins|outcome|pain|paintings|papers|parcel|parents|passion|passport|password|pasta|patient|payment|performers|permission|photograph|piano|plants|player|plenty|politics|poverty|predator|pregnancy|printer|prisoners|privacy|product|productivity|progress|project|pros|protest|protests|punishment|race|rainforest|receipt|recipe|record|refugees|regulations|repair|reputation|request|requirements|reservation|resignation|resistance|restaurant|result|results|risk|risks|rivals|rope|ropes|route|rubbish|rule|rules|rumours|sale|salt|satellite|savings|scale|screen|search|seats|secrets|sentence|shade|shelves|shirt|shock|shoelaces|shopkeeper|size|skills|skirt|sky|sleep|smell|soil|solution|somebody|song|sorry|sound|soup|source|speaker|sports|spread|staff|stage|stain|stairs|stamps|stars|statue|stereotype|stop|storm|student|students|studies|success|suggestions|suicide|summer|summit|sunset|surgery|surprise|survey|suspect|suspicion|swamp|symptoms|table|task|taste|taxes|taxi|teamwork|tears|telephone|terrorism|text|ticket|title|torture|tourism|traditions|traffic|treatment|tree|trend|trip|troublemaker|trust|vegetables|verb|victims|village|violence|vision|visit|vocabulary|volume|volunteers|voters|warm|wash|waste|weather|website|wildlife|window|winner|works|worst",
+d:String.raw`Live@1|#z'>&O'[&f%B|111
+Reside@1|(H%o#m#q%q'N'v#l|111|%f%r%'%=%k,'z%1(Z#_({,
+Inhabit@1|#C#6%N&U&1&@#>%X']|111|#w%2%/&@%;,,&U(X&+#T&C
+Settle@1|&J(H#8')'N'x&L#f|111
+Occupy@1|'C#4&a%q(6((%B#l&L|111
+Populate@1|#R#6&R&&%c%5%_&T&O&j|111|,&4'.%8%}&3,#B%y'K'%#}
+Dwell@1|&Y#1&U%v&W#Q%h#6#R%G|111|,%D(c#(#{(>,%P'S(e%D%v
+Undergo@1|'e(B&S&G&f#c'O#B#l|111|#e(V%u'B(b,,
+Experience@1|'L(+#5&e&F#E#Z(B&?'_|111
+Face@1|#U&V&?%l&5'A'+(('a(P|111
+Be faced with@1|&w&V%g&A'n(0&S#B%W|111
+Be exposed to@1|%a&x%u&S')%t#l(O'N|111
+Be subjected to@1|'5#[&#&e#K's#g#U&V|111
+Put up with@1|%1'.&##e&w&e&V(K#n%<|111
+Bear@1|%V&?#'#U&V#q'O(P#n#J|111
+Stand@1|%;%1#[#k's#9&e#S#g|111
+Withstand@1|'2%1#6'.%y#e&2#[#&&#|111
+Tolerate@1|&e(+(F'1&l')&f%{|111
+Endure@1|#z(G(E&d&r')%B'F|111
+Start (off)@1|&J&z%i'N'x&l')&L(O|111
+Begin@1|&b&S&h%i')#l|111
+Initiate@1|&O'k't'n'l'X#d')%B|111
+Commence@1|#4&S%#%W'l%o#a&I'x|111|(-'@%n(/%<,,%z#^&d#V%G
+Launch@1|&z&u%i%9(I&S%d#l(O|111|&m(8%M(R%K,,
+Introduce@1|%a%9&S'x%d&L#f(O|111
+Take up@1|&z%t%9%i'x')(O%d&L|111
+Break out@1|%7(D&M#0(;&;%*&E#*|111
+Originate from@1|#g#}%m#k%H#['C(A|111
+Derive from@1|&s#[%b#g'k'1%0(''T'J|111
+Come from@1|#[#%'T#m(A'x&I'F%{|111
+Result from@1|'S#b#5#@'[#d&q'x%{|111
+Stem from@1|#k&w#b&e&F&v'D&d'A&5|111
+(Be) caused by@1|#(&]&%#N'M'6#H&U'<%]|111
+(Be) rooted in@1|&%%U&s#6%z%>%h%M#+|111
+Argue@1|(5&J%*&b&#(H&S%B|111
+Dispute@1|&e&2#.%e#/%y%Z&F%R&?|111
+Discuss@1|&w&e'*%[&{'+&=#d#B|111
+Debate@1|%a%W#f&S(2%g#a#c'J|111
+Quarrel@1|(5#M'{%e'1(A(R%B##|111|#g'p&%%h(P,,
+Have a row@1|#[%&&-'?&G#q#J&h#a|111
+Negotiate@1|'.%R#n#?'X'v|111|,'Q#n(m&f%7,
+Hold talks@1|%S(>&F&<&G(6'o(A'N#a|111
+Talk about@1|%Y(D'S#=#X#O&@#j%w&w|111
+Exchange ideas@1|%;#r#i(*#2%w'V(3%V%a|111
+Confer@1|'I'/()(5#A&J(K'}|111
+Bargain@1|()(9#v#y'2(N&U%j#3&D|110|%s#L#i(0(j,#)''#k(>(@,
+Suggest@1|'B#j%.%+'>(>'{&h(B%@|111
+Propose@1|#)%i#8(I&S&l&L%d(O|111
+Recommend@1|#}#9%o'e(?&z&h(A(R|111
+Advise@1|%s#e%r%%%c%Q&f|111
+Offer@1|&w&B'u%2#o(''O%{(O|111
+Come up with@1|%9&u&S(I&h'x&L%d(O|111
+Show@1|&^'t&3'h#L'{&S'l'a#?|111
+Indicate@1|&>&e#U%g'a&S#B|111
+Reveal@1|'?%z(N(Q%u'5#g&C#Z%l|111
+Demonstrate@1|&b&)'N##&S&(|111
+Suggest (that)@1|'^#L'p'D&5&=('(((A|111
+Signify@1|(8&#&b('&S%g&I#a|111|&s&7%y,&T'@%%(G%<,
+Present@1|%l(F't&)&d&{&('a'l&S|111
+Display@1|%1#5%Q%6%y%i%{'F|111
+Exhibit@1|#[%b(+&j'{&^#L#7%t#Y|111
+Think@1|'B#b&=(0&S#f##|110
+Consider@1|%a%&'*&^#Y&(&)&A%q&f|111
+Regard@1|#b&e'D%y&{(K'e%R&d%0|111
+Ponder@1|&e'D&{&=#B'J'x#f|111
+Conceive (of)@1|&f###f%W%{|111
+Feel@1|#W&E&k%V'7'/#0&9#A#)|111
+See@1|#w&k&d&4&S%t&q##'F#a|111
+View@1|#n'h'v(0&S'O&G#B'-#f|111
+Deem@1|(@&A(('+'_'v(0#f|111
+Stop (from)@2|'=(E(@(G'4#m(Q&r((&d|111
+Cease@2|%+&o#J&<#l')%B#f|111|(D&B%)%k#D,,&)#Q#.#?'B
+Quit@2|'@#I(C(@(5%@&B'=#.(*|111
+Halt@2|'d#H%1(B#m'k&0#J'v|111
+Give up@2|(/&4%y&2&5'a&.'J(R|111
+Abandon@2|#)#P'U&=#8%W##(O#a|111
+Discontinue@2|'p&o(C'0%+%1'i#_&t'r|111
+Finish@2|%Z%@&i&L&I#q#8'X'J|111
+Terminate@2|'g'p&V%f%#&o%p'Y#]#K|111
+End@2|#2%R&x&d&)'_&(&='n(R|111
+Abort@2|&N'd#<#>'C#F#2&g#;&o|111
+Understand@2|'C%6%p%@#i&4%+'r(C(?|111
+Comprehend@2|#;'*#E&V(B't#&&F#B#@|111
+Realize@2|&+(+&r(G'_(P(I#?%t(0|111|,'m#}%o'E&s,
+Grasp@2|';%/%0#Y%9'a#8%B(O|111
+Perceive@2|&o'B%l#'&F'h'a&=#J%<|111
+Learn@2|#h#M'i&b(J#q'h&f|111
+Conclude@2|&o&a'.&('k&)%a(F&<%g|111
+Discover@2|&Z%t'N'x')#f|111
+Find out@2|%Z&4#b%y'e&n'/'?&C|111
+Sort out@2|(C#L&>#S'*'}(B#''A|111
+Pick up@2|%b%t((&.#d&l')&S%{|111
+Figure out@2|%c%@&2(?&I&.%d%{&S|111
+Emerge@2|';&4&>'L&d#S%t'T&{&r|111
+Arise@2|(+#?#c'a'B'v&.&S%{|111
+Originate@2|'y#y%5%1&t(Q'.%q&L|111
+Appear@2|'=#?&0(6%B'X#l&l'F|111
+Develop@2|&z&u&h&x&l'N')%d&S|111
+Establish@2|&l(R##'c|111
+Come out@2|'y#j#-(7'=#W%>%Z&1'G|111
+Show up@2|%]&i'/&k#q(?&q%B#a|111
+Come into being / existence@2|%J%I'p'V&&%=&q#l#a|111
+Enable@2|#'%1'B'3'-#[%{'F|111|'t(P%X,#U&T(-'@%g,(M'*'%#I&s
+Empower@2|'t&0'C'u&&(F#Y'l#[&a|111|(?%'(J(N&=,'t&&(P%X,
+Facilitate@2|&o%o&8'.#4(F&<%2&(&)|111
+Make possible@2|&I(A'a&=#@(0#c'o%{|111
+Help@2|#%%1%&&^&n%[(?#n%<&w|111
+Ruin@2|%;%4#I'V%O%D'@%=%%(.|111
+Harm@2|(M(L#z%w#o#S%+#y't%F|111
+Undermine@2|#.#/'t(6'l'X#d')#f|111
+Weaken@2|'I#U#S#F(>&x#4#?&<&K|111|,#C%v(j'i&C,#f#*&Z'y&.
+Damage@2|'H&N#I'@%A#6%m%;%##z|111
+Injure@2|&{'[#@'+&=&.#d&e(A|111
+Impair@2|#j'C#g'1#[&w'O(0&A#B|111|#['j#*%j&5,(_%t(^(6(F,
+Spoil@2|&y%U&B#w(D&P%Y&p%v&*|111
+Disrupt@2|'m%]'I'M&1%c&V#3|111|(Q'w(0&+(),#6&F'&(n#f,
+Interrupt@2|(6#4#n'v&G#l#c#f|111
+Devastate@2|#y%H(8#M#z%*&&%=|111|'}(X&v(7%8,%;&u(##_'},'k'(%9#;(<
+Shatter@2|#D%3(%&k&4&_'/#L#.|111|&r(C'/'p(%,(c&-#m#)#w,'h({#]&Y#-
+Demolish@2|&g'{%9&L#Y#8&.(O|111|,#S&Z'y'G'5,(K'-#L%D)#
+Mess up@2|#^(&'M%z%''j%j#9#j%)|111
+Cause@2|'Y%w%y#&#k%_'>&j%[#5|111
+Engender@2|'l%e&A#d&.(R%B#f|111|#b%*#M%1,&c(?%k';&=,
+Lead to@2|%<(P'v#?#J'N#c&S#a|111
+Bring about@2|'r#L'D'-(6&f#B'o#f|111
+Contribute to@2|#B')&G(+'>'1#4'D&<|111
+Result in@2|&]']&V'b#m(6(P&e'N'x|111
+End in@2|#w'2#O#K'U'/&2%p's%y|111
+Culminate in@2|#2#.#/&L#m'h%R&r'o%B|111
+Trigger@2|#+#7&F(K&>#&#@#J'J%<|111
+Activate@2|&V#K(.&-(2&?%a%S%<|111|#L'6'f(@#E,,%x&{&m&q%M
+Provoke@2|%T%t%%%y&>&=&h#c(R##|111
+Stimulate@2|'L'i%a#E'O#c'v###a|111|('(z&Q%s)#,#>(M%7%q#L,#P(-&T(/(G
+Prompt@2|%u&a&q#B%W(R##%g#a|111|(8'o'T'C&S,,'>&9(a(}&j
+Inspire@2|'r#g&3'1%R'l&f#B#f|111|,&c'W(b(v%u,#h%5%*%1
+Motivate@2|&B'u%@#i&4'D'^'e&^(@|111
+Induce@2|'u'0&V'i%_&#%%#_#e#Y|111
+Spur@2|#J'L%*%F%D(I%B%=(P'.|111
+Drive@2|%'(=%N&Z&P#w'2&1#x&U|111
+Fuel@2|&o'5#6#E&O&x%l&K&r|111|#+(N(F%[(h,#+(h#8&/&c,(K'.%s&v(Z
+Ignite@2|%w&o'>%l#4#7&C#[&r#8|111|'b&H&O(B%?,#b&?#h%5#M,
+Spark (off)@2|#.#/'k(P'l'X#c&q'N|111|&>%W%S%x'C,%e&y%-&&%z,'j&M&.%K&V
+Instigate@2|#+'R(D%z%;%8#=%T#2%u|111|&B&=#<(J(v,'o'_'H&^#@,'8%^&l%w&b
+Suppose@3|(Q#k's&=%o&i'p'^#o%5|100
+Assume@3|&P#M%q&a&o%g'x&I|111
+Presume@3|%e#Z&=&d's%0&5&e&l|111
+Imagine@3|&r(E&_'[&e(A%{'F|111
+Visualize@3|%K'?#%&C&b%/'*%c&u'O|111
+Judge@3|(''-'l#d#B&f#f%{|111
+Evaluate@3|&K'U#%'0%F%&%S#7&-&v|111
+Assess@3|&K'r#Z%[&v'C&0&a(+%l|111
+Grade@3|&D%U'Q(&#}#<#r&R#Z']|111|#z&O&8'#&*,'u'L'k,
+Appreciate@3|&B#g'1(0'n&e#B%W%{|111
+Let@3|%3'K#g%5'A(@&}%2&r'T|011
+Permit@3|&2%Z%c&q#a|111
+Allow@3|'g#L&n%@%6&A'X%d&I|111
+Consent@3|(H%O%V#e%;%r%s'4#A'g|111
+Authorize@3|'.&(&)&<'v&f#c#f(O|111
+Make a deal@3|&Z&b(2&x&w&L%W&I#a|111
+Agree@3|%a'v&w(''a&=#c#d'l#;|011
+Concur@3|'V(.#]&='E%M's'?(J|111
+Settle@3|#w%y(K&T'J'o##%B|111
+Come to terms with@3|&1#m#Z&M'b#-&k%b#p|111
+Reach a consensus / an agreement@3|&)(P&(%g'n(I#a&S|111
+Oppose@3|&=(P#?(6'x#f%W&S#a|111
+Resist@3|#Q'R%8#+(H'd#O&@#m#6|111
+Reject@3|%p%M'^(F%9&b#]%0'i#8|111
+Refuse@3|(*'g'^&-'?'e'B%&%S&?|111
+Decline@3|#>#b#](.(*&='D'i&^#p|111|&h(R'?%}(8,,
+Turn down@3|'i&b&^(?'B%i%S%&#L&0|111
+Confront@3|#Z&F'}'O(P%W#@&q'N|111
+Discard@3|(-%M%Z'4&.&L'F|111
+Dispose of@3|#m%u'?(G&.'o(R(O|111|,'P(K(z)#(e,
+Get rid of@3|#m'?&j#Y'T'[(R&I'F|111
+Deny@3|&V#K(?#o#>%&#?#n&8#J|111
+Explain@3|'r(5#-&=&2'E&-'}%Z'/|111
+Clarify@3|';#U&V&?&G#q'a%g&A&q|111
+Make clear@3|'s%S'_'O#?((&4'o(R|111
+Shed / throw / cast light on sth@3|&=&s'*&5'[#['F%{|111|%D'-(j''#(,'L(B%_'k,(B'L%_'k
+Enlighten@3|&{'-(('l&.#f(O%{|111|#>({(H&f'i,#>&i(j'6(@,
+Illuminate@3|&}&^#Y#4'*&C&G'J'o|111|%4#_&v#k(e,)##E#n(>&U,#(%2(X'h'n
+Prohibit@3|%x'd'5#r#m#I%w'K(F%i|111|#''r'q'K(2,,
+Ban@3|#Q#R&K%p'u(>%+(.'e&}|111|,&A&q%W&m#p,
+Forbid@3|&E%?&*%Y%>&9(/'j&{|011
+Outlaw@3|#F(H%u'p(@%t&?%R&{%9|111
+Restrain@3|(H%e&O&o(R'J'N%{#a|111|#3%K(o#[%I,(Z#]&Q%7&4,
+Bar@3|#j&=#Y%@&4'o&f&L&I|111
+Succeed (in)@3|##&f(O%d|111
+Accomplish@3|'B&T'n&4'l'X##(O|111
+Achieve@3|'e&n(+%/(F#J%o%<%e|111|(F#X(^&'(N,&r'/&w'2(P,
+Attain (goal)@3|'d&0%0'.&o(A(P'a|111|%3%Y&g#W(x,#.%u&'(F(v,
+Realize@3|#g'a&l#d'X')&S(O%{|111|#6']%K'y'5,,'{&w%h
+Fulfil a goal / duty@3|&n%='r&#(@'h%i'.&C|111
+Complete@3|&C#L&A%@'X#8%d&I&L|111
+Count on (upon)@3|#I(7&='u#](J&3'{%&%q|110
+Rely on (upon)@3|#4%S&o(I(6#c'v#l|111
+Depend on (upon)@3|(.(K(?%e%i&d(B%6#J|111
+Rest on (upon)@3|#U&8&V#?&h'x%{&S(O|111
+Trust in@3|'u%O(K(0&q'+(O#f|111
+Believe in@3|%3'j#i%5&B'u'D('&T%9|111
+Have faith in@3|#i#b&3&d'n&q#f&S#a|111
+Have confidence in@3|&-#o't%a(I&A(0#c'v%d|111
+Utilize@3|&u%a&l')'N'x#l(O&S|111
+Use@3|&B'C(''+'a'l')(O%{|111
+Make use of@3|#i&T&C#8'X%B&I%d&L|111
+Benefit from@3|&^&0'h#n(F(@%p'-#4%F|111
+Employ@3|%9&h(I')'x'N&L%d(O|111
+Exploit@3|#E(6(('1'X'v')#f%{|111|,,#*#3(((o&R
+Harness@3|&b&x')#l|111|,'*&7(S#}'%,
+Run on@3|#1'2'5(8#m#z'=&i#o'C|111
+Rely on@3|%S#4(I'v(6&o#c#l|111
+Draw on@3|#Z(B&l#8')'N#B#l'F|111
+Enjoy@3|#z(@'.'1(0'n(A&I|111
+Manage@4|&2';#k&}&T(B'K#5&L|111
+Direct@4|#%'h#y'O#5'a|111
+Supervise@4|%G%A%C%D#)#>#Y%O%1'4|111|(<&2'l%p&D,%3%Y'o&]&?,
+Administer@4|&m%V(*'4#.&O#/#o#S|111|%&%[%t&=#D,&{&#(['?&_,#l&}#;(<'l
+Govern@4|%Q&a%2%o%W%B##'N|111
+Rule@4|#2%T%q%/'n(R(5'p&I|111
+Reign@4|&H'4&&&r#q')&f%B|111|(M's'7'z%m,'J%C&W#A%=,
+Operate@4|&G(8%o%Q(>&<&0&x(F#n|111|&<#Y&m&q%3,#Y#@(g&q%3,
+Run@4|'i#E'S'.#r%R%2'[(3|111
+Build@4|&J%9%u%i&h')%a%t(O|111
+Construct@4|%.%/%3#j#6&g#2(C&i'L|111
+Establish@4|'c(R&l##|111
+Found@4|%9%a%t#f#l&l')&L(O|111
+Set up@4|&H(5#i'L&G(>&x%F((%e|111
+Institute@4|&h&x(I'N&l')#l(O&S|111|(W&1(i#H#^,,
+Erect@4|#Q'A#2%8'r%*%A'd#P|111|%d(L#&%S#h,&N%z&((i'A,#s(L%W&h&X
+Hinder@4|&K(F&G'L%a&+&<%F&w(>|111
+Hamper@4|%H#y%l#;'O&K#4&O#7'.|111
+Obstruct@4|#.(*&3'C(('l#/&a%2%y|111
+Block@4|%L#N&W&s%](#'*#['4|111
+Impede@4|%.%q&v&<#7%[&K'.#'#4|111
+Inhibit@4|'k'O#%'i'h'B&0#U&8&<|111|%[%u(^#<%','*#I'm&7#},(Y&=#<%r%'
+Curtail@4|'k(@&K'.%e'a&q'v%B|111
+Curb@4|'5&F&r&<(P%g#B%B|111|&c%r#+%f#.,%b&x(p#f'Y,
+Prevent@4|#H%x%w%q#F%u%[&>'*%1|111
+Deter@4|'+&{'['-(K#@#d(R'n|111|&L#V(4(;&1,#9#P#1&T%%,#o%R&K#c'_
+Avert@4|(D'A#&';%_'L%+#7(E|111|(+&a(A&<#&,#0%F#x&a&<,#g(%(C'/'2
+Avoid@4|%q&8%S&h&)(G&((A|111
+Spend@4|%>%k%q%b'g%c&z'X#a|111|'^%A(D%#'B,#9&o#P#/#1,
+Consume@4|&##z&W&_'O#m#5##|111|#b(.(A#M#[,(F%u(J#d%t,
+Exploit@4|#E'1(6(('X'v')#f%{|111|,,((#*'y(o%I
+Expend@4|'3'O#o't#n%<#c%B#f|111|(m(N(F%g#Q,#b(.&?#M#[,'N(W#V%e%{
+Waste@4|&T';%q&}#L&i(B%b%B|111
+Throw away@4|#X#A'{%i(G'[(R&I'F|111
+Undertake@4|%0%q%T&t#%&}&v#E(P&)|111|&#(=&?(O'?,&e#8#<#?(t,
+Take on@4|&x(I%i'x#l#f%d&S(O|111
+Embark on@4|&b(H%9&h%d#l&L|111
+Shoulder@4|#b&#&G#2&J&B'r&n'g(+|111|%P&p(*%q#{,%V%2%B'Q%7,(_(b#D(y(v
+Assume@4|#g't#c'v#l##%B#f|111
+Get@4|&#%/(7&J(K'/%i%@(F(I|111
+Buy@4|&T&C%k'b%c#8&L%B#a|111
+Purchase@4|#}&;(/#S'k#.&H&}'N#m|111
+Obtain@4|'z(/#H(J%.%O#}'k%/#Y|111
+Take over@4|&H(R%B&L%W&I#a|111
+Acquire@4|%i%9&x&h(I#l'x(O&S|111|,(?#d#=((#8,
+Deal with@4|#%&t'r&n'O%6#U&^&u&v|111
+Cope with@4|&G#]&+'B(>#S#n&o'-(6|111
+Tackle@4|'O#S(P#J%<(A'N'v#a|111
+Handle@4|%;&G'O(K&-#E&V#n&A(I|111
+Address@4|#/#.&O#q((&.(6'J|111
+Search (for)@4|(/&C&T#Y#k&j'p#.#/'1|111
+Seek (for)@4|'3'k'O'B%2&(&)'l&w'n|111
+Look for@4|&N(M%/'/%.#Y(L'3(C|111
+Try to find@4|(Q'^(''+&.(O'1'J|111
+Hunt@4|&['7#C&%'m%E&U#3%G|111|,,#0'[%4'H#x
+Explore@4|&u%u%t'N#l')'x|111
+Scan@4|'z#F#K'E&v&G#U'O(C|111
+Call@4|&k#o&o##&f&S(O#a%{|111
+Recollect@4|'%(J%.(3&T%/'V&C#Y|111
+Recall@4|(#'V'b#p%b&j'/#Z&^&w|111
+Remember@4|(&'G#O%Z%@(?'o&I'F|111
+Remind of / about@4|%>&C#)#>%r%s&T&g#2|111|%U'X#f#5(p,,
+Evoke@4|#3%0(J#O'A#6';'[|111|#t'N'U#%%-,'J'^%=&B%[,
+Arouse@4|'5#.'i#/%6&o'X'l|111
+Fund@5|&N'&()'V'W'Q'l(L#H%A|111|,&}&H(k%9'b,&h'7'C(&&E
+Finance@5|#)%9%t&b&L&S|111|,&n%J&r'{%h,&u(I#>(Z'i
+Subsidize@5|'g(@'.&h#?(0')(R|111|&z%{#K%z(W,,
+Sponsor@5|%('%'8#1&%%P'S&p#<%]|111|,%W'O%H&h#p,&t(O&S%H%m
+Loan@5|#I#p(K%b&u'{##'1&b%2|111
+Provide (with / for)@5|'j%R'T('#n(('+'o#d(J|111
+Supply (with)@5|'4%c%Q#m'1(R%B|111|#9(-#U#/#1,(M'r#i'%#I,
+Give access to@5|#;#}#c%o'>&0#S(A(R#l|111
+Grant@5|%P'y%]#)'&&D%V%3'^|111
+Offer@5|&B(''u%{%2'O#o&w(O|111
+Develop@5|&z&u&x&h&l'N')%d&S|111
+Advance@5|'l(+%[(P#@'1&x(0|111
+Mature@5|%J%I#A']'b#9#-'@%b't|111|,#/(/'R%g,
+Progress@5|#A&t'T#_&O#Z%@&T#l|111
+Improve@5|(''n'D%{(A'x&f#f%W|111
+Flourish@5|%D#z'-'>%='[(6&e|111
+Thrive@5|#Q'I%L%#%;%<#_%Q#4#o|111|,%](3&+#)#>,
+Prosper@5|#_&b&0#S(F#[#l##&L|111|,,#J#6'G(p&5
+Blossom@5|%}&_&t#=%k'b%Z(*&b(E|111
+Expand@5|#g#y#]%<&b#p'L&K#J&z|111|(@({#L'z'.,,%@&F'&&x(h
+Grow@5|#;%A#z(G%*#4(E%{#m|111|#%&L#t')'N,,(f(Z(H'S'h
+Boom@5|#_#S&o(6|111
+Evolve@5|#6'-%b&8#8(R%d&I#f|111
+Cancel@5|%r%s'+&}'l&?&-#d&{((|111|#v#o(R'v'<,#v#u'C(R'<,()(u%(&Y'}
+Call off@5|'s&g&2&>#3&?((#K%<#;|111
+Withdraw@5|&-(2#i'g%a%2'.#a|111
+Repeal@5|'/%G%?(8&J%=&E%9#A|111|(+'1&K(U(A,'f#m(Q's#C,
+Remove@5|&{%t'+#e((%g'o#o'{|111
+Abolish@5|(%&9%u#A%r%Y&5#e&{|111|&G&W#A&e(N,,(w(z&Q'6'f
+Invalidate@5|&g'^&?&-%R#F'+((#K#n|111|%q#](7&+&f,(=&X%x&0&t,'=%v(u'n#E
+Nullify@5|#7#J#n%<#K'-%g'o#c&#|111
+Put an end to@5|#w&E&r#q&d(E'o#f|111
+Terminate@5|&?'0%f#n%#%R'Y#]'-(2|111
+Reverse@5|%a%&%t(J%g&^&o'O%<|111
+Finish@5|%Z&i#q%@#8'X'J&L&I|111
+End@5|%R%t'n#2'o&d&(&x&)'_|111
+Run out (of)@5|%%'/#L&n%@%6&A'J#a|111
+Use up@5|#g#]%5'B'C#4#U%F'k|111
+Exhaust@5|#g'C#E'k(6'1'O'N'v|111
+Deplete@5|'z%x'6&W%Q'@#y%#'3#4|111
+Drain@5|#{'7%N&W#N&c'I&_#0%L|111|'-%D({%;(M,%@#J'&&F'G,#r#0&a%F#7
+Expire@5|'#%}'%%(%U''(-'8(D%C|111|,%+&M'.(),#y%+'.&M()
+Lessen@5|(#'d#X#r&>'T#n#J%<#M|111|#>&J'S(f%7,(X'6%P'=%m,(3#F%s#>%q
+Decrease@5|(?%w&a&K'5(G%f'@#_|111
+Diminish@5|'-%w'L#b'B&+&B'o&F'D|111|,'h(3'f%v#T,
+Reduce@5|'2%f#M#D&-%u%<(2%g%%|111
+Fall@5|%}'S%Y%z&_&H#M'b#-#p|111
+Drop@5|'L'0&v%&%S#m&<%a&o(6|111
+Descend@5|%C#^#&&_'T&O#@#[|111|'V&[%?%9'#,,
+Go down@5|#G(##O'T#-&&'>'=#5(E|111
+Slide down@5|#^'w#V#+%E%m&c&9'M%z|111|'a(K#i%2#(,'Z'd'0'b'k,'e%6#g&n%L
+Shrink@5|&a't&A')#l%d###f|111|#)'-&J%m(],,
+Mitigate@5|#n#J%<%+'B#'#U%S&8&<|111|#N'u%O%_,&p(j(0&Y'<,&v(Z&+'}#]
+Moderate@5|'-'n'l#n(>#J#d&F&^'t|111
+Alleviate@5|'d#D#w&X#X'R#b&?(('T|111|&)(V%/&=';,'''P&3(0(@,'9'x#G(s&O
+Relieve@5|#K(.#k&5#U%6#'%1'L%<|111|&)(V%u(y&=,'T#o%3#u#x,(X#k(H'Q(7
+Ease@5|#+%g#K#5(((B&V#'&O#E|111|({%q(M'6(d,#(&i'n(1#m,
+Plunge@5|(E#4#m#l%B|111|&p#C'a#i%D,,#4#''q(2'K
+Plummet@5|#0&_'T%X#G#F%*%w#.(E|111|,,#)'-#L%;'h
+Rise@5|&&#l'k%o')(P&l(G#f|111
+Increase@5|#N'd&t%##&&>%R#X#H#n|011
+Mount@5|(4#V#^%C#=&b&T%{|111|,#s%d%S%4'D,%d'O&g%S%<
+Climb@5|&_&1&R#A&Z(D&t'T|111|#0%F&<%M&a,,
+Surge@5|#9%g&z'g#_'p%F'C(F|111|,#q%&%='O(h,
+Soar@5|%J%I'R'2'H#}#9'@%#&&|111|,,''%](w'S%s
+Go up@5|#-(8&U(&&z#8%i&L&I|111
+Amplify@5|&2#7#6(##}'?#n((#J'0|111|(I#L&f#a%7,)#&p'i%2(f,%E#r&{(L'8
+Escalate@5|%;%R(D&?(5%t%u(H&)'n|111|,'4%+()&M,(0&+(d&v%0
+Ascend@5|%E#^&]&g&p&2'y%N#W|111|(c'c&u&@%4,&J(X&u#)&i,
+Foster@5|'-%6(0&4%{#B%d%B|111|#+#D'W#e(?,,'T&l%W(O&h
+Augment@5|#}(3%O%#%<'@'g#]&K(.|111|&m#Z(o#S&R,'P(z(K&3(u,
+Enhance@5|('#d#b'n&n&F%{#B&f|111
+Boost@5|%<%Q#4#c&a(>#U&u'.%a|111
+Enrich@5|%-(L&*%m(M#R(&&@%3|111|''(e(K(''-,%@'Y#5&x'G,'e%6&P(P&n
+Promote@5|(O')&l#l#f|111
+Exceed@5|&<#]&A(.%o(F#c(>#_|111|,&1'U(r(i%G,(w#C'w%D&U
+Surpass@5|%R(.%p#j(J%S(?&K(F&F|111|,#g(C%L'/'2,
+Overtake@5|&t(.%q'.&<'O(R'x&I%W|111
+Go / be beyond@5|'s&2'?&?'r('%V'@#]'u|111
+Go / be above@5|%^'Q'I&R'8%m%T#<&/#h|111
+Excel@5|'%&%'7'W%U%J%I&p#<&R|111|,,%E'[%Y#c&q
+Outweigh@5|#J#m#%#L#c%<'n%p%+&0|111|'F&H#O'x%l,(k&O#G#O%l,&H'F#G'9&O
+Outpace@5|'2%H&t%f#9#J%<'>%o%Q|111|,%J&P#g(C%L,
+Outrun@5|#1'S%G(9&-%f%R#M'5%*|111
+Consider@5|#c&^&A'*%a#Y%&&(%q&f|111
+Note@5|'?#n#d'-%<#J'n'+(@'D|111
+Pay attention to@5|%r(N'?&?'V&-(2&{#n#b|111
+Take sth / sb into account@5|#r#M&-#b#D#-&&()']#_|111
+Take sth / sb into consideration@5|'}'u'C%6'1%{(A&I(O|111
+Ignore@6|'J'?&-&?&V#U&5%t%l#n|111
+Neglect@6|'q'Z%O#z'p'4'{(E#o|111
+Disregard@6|']'J'X(*'/%&(Q(2&<&?|111
+Pay no attention to@6|(4%}%P'(&/&y#T%?'f'm|111
+Overlook@6|#k'X#U'{'J&n(I'_#J(0|111
+Fit with / in@6|'H%J%D%I&;(3&)#)%=(J|111
+Go with@6|(=#+%Y'z'6%n'<(<%k|111
+Hire@6|&Z&J&z%9&u&x&h'N&L|111|,#R'T%d%E&{,#R#v%E%F'T
+Employ@6|'3'1(K#g&.'-(A&e#B(R|111|,,&l&>&?'D%<
+Recruit@6|&J&Z&z&h%9&L#l%d'N|111|,(E&z#K&&'),%a%e&z&1&&
+Change@6|#q%/'*((#Y&G&q&S#a|111
+Alter@6|(C%6'X'D'e&A&{'-%/#i|111|%@&5#3'G(o,,%H#s(g'M'O
+Amend@6|'H%s(7(F(8#F%=%O'Y&g|111|#L#](K(j'7,#R(+&<#p(R,#n&u('(e'c
+Shift@6|%;'J&T'?#q&a&?(2'h%2|111|(l#(%('}'6,%n%%#1'@'R,
+Modify@6|&@&j't'Y%l&s#y#U(?&v|111|#S%j%I#[((,%e'N&k(4&(,#n%q%s%7(I
+Adjust@6|&x&u&Z#8&S%d&L'x|111|'<'P#k#_'i,,
+Adapt@6|'U#%&>(>%S'a#l&S|111|(A#h%1%5,%]%4'<'7%P,
+Revise@6|()&(&)'U'0&z%.%c'p%o|111
+Evolve into@6|#_&u'{%R&x#J'N#l#a|111|,,')#t(T&L(;
+Transform into@6|&+&C%F#J&f'x%B&I(O|111
+Revolutionize@6|('%@&w&f#B&q%W%{(O|111|&B'O(6(N#?,'m'%(w'c&7,&B(y#?(F#X
+Reform@6|%O%*%2'l%e%q'n'x&S|111
+Turn into@6|#Z'T%_'>'=#6&j#@#&(9|111
+Change into@6|'1'u(/'J&}'p%[(B&5%@|111
+Convert into / to@6|%b#6'=&i%c(G%F##%B|111|#b%5%1,#P%%&T(G'@,
+Date back to@6|(&%k(<&t#9#&%b#A%Z&I|111
+Go back to@6|(7#9&t'r#L&C&8%@(''+|101
+Be traced back to@6|&p'L#g'e#m'k'J'1(0%0|111
+Can be found (in)@6|&R(>&T%q#[&f&I%{|111
+Can be seen (in)@6|'K(M#>(##s%K&U(L%5#O|111
+Fade@6|%k'b%Z%@%%&T#8&L|111|(3#i(f(c&U,,
+Fade away@6|#V(N%8&_#&#@&b(E&T#[|111
+Vanish@6|'['1%/&O&{&.|111|%<'@'R(/,,%b%U&Z#J'&
+Disappear@6|'(&'&]%Y%v&*%n#x#s#X|111
+Die out@6|%5'Y#*#9'j%m&R%M'e(/|111
+Become extinct@6|#%(B';(?&o%g#a|111
+Go extinct@6|(1'P%7'9&Y#t(;&]&[(=|110
+Terminate@6|(F&)&('0(H%p'Y%f(C%#|111
+Demolish@6|&g'{#Y%9&.#8&L(O|111|,#5&Z&5'G#S,'h(j'Q(q#i
+Annihilate@6|'L&v(''+&.%B&L#f(O|111
+Destroy@6|#/#.&F'1#@'X's'r'B#o|111
+Eradicate@6|&F#@'Y#S&v(+&O#E&3'A|111|%t%Q%k(6#<,'1#7#p(x&l,%t(t(b&'(6
+Wipe out@6|'[&v'L%_(K'=(A&I'F|111
+End@6|#2&(&)&d%t%R&='_'n&x|111
+Finish@6|&i'X'J%Z#q%@#8&L&I|111
+Postpone@6|%}(D%s(F#.(5%x&&#/#)|111
+Put off@6|(&#w#-#A';%c#q&T|111
+Delay@6|&v'p%S(2(>&0%q'a#c'x|111
+Retard@6|'L'>%o&K%F&O'N#l|111|%[%]'O%'#+,,&I#4#''q'*
+Hold up@6|#/#.#F%f(?%c&V%F%2'.|111
+Procrastinate@6|%x'J's(?&V#[%g(A|111|#/%%#1'R,,&q'?(&%R%x
+Interrupt@6|%8%6&F(/(Q'E(*%p'J'^|111
+Interfere@6|%D&d(G')#B&f(R'F|111
+Intervene@6|&&%e&<&h(R%g%W#a|111|,,%+()&M
+Step in@6|%D%A&k%c&T&d%d&S#a|111
+Release@7|&u&x&h(I&l#l')(O&S|111
+Emit@7|(#%N#s%Q'b&@%K#G#3%b|111|,(D(_'B&B%),
+Send out / off@7|'z#N'Q&c#H#]'R#*'H(3|111
+Leak@7|&b%L%##_%a#S&o#8#l|111|%Z&o#9#P#/,%Z#U#9#/%<,
+Fire@7|%;(Q#o%S#''/(>&0%@|111
+Sack@7|%X#I%K'K#e(7#A&_%1|111|%Z##&o#9'@,%m'a'z&@'<,
+Dismiss@7|(N%M&3()%V(7&g&B%=(*|111
+Expel@7|'Z%j&p'4%a%q&.|111
+Lay sb off@7|'H%=%#%r%s#A&C'v(@(F|111
+Make sb redundant@7|#9'g%1#e&i&u'0#}%c'K|111
+Suspend@7|'#''&/'w%O#<%>()&p|111
+Freeze@7|#M&b%f%S()(3'v(*%W%F|111|&k%c#^#t(r,,
+Alienate@7|&3'4&B#M(@%R&f%/#Y%9|111
+Isolate@7|%X#F#;#q%W')#l#f%{|111|%2(Z#{'f'n,%8'=#a%(%4,#''m'r'E'K
+Estrange@7|'w%C'G#-&_(H#m%c|111
+Exclude@7|'v%W&o'X'l'n%d#a|111
+Omit@7|&[(<(-(9#*(7#}'V'Y|111
+Leave out@7|'e'U%&'i'_(?(I%d&I|111
+Include@7|(M(L#x&X%K%Q'S&s#3|111
+Comprise@7|#l%k%=%B(7'X&L(R|111|,,%Z(G&T%%(/
+Encompass@7|'u&v'A('%_&j&f'F&4|111
+Incorporate@7|&z%i%a&h(I'x%d(O&S|111|,(-&T(G'@(/,#Q(J#X#=(N
+Consist of@7|'<%L'H%o#F#6#g%F'C&}|111
+Be made up of@7|%o'h%F'C(6&q&I(O#a|111
+Contain@7|&s#;&2%+%1'v&v&O%F#'|111
+Be composed of@7|'<&8'v(J'p%F&f'C%/#g|111
+Obey@7|&;'q%G%O'w&E&D%C#<|111|&4%D#Z(q'-,&N%c(i(;'l,'p&%'/(P'{
+Conform to@7|&3&<'a(@#S&f't#_&+(>|111
+Abide by@7|'I&3'V#)&g#<&<(8|111
+Comply with@7|'H%O'&%o&<&8%=%R'v#_|111|(k#l#;(<'g,#S%j&R&.&M,'P(j''&+#L
+Stick to@7|#P'U()#i%.'_%W&=|111
+Adhere to@7|#]%o's'@(C'E%+&F%6'A|111|(k#l&2'l%p,#>(m)#(H'.,
+Refer to@7|%z#-'b&}#7(K#8&w(R|111
+Mean@7|#h%n&*'K#3&M&#|111
+Signify@7|&b(8&#('%g&I&S#a|111|&7%y&s,&T(G%<%%'@,
+Stand for@7|%p(+(8'h'.'C&4'1|111
+Symbolize@7|(%&k#2#.#/';'}#Z'/'A|111|%C'I#+'W#D,%C'I#?#.(Y,
+Embody@7|&f'k'n&4|111
+Look at@7|';'A'a(B%W&w'*((#Z|111
+Stare at@7|&1'A(E#q&=#B'o'F|111
+Gaze at@7|'8%U#<'5%8%Q&b#O%h|111
+Glance at@7|&2#O#3%y%I#T#s#<|111
+Glimpse at@7|(%#M&i'}&f%W'F|111
+Separate@7|%W&4&A'n%d'o&I(O|111
+Break apart / up@7|'M#V#=#D%8'b&@&O&t&_|111
+Diverge@7|&R'a#i%c&T#8&L&I(O|111|'B&c'O%u(6,,
+Deviate@7|&3'a%6'?(*'i'e'{&5#_|111|('&p%0%s&-,'w&p(1%(%v,#_('%s%}#]
+Differ@7|%Q(7#;'v&f#4&a%2%W|111
+Set apart@7|#R%h#z&@&3'=%T#A&_%5|111
+Split (up)@7|(N'I'&%f&u&x%C&<|111
+Break up@7|(H%e&{%W&r&h|111
+Divorce@7|(%(5&k&f&{%W'+('|111
+Fight@7|%j&f%%'/'h'N|111
+Combat@7|&<'v%l&F#?'O(P'-#J%<|111|#Q%k((&e(h,,&e(_#Q%r#e
+Battle@7|%O%Q#e&x#F(G#m'N|111
+Clash@7|'S&3&<&8%T%5(J'v%R#.|111
+Struggle@7|#r%o&8&x#'%W'_#?|111
+Classify@8|&O&}')#E'*'a&h(('-|111
+Determine@8|&O%Z#5'x'N%W%g&S|111
+Specify@8|&I&{&f&5'o&4%g#a%/%Z|111
+Define@8|'}'A'h%/&w#d&4%{|111
+Label@8|#T(E#S(G#6%T(C'=&v&}|111
+Pin down@8|%y#'&{'F(P#[%g|111
+Detect@8|(3%i%S'>#[#l(I%g&S|111
+Spot@8|%P%h'S%%#.#&#p'}#/&T|111
+Locate@8|#5&j'C&v(('F(O%{|111
+Diagnose@8|#%(B(+&v&>&V'}#E'*&u|111|#r#&#W&a'[,,
+Find@8|';'0#L&n%6#8&A&L&I|111
+Identify@8|&u%t(I&l'N#f|111
+Realize@8|(G#?&+(+'_&r%t(P(0(I|111|,'m#}'E&s%o,
+Notice@8|'D#'&^'h'O'-&G'o'J|111
+Describe@8|&y%h%v&*&@%K&s(%'K(Q|111
+Depict@8|#G&M(E#3&_&{%B'*#['F|111
+Portray@8|'n#d&e&f%W#f%{|111
+Picture@8|(1#G#W&*#3&j'}&}'*&{|111
+Characterize@8|'S';')#6(G'.'n&f|111
+Help@8|#?#%%1%&&n%[&^&e(?%<|111
+Aid@8|&O&d#?(F&8&a&w&)&((P|111|#O(<'k&2'g,(m#<(N&=(t,
+Assist@8|%='S't%V#I'g%A&J(*%&|111|(K(0(l&v%q,#2&d(W(T%z,&v(K'i&i#_
+Support@8|#k%=#)(Q';(K%0%B#n|111
+Back (up)@8|#?&-%.'p&?%S'B#U&8'v|111
+Cooperate@8|'t%O%;%T'4'g')%c&<&K|111|&Q(3%;(H'i,'C&t'1&l#j,
+Contribute to@8|#4(G'>(+&F'D')'1%B&<|111
+Accept@8|'r't'g#?&#'^')#b%R&J|111
+Acknowledge@8|'n'U&.%d&S'v#c&w'X|111
+Agree@8|#i#;%a'k&)(0'B&(%@'l|011
+Come to terms with@8|&k&1&M(E'b#-%b'/(G|111
+Consent@8|%V%;%r'g't%O#e%1%s#?|111
+Admit@8|'(#u#0&M'/%1&##/#?&-|111
+Concur@8|%M&d'V#j't#b(.#?#]|111
+Approve of@8|'B&8&A&(&h&)(('p%.|111
+Confirm@8|%V#9%f%r%s't#?(.&g%%|111
+Verify@8|%m'E%1%l(J(C'Y&K#S'^|111
+Validate@8|'e'k'E%m#n'N(*&G#j'Q|111|&>&t&q&0%x,'Q)##B#_'},&Z#5(o%j#S
+Justify@8|'t%%#?'C&-'k#U&8&?')|111
+Rationalize@8|#?'i(@&8'h(F(0#J%<&h|111|,#-#>(I#a(H,#8#<(N(J&'
+Ratify@8|%=&O(8&&#)&g&J%s%r|111|#0%M&<#u%Y,(M#C%m#>'7,(M(Q'<%7%m
+Certify@8|%M%y%m&B#/&3'u#.(*%@|111|(5'r'q'%(M,%H&<#p&](&,#G(k'g&8(9
+Endorse@8|&7&6%^'2'Q'&%f%=%V|111
+Affect@8|(G')&='n'-'o#f%{|111
+Impress@8|&y&%&@(%#p'Y'}'A%B&5|111
+Appeal to@8|&{'A%9'+&4&f&.#f%{|111
+Influence@8|%B&T(''a'J&q&L#a%{|111
+Manipulate@8|#?%T&C&0&8'k%2&(&)|111
+Astonish@8|%5%/&C'F#8&4&L##%{|111|#)%0%P(e&J,&[%9&}&D'k,#H&N%-'N(T
+Amaze@8|(/&5%&&C%B&4'a#[&.'o|111|#)'a'f({#{,,'p(%&%%L(C
+Continue@8|#4#>#S't&d(G(C#?&t%1|111
+Keep on@8|#U'_&r&n#X&(&)&8'F(I|111
+Go on@8|'r%Q'a%@(A#B&I|111
+Carry on@8|(@&T%9'F#[(A&l#l&L|111
+Proceed@8|'p&-#'(2&?&a%a%2'_|111
+Like@8|#k#X#&(/#b#;'D&t'E's|111
+Appreciate@8|&B#g'1'n(0&e#B%W%{|111
+Admire@8|'}%5(+%0'a'X&4#B%{(O|111
+Respect@8|%=(7%j't#>'s%M#p%5|111
+Look up to@8|&M(-&1'G%v'w&9&k(J&d|111
+Plan@9|#q(0(P&q##'F&S#a|111
+Schedule@9|'g#>#A(8'R(H#q(D|111
+Arrange@9|'%%}'Z&H&D%>#H&c'R'4|111
+Organize@9|#R'R#Q&m#2(%%8%2&k|111
+Hold@9|&H%}&R%x&0#q(3%2(8|111
+Foresee@9|#M'r&d%l##'J#f'F'N#a|111
+Forecast@9|'I%*#M%D&K&a#B&S#a|111
+Project@9|(0#q'B%a'a(6&q'F#a|111
+Predict@9|&i%+';%l'J'v'N###f&S|111
+Guess@9|'D&^%6&B'B&e&{#Y&C|111
+Foretell@9|&d(P#f&q##'N'J'F#a|111
+Anticipate@9|(0%+(B%S&q#l%W&S#a|111
+Estimate@9|#r'V#9&t&i%*'@#A%6(B|111|#m(7#L'h(1,#B(S#I#},
+Envisage@9|&x(G')#l%{|111
+Claim@9|#2%i(@%R'B'h%e'.#'%9|111
+Allege@9|#1%j'R#=#>%8#q%;%*|111
+Maintain (that)@9|'s%/&>&5#B%0(K#d#@|111
+Put forward@9|%M()'U%%#8(.(0&g#K(*|111
+Speculate@9|||#n(l()%s(],,
+Hypothesize@9|(''1'T#d&q#B%W#f'F%{|111|'m(S%y#}#I,,%M%R%x(['M
+Rumour@9|%4&H#X#W']%8#H%x'G%w|111
+Gossip@9|&/'{&H#=%+'1#C%9%w'i|111
+Promise@9|%n#h(?&2#p%i&(&)%g|111
+Pledge@9|#?'X'x&I&S#a|111|#P(-%g%%(/,,(-#U%g%/(/
+Spread (out)@9|#V'M#P&X#s#3(.(?|111
+Extend@9|&H%#%L#H'H&0#;#}(3(C|111
+Prevail@9|'h'C&F'A#Z&5#n'['n'-|111
+Expand@9|&0#y%2#]&b'L#g&+#p&K|111|(K'n'7'.%1,,%@'&#*&F&m
+Break@9|#-%p#i()'.%e&C'h&4|111
+Tear apart@9|%G&H%A%*'=%=(H(E|111|,%E&g%^#p'v,%B'-%4%2#)
+Dismantle@9|#C&g'@#Y(O&h(R%{|111|%d#&#r#o#7,%D#n('%m'-,
+Fragment@9|#8&b(E#l&L##%{'F|111
+Disintegrate@9|&0&t#_'T#[#l##'F%{|111
+Divide@9|#n%q#m'n(O(A(R&I|101|#''m(w(M&s,,
+Split@9|%f#F(N%C#8%#&u&-|111
+Unite@9|#F%Q#m&x&L%B##|111|(Q(*(u%1(#,##%n(-&T&C,'4%+()&M
+Merge@9|%2'S&T#/#.&L&I#a|111
+Tie@9|(1#C%3#V&H&9#0'4#s#*|111
+Combine@9|%m(0'^&+'B%@'O(''a|111|(-#/&T%g(G,'#'d&O'l(s,&o%Z#/&T%Q
+Bring together@9|#8#m(G&r'[#@(O%{'F|111
+Match@9|#}'>#5&^&G#g(R|111
+Worsen@9|#q%%';'}'A%e&?&V(B&{|111|'4%+()&M,%s#i#w(H'<,
+Get / make worse@9|(B&w'O#c%W&I'o#a|111
+Deteriorate@9|&o(6#l##|111
+Decay@9|#N#Q&N%E#R#H&c'M#D#;|111
+Decline@9|'i&a(6&o'X'N&f%W|111
+Aggravate@9|&7&6'*'?(C&>'E&5'}|111|%P&p%s'S(d,#R#0'T'[%3,'('9#G'F(<
+Remove@9|&0&.&{((#e(O'{%t#o|111
+Eliminate@9|#K#;&#&2%[(0%+&V'.#S|111
+Abolish@9|%Y&9#2#F#A(%#6(H&O|111|&W&G#A(V'W,,&@(K&3(@%o
+Do away with@9|%f#<(H%T&.&h'o(R&L|111
+Get rid of@9|&j'?#Y'T#m'[(R&I'F|111
+Dispose (of)@9|%y(?#2#K%T%%#o(.#%%&|111|%2'P(7'h#_,,(7(]({(K(b
+Miss@10|%D(/';&l%R'T('&(%0|111
+Yearn for@10|(7#z'4&k%=&&'A'k(6&=|111
+Long for@10|&p'G&_#-(E&j&r'F|111
+Mix@10|#g%F(6')'T%B'1'F|111|&o##(-#1#/,,(-#1#/'R%g
+Blend@10|%M&s&g'4'?#Y'T#m'[|111|&['#&}'d&8,%.%;(3(6'.,&o##(-%/#1
+Stir@10|%7#N&]%]&N#+&D#x#h#0|111|%B'a#C%]#),%N#4'q'*'m,
+Confuse@10|&e&d(Q(%&@&{'A#d('|111|,(<&D%O#O(9,'X%U'Y&Z']
+Entangle@10|%*#m&)&((E%q&r(G(R%W|111|'Z'0'l%O'#,(E%-'U(r'),#4'E'm(S#}
+Wrap@10|'e%/&G%2'+&4'o&I|111|&^&m(A(U(x,%N#4'q(2'K,
+Engulf@10|&U&j(E'='[&4'1%{'F|111|(q'7#F%P'i,,%4%B%D(q'-
+Surround@10|#k&}&l%_'T'[#a%B'F|111|,%/#/&T'R(/,#('c#F%1'-
+Overwhelm@10|(Q(A'+'-#a'1#d#f'F|111
+Overcome@10|%_'s&r(+'T&5&f#@#a#B|111
+Get over@10|%v&'&X'b(##=#G#u&P|111
+Defeat@10|%3(@%K#o(+&-#d'l%0'-|111
+Eliminate@10|(@'L%d'h#a%g&I&S%{|111
+Overpower@10|#+'I#=#U#F#I#G#e|111|%}&Q(f#k(z,(d'i%;&4(H,
+Subdue@10|'f&y&P%v&*#u%Y%h#W%z|111|'V%?&[%9'x,%b#f&5#6&x,(Q(1#a#)&f
+Suppress@10|%O&q'+&G#n'-'.(2'n|111|'T%H(R#@%^,'T&t&{%H(L,
+Conquer@10|&Z(H%u&l#l&L|111
+March@10|#z%H'4'[##&.'J'1|111
+Advance@10|(P(+%[#@'1&x'l(0|111
+Proceed@10|&-&?'p%2(2#'%a&a'_((|111
+Stay@10|'P%7%U&W#T(<&9&c#V#0|111
+Remain@10|(##O#P(P&2#k's&t'>|111
+Maintain@10|%d&e'.'-#d(R%W#c&I|111
+Sustain@10|&l(6(G&e#a|111|,#9#U(-(G%g,
+Keep@10|&P#M#i'U&k&}%0|111
+Hold@10|%3#k(9%>#P';#3&i's%x|111
+Stand still@10|%v#%&j&5#q'A'*#[#@'F|111
+Participate in@10|'S(@%i(>%F%;(P%='g%T|111
+Get involved in / with@10|&Q(%%8%j&&(5&##z%y|111
+Be engaged in@10|'R%F&q&l%.'^(*&}#7&F|111
+Take part in@10|'^%T'?(A%.'i&C%l&5%/|111
+Go in for@10|%J#Q%#%I'S'd%F(>(@%i|111
+Attend@10|'%%}'Z%#(D(8(N&R&D%>|111
+Join@10|'y(;'8%4(-&/''#^'Z'6|111
+Reveal@10|%z(N(%'5&g#&%u%5&q'^|111
+Unravel@10|(%&@#E%h'A%0&i&5'E%3|111|'a(Q&@(6(>,,
+Disclose@10|#S&-#'#?(P%.'t#E%l&C|111
+Unveil@10|&Z&z%9%d'N#l&L&S(O|111
+Unearth@10|%i&l'x%9&u%u')%t(O|111
+Uncover@10|&j%b&.'X%W##'o&L|111
+Unmask@10|'s'h&{%t('&4%{|111
+Conceal@10|%y'E's'/%/&5'h&?%t&d|111
+Hide@10|&P#0#u%j%&#M&M&_|111
+Disguise@10|#='}%y&r&e&4&.%{|111|###P&o%%#1,'Y%U&x#3#*,#'#4'q'K'm
+Mask@10|#u#G&M'K&s#U#X&j#j|111|%0&J's(m'Q,,&H(k#l%9(B
+Cover@10|&X#r#-'/&2']&t%x%[%r|111
+Infer from@10|'<'2'](#%K%&'K#}#6&s|111
+Conclude from@10|%[#Y%.&o#f'+'_'O(J%%|111
+Deduce from@10|%j#P(%&2'U%p#K&q&k|111
+Collect@11|'?%A%j&s'^#j'j&g%5|111
+Build up@11|%Q#g#7%1#l#4#U#m'1|111
+Accumulate@11|'=#5#m'C(3(6#p&B'N#Z|111|(Y%'(F';#e,&L&(')(r'A,'k(k(B&O(s
+Store@11|'0#I%K#_%+&##]#y#}'>|111
+Assemble@11|%4'j%A&t%L&c%5%M#j|111|&6(M%7&3#L,'3%5%1,(''n%q)#(f
+Gather@11|#H'3#&#4#g'T'F%{|111
+Come together@11|&Z&z#l%9&l&L')%d&S|111
+Devote sb/sth to@11|&p%6&q%b%B'X&l#a&I|111
+Dedicate sb/sth to@11|#u&j#p'*'T&f'F%{|111
+Commit sb/sth to@11|'i#i'_#J&<&w&l#c%d&S|111|#P%%#1'R%g,%n%%#1'@'R,
+Allocate@11|'0#L'g'X#8&L%d&I#a|111|&9(a&;'2'A,&9(a&;'2'A,#P(-#/#1%%
+Force@11|'(#V'R#<#>%X%8%k&g&H|111
+Urge@11|(8&J(H#q#o&<(F'_%g(0|111|,&=%f%k#?#8,#''q'*'E'm
+Compel@11|(J%2(2%i&T%q&)&('l&q|111
+Mandate@11|%o'?%S(>&0%2%<%d&S|111|(5'q'*#I'%,&W&e(t(v%r,
+Oblige@11|%W'p%c&L#a'x(>&V&q&)|111|'t&;(P,,
+Dictate@11|#i#p'u'0%='D'E&3&^|111
+Command@11|(J&a(@&)&(%q%2(K(P'l|111
+Impose@11|'N%2&)&('v(R&f%B##%W|111
+Deceive@11|&T'{(@&C#q%e('#d(('_|111
+Trick@11|%k#>'3#I%c%@&r&I|111|,,%D%]%2%.%0
+Mislead@11|#1&%(N'5&D&R%j#I%V%k|111
+Betray@11|&H'N&T&a&r&(&)&f%B|111
+Cheat (on)@11|%X(B'g#L#h%1&G&e%k'K|111|#R%E%Y#v%R,%@%b%U'Y&x,#2#^%e'U(4
+Accuse sb of@11|&g%T&T&h%a&x&(&)#?'O|111
+Charge sb with@11|(C#5#&%.#.#E&n%&#/%[|111
+Blame sb for@11|%n&X'E's(K'e&5%/%l#'|111
+Convict (of)@11|#='j&s%y#g&{&3(+'h'}|111|,,(Z(z'6(q(Q
+Sue sb for@11|#*'H#2#_#5%V'j%f#F'0|111
+Prosecute@11|#a&I&S%<&h&f&o'x'B(P|111|&D'x#;(<%O,,
+Escape@11|']'/%s%r'^'N&5%y|111
+Flee@11|#P(E&r'[')(R###a|111
+Run away (from)@11|#k&j';&r'+&=#Z'n#c%W|111
+Get away with@11|&j#g%1'*%q'1'T#['[|111
+Adopt@11|&x%9%t'x%d#f(O&S|111|#o%R%H#p(O,,%Y&l&q&{&>
+Accept@11|'r&+'g&##b(6&J'^'p|111
+Embrace@11|%i&h'x%d|111
+Welcome@11|(6'0'E'i'B(*'N%o(.|111
+Evacuate@11|%4'6''%E'<#R#N&c'M%L|111
+Withdraw from@11|&{(''-#d&l')#f(O|111
+Retreat@11|#l&a&o(P')##%W#a|111|()(]%0#{%(,,
+Quit@11|(C'3#I'@&B#o(5(?#q&0|111
+Leave@11|&R&H#;'4(J#l&T&L|111
+Abandon@11|#)#P'U&=#8##%W(O#a|111
+Desert@11|'Z'q#)#*'w&9&H&1&&|111|,'7#(%P%D%.,%]'c'z(6%1
+Prepare for@11|%P&m#w(C#_(5#j%D()|111
+Train@11|&J&Z&h&z%t'x(O%d&L|111|%F%E(+#Y%3,,(+%F%E#Y#c
+Practise@11|#_&+'e(7&3'*&B%.'T%&|111|,%Q(Y#8#e#?,(K&U(q#>&4
+Rehearse@11|%(%4%G&p&s&;%I&+%n%8|111
+Get ready@11|#v&k&m&D#W&E%s#p%r|111
+Coincide@12|'S%p'_#L(I%+%l%6'B'D|111|''(*%v'}&p,,
+Overlap@12|'0#O'5%[&a#6(/#%&O%+|111
+Run into@12|#X'T&r'[#@(R'F%{|111
+Bump into@12|'#%}&W'z#T'<(3(<#h%E|011
+Come across@12|&j'T%9#8&I%{'F(O|111
+Encounter@12|%_'A(+';%[&5&V#@((%g|111
+Walk@12|'g%6##&f&.&I'F%{|111
+Get around@12|';#@'[(((P#d%W'F#a%{|111
+Travel@12|%H'4#m'[&.%{'F#a|111
+Wander@12|%H#z'1##'J%{'F|111|#U#/'R%<(/,,&o###P%/#/
+Roam@12|#x%Y&k(9&U%X&X(7%>|111|%i'Z'9'd%9,,#z'('9&D'k
+Assure@12|%O%D&a%s%r&#%o(@'g&+|110|,#]#_'P(>#E,
+Ensure@12|%Q&n&t%H'>#9#g#q(>|111
+Warrant@12|&a'_&?(2##&A(6&o(0(P|111
+Guarantee@12|&k&B%p'h('#f'-'l&4#d|111
+Shorten@12|#z%_'='>&n&d&q'F|111
+Cut@12|(4(&&1#r%n'w&Z&z&X']|111
+Reduce@12|'2#D#M%f&#(I%%#%%u%+|111
+Abbreviate@12|(<'&%?(-(7'V'b(?(2#[|111|(R&{&_%3#o,,(7#L#>%o&@
+Produce@12|#%'_#y&s%i&u'a'O(O|111
+Manufacture@12|&[&W&;%]'&#N#C'3'2|111|#K&N(r&d'F,%e#K&N(r%{,'B(?(Y&/%f
+Generate@12|%F'C#E'k%a&o'a#?&A|111|(?#d%u#<#8,(((?(J#=%u,%r#8#e#Q((
+Yield@12|&#'s(?%6#@&e(A#B%{|111|,,%['B&c%)(^
+Tend to do@12|#i'o%@#x'J#O#5('&=%d|111
+Incline to do@12|%p'_&B%y'D(/'{'e&+%0|111|(y(Y#=&)%k,(y&)(Y%k#=,%n%/'@%%'R
+Be apt to do sth@12|&'#w&*%v%n&k(%#O(##P|111
+Invent@12|#1%'%)''%P&m%?(Q&E|111
+Devise@12|(I%a#f&h&l'x&L&S(O|111
+Develop@12|&z&x&h&u&l')'N%d&S|111
+Formulate@12|%p%a'O&w&A&4#d'x&S|111|(O&t'C%x'_,#M(U%w&t(&,
+Create@12|(I#f#l%d&S|111
+Fabricate@12|#K%T(I'U'_#%'j&s'{%[|111|'B(_%t(b(y,&K%3&#&{#Y,#-'Q#a&p%s
+Make up@12|&y%v#W(Q&X%3#P&*(%#3|111
+Form@12|#.#/##%u'l%B&L#a|111
+Suffer from@12|&#%%%['?(G#@&0'O'[|111
+Suppress@12|%O'-&q'+#n'.'n(2&G|111|'T(L'?(R&b,'T'o&l&#%5,
+Oppress@12|'r'A#q#@'['n&e(A#B&f|111
+Torture@12|'j#o%C'u#2&g(/'r%.|111|#H&&&L%-(;,,&L%-(;&((T
+Maltreat@12|#m#[&M&l#G']'m(A#f'}|111|%>&y(W'A&(,%>&z#H#^%{,%W#&%H&h'T
+Make up@13|%L&_%Q(2&u(G#8#l(R|111
+Account for@13|&8&0&^&o%q(6'_(A(I'v|111
+Pose@13|&A#2'r(K'B&n'}%6(B%R|111
+Constitute@13|(.%%%l#A(F%R&3&a't&)|111
+Form@13|#/#.%u'l%B##&L#a|111
+Be marked by@13|(>(I(P(A&o(6#l&S|111
+Be characterized by@13|'E&p&5%6'J'o#B&I|111
+Feature@13|%k'''m%L#Y%C%.'['{|111
+Sort out@13|#'(C'}&>'*'A#L'T&5|111
+Figure out@13|&2(?%c%@&.%d&I&S%{|111
+Work out@13|'3%#%V(.#'#E'/%H&A'@|111
+Take care of@13|#'%[&A%_&5'T'}';#L|111
+Settle@13|&J(H#8')'N'x&L#f|111
+Come up with@13|&u%9(I&h'x(O%d&S&L|111
+Praise@13|%K'r%2'+&.#f(O%{|111
+Acclaim@13|%?%i%9#8(O&L|111|%m(j%](>%},%d%W(8#s(x,
+Applaud@13|%M&b(*#7(F#8#l##|111
+Compliment@13|(M(L(7%V'V#<%3%m%k|111|&V#d%j,&6%7)##E#_,
+Credit@13|'_##&8%W%d(O(I%<'x'v|111
+Acknowledge@13|'U&w'n'X'v&.#c%d&S|111
+Hail@13|'d%I%J'R'E(##6#=%8|111|%d#&'H#o#x,#0&<&K#3(2,#&(R'v%3#3
+Investigate@13|#'#.#/&5&8%l&)&(%g(P|111
+Inspect@13|&0&m'K%Q#P%x#o(2%c|111
+Scrutinize@13|(H#q##&q&L%g%B#a|111
+Look into@13|&F'J%l(6((&.%g(A%{|111
+Require@13|'t#n%<'n'l(A%d#f#a|111
+Necessitate@13|%S(I'v#c'x%W%d&S#a|111
+Entail@13|'r#]'a&e#d(A&f#f|111
+Involve@13|&r%6'a&4'X'n'1#B%{|111
+Bring forward@13|(5#'&A(3&8&<%S%2&}|111
+Bring up@13|&d%2%@#n'X%W&S#a|111
+Voice@13|&A&V&a(I'v(0#c&S#a|111
+Raise@13|%&%e'{#n%a'_%2%6#q|111
+Put sth on the agenda@13|%;&&%+&K%S#S%e&O&a%2|111
+Predate@13|#2%R(K'_'o(R#f'n%W|111
+Precede@13|%Z&z%/%q#f'o'J%{|111
+Pave the way for@13|%9%t%u')&l(O#l|111
+Come before@13|&+%@'+(''-(((A&e&f&.|111
+Succeed@13|#p%9&r#8(R&L&I%W|111
+Follow@13|'0'E#9'g#g#&(.&i#L%.|111
+Do@13|#b'B(+'^'e%l#U#g&+%e|111
+Conduct@13|'0'E#E#'%T'i%m%Q%.|111|(=(O'?(l%H,&0&_&#&S'_,%['B&=%t(v
+Carry out@13|#'&A'B&(&)'l'X&o(0#d|111
+Perform@13|%D%#(C&A#;'@#e#9#7|111
+Execute@13|&?&A%C'0&=#d'^#i(2&m|111|(8%3%5%Y#c,#M#c&##j&E,(8#@(2%Y&q
+Commit@13|&;'d(5&m'w'R(D'S'E|111|'o'<(=%H%m,#?#Q#D#<%k,(b#?#X(t&'
+Convey@13|(#&X(*'/'>&^#Y(2((|111|#r'['T'M&>,'e&%(C'{,%T&;%X%c
+Transmit@13|#H'2&c'H'E%f&#%K#''?|111|'O%M%x'M&{,(D'O'B(_%r,&X%M'O#Y#7
+Pass on@13|'0'Q%T&A%m%6%+#;#4|111
+Disseminate@13|'0&A(/#o&3&v&8%/'k&F|111|'W#.#<(J#Q,'W#=#?%k(t,'W#.(t#=#Q
+Spread@13|#s'M#P#x&X(9%x|111
+Associate (with / to)@14|#Q#R#I#M#A%*%u'=&h#.|111|,#P(-'@%%'R,
+Link (with / to)@14|#T'<%x%h'd(B#F&&%w%*|111
+Relate (with / to)@14|#B&{'1'-'+'l#d(A&f#f|111
+Connect (with / to)@14|#I(3(B'>%+#5'L%Q&}'0|111|,,'q&7'm'c(w
+Attribute (to)@14|#L%Q&+%6'_&q(A'x%W|111
+Tie@14|(1#C&M#0#D#V#*&R&H|111
+Bond@14|#r#X%L%3'D#L%K#z#k%_|111|''%7&Q(e(6,,
+Refer to@14|'b#-%z&w(K#7&}(R#8|111
+Highlight@14|#L'U&w#B(P'+'a'o&S|111
+Emphasize@14|(?%6#8%d&I&S#a%{|111
+Stress@14|&w'?&z%6%g%d&f|101
+Underline@14|&A&G'a'X#c'o'J&S#a|111
+Point out@14|#K#y#k#A%_'E#5(+&>#U|111
+Put / lay / place emphasis on@14|#''t&C&B#7#B%5#b'h'L|111
+Attach importance to@14|'p#n&e('#d(A&o&4&f&A|111
+Assert@14|(R%/'=(A&4&='n'J%B|111
+Enforce@14|%e#2'h%p'^'p#o'u#S&C|111|(3(7(j(Q(*,&<&>%x'o#k,#d%r&=(v(_
+Implement@14|&h#)&b(I'x&L%d(O&S|111|%R&l(l'P'C,#2%G#V(W%{,
+Apply (to)@14|%3'3#L%&&B&w#i'u'E'^|111
+Put into practice@14|';&>&v%{'}%6#B&4'h'U|111
+Impose@14|(R%2&)&('N'v&f%B##%W|111
+Put into effect@14|%a(I'x%d#f&S|111
+Enact@14|'&(N()#F(8%r(*%s%=|111
+Demand@14|%%'i#L&h'B&-'{'p#B&n|111
+Ask for@14|#B'_&o'x&f##%W&S#a|111
+Request@14|(B%F&0(6&?&K(2%a'_&o|111
+Wish@14|'f'q'Z%3#L%D(7&H'j|111
+Desire@14|'D#i(+'[('&4#d')&f|111
+Aspire@14|#-%5&3%R&4#d&e&f|111|%d%E#&(L#x,,(.#h#M%1
+Crave@14|'i'h'C#7&a#Z(R't&G&=|111
+Attack@14|&&#o%g'1#d#c###a|111
+Raid@14|(O(<%H%>'3%Y%b%M'Z'V|111|&A&K&g&a#7,#C#)%B%V(3,#C(7#)(]&v
+Assault@14|(E''&R(4#)&1%P&_(-|110|,'-(7(j'6({,
+Strike@14|#r&b&a'O((&='x##&I|111
+Hit@14|']'H(8#9%#'=#5&z&u&v|111
+Illustrate@14|'C'?%0&A&q'X'o%W&I|111|%x#F#W#Y&^,,''%s%2'f'}
+Exemplify@14|#Z'}'+%0(+&5'A%{'a#@|111|&6#E#n#T%s,,&c%=(y%Q(?
+Cite@14|'e'?&?#B&8'+&{&)&((I|111
+Mention@14|'*'T%[%y#&%/#5#@|111
+Speak of@14|%J%I'w'/&T%g&L#a|111
+Protect@14|'A'u'C'[#['X')'F|111
+Preserve@14|%A%T(R#Y#['n#8&I'F|111
+Conserve@14|&t%A#;#g#z(G#o#_#4%Q|111|(N%r(F#d(J,(N&'%r#8#d,(N#d#X#.((
+Maintain@14|(K's#B&>%0%/&5#@#d'o|111
+Sustain@14|&e(G(6&l#a|111|,#U#9(-&T%g,
+Keep@14|&P#M&k'U'h%e#i|111
+Uphold@14|(Q'+'l('#d'v'N&q(O|111|(M(K(7(d's,(L#u&>&?(>,
+Defend@14|(5&T(R#q&f%W%B##&I|111
+Shield@14|'C%5%_'A(E&r#['['F|111
+Shelter@14|#{%E#Q#R'6#T#e%x#P#>|111|%a&1%z(W'A,''(j(K'S#(,'+'L'u%_
+Guard@14|%*%j#A%Q(H'N|111
+Safeguard@14|&3(>&K(F(R#4'k't&8'1|111|#N%O%_,%('z'i('&+,(p#3&M#S']
+Magnify@14|#L(B%_(C(+&>%0'}'*&F|111|#R#0#r'[%E,#L#T'h%v&U,'N(r(;'U'A
+Enlarge@14|'b%>&p%k#j']%m'@(7%5|111|#s&m%S#x(A,(m#>%4'f&3,%@&F'&'Y(h
+Broaden@14|'D'h#i#p&B&F&5%@('#d|111
+Widen@14|'e%[&^&w#&#%&j#5&t(?|111|'Q#('i(0%V,,'S#]%7&+#-
+Zoom@14|&*%n#w(%#3#G&2&i|111|%B(M#((1%s,,
+Invade@14|%5(R%Q#4&e###l%{|111
+Occupy@14|((&a%q'C#4(6%B#l&L|111
+Annex@14|&&&O&a#.'k'N&f%B|111|(+%W(L(A&>,,(m&v(u'}'P
+Conquer@14|&Z%u(H&l#l&L|111
+Seize@14|(R'k'['v#c##%B#f(O|111
+Capture@14|'C'x%B&f###f'F(O%{|111|#L&Q(e#F(f,'G&R#3&V&.,
+Take hold of / take control of@14|#p&i&='x%B%W'F(O|111
+Fortify@14|%X&D#C']%r%s#-|111
+Strengthen@14|'L%o#4'=&x&G'x%W|111|%J&P'/&w'{,,'<(X&u(#&3
+Reinforce@14|'F(I's#k%{&4'o%@%<|111|#a'=(]%('.,'T&0(d'1(=,
+Toughen@14|#h'R&w%p'D#o#_'@'4(*|111`},adv:{w:"acutely|adversely|approximately|attentively|boundlessly|bravely|candidly|centrally|compactly|conscientiously|consecutively|considerately|courteously|cowardly|densely|equivalently|exceedingly|faintly|fearfully|firmly|forcefully|heavily|hesitantly|hurriedly|impartially|inadequately|inescapably|leisurely|monumentally|nervously|obstinately|politely|predominantly|respectively|restlessly|sceptically|sequentially|sluggishly|softly|sternly|tactfully|tensely|unanimously|unconcernedly|uneasily|unequally|unevenly|utterly|vigorously",p:"",
+d:String.raw`Widely@1|#K#H#2#A#(#5,#-#F#4#3#@##,#A###K#Q#7#O,#K#H#2#-#F#4#A##|111
+Broadly@1|#+#;#%###K#3,#J#1#V#N#2#=,#R#Q#D#H#5#O,#+#;#%#J#1#V#R#Q|111
+Globally@1|#B#-#F#4#&#G,#R#D#O#5#(#7,#B#S#&#5#G#@,#B#-#F#R#D#O#S#&|111
+Universally@1|#(#O#2#7#Q#H,#/#'#P#V#9#1,#A#K#D#R#2#H,#(#O#2#/#'#P#A#K|111
+Extensively@1|#%#S#+#@#&#B,#R#7#D#(#2#O,#%#4#+#&#B#@,#%#S#+#R#7#D#4|111
+Comprehensively@1|###7#Q#2#R#(,#G#S#4#5#B#F,#A#D#H#Q###(,###7#Q#G#S#4#A#D|111
+Thoroughly@1|#-#S#+#3#F##,#-#G#&#F#S#@,#K#5#A#Q#2##,#-#S#+#G#&#K#5#A|111
+Inclusively@1|#-#+#&#%#3#4,#@#3#G#F#4#%,#3#G#5#%#B#4,#-#+#&#@#3#G#5|111
+Significantly@1|#*#.#E#<#'#P,#)#0#I#.#P#1,#N#=#J#9#1#V,#*#.#E#)#0#I#N#=|111
+Substantially@1|#0#<#>#I#)#*,#'#N#/#P#=#J,#E#0#*#<#I#>,#0#<#>#'#N#/#E#*|111
+Considerably@1|#)#>#*#.#<#E,#=#'#9#/#P#V,#)#0#E#>#.#N,#)#>#*#=#'#9#0#E|111
+Monumentally@1|#/#=#9#1#J#A,#/#V#=#P#N#J,#0#'#I#1#<#>,#/#=#9#V#0#'#I|111
+Overwhelmingly@1|#S#B#G#-#4##,#'#N#9#V#1#J,#/#9#J#'#N#1,#S#B#G#'#N#9#/#J|111
+Heavily@1|#I#.#E#0#)#<,#I#E#*#.#0#<,#7#D#O#K#R#A,#I#.#E#*#7#D#O|111
+Largely@1|#V#9#'#/#=#A,#I#*#.#N#E#2,#L#C#M#)#2#3,#V#9#'#I#*#.#L#C|111
+Endlessly@1|#@#&#S#+#F#3,#/#9#J#=#P#2,#-#%#G#+#&#B,#@#&#S#/#9#J#-#%|111
+Boundlessly@1|#N#V#=#/#P#1,#F#@#+#3#&#%,#9#P#/#J#V#=,#N#V#=#F#@#+#9#P|111
+Indefinitely@1|#U#?#6#4#5#%,#6#U#B#-#+#3,#?#6#U#5#F#%,#U#?#6#B|111
+Eventually@1|#;#T#8#L#6##,#T#8#;###%#-,#L#;#8#T#6#3,#;#T#8#L|111
+Ultimately@1|#T#L#8#;#6#K,#8#L#T#6#K##,#1#V#N#J#9#A,#T#L#8#1#V#N|111
+Finally@1|#8#L#T#;#6#+,#;#T#6#-#+#K,#T#;#K#-#3#%,#8#L#T#;#6#K|111
+Sooner or later@1|#8#L#T#6#;#+,#?#U#F#B#4#5,#U#4#-#B#5##,#8#L#T#?#U#F#4#-|111
+At last@1|#?#6#F#4#3#5,#L#8#T#K#6#%,#?#U#B#+#4#F,#?#6#F#L#8#T#U#B|111
+Evenly@1|#)#*#>#0#.#E,#D#7#Q#H#(#O,#S#G#@#&#+#4,#)#*#>#D#7#Q#S#G|111
+Equivalently@1|#7#D#R#H#(#Q,#@#G#-#&#5#B,#H#R#D#(#7#O,#7#D#R#@#G#-#H|111
+In parallel@1|#S#@#&#G###%,#S#G#@#-###F,#>#I#)#E#*#P,#S#@#&#G#>#I#)|111
+Alike@1|#&#5#@#3#-#G,#?#6#B#%#3#+,#S#&#F#5#@#G,#&#5#@#?#6#B#S#F|111
+Similarly@1|#Q#R#D#O#H#2,#8#L#K#6###+,#S#B#-#4#F#+,#Q#R#D#8#L#K#S#B|111
+Correspondingly@1|#>#0#)#.#'#I,#V#'#/#9#N#A,#P#'#=#J#V#A,#>#0#)#V#'#/#P#=|111
+Briefly@1|#S#@#5#&###G,#S#%#@#G#B#5,#S#-#@#3#F#4,#S#@#5#%#-|111
+Shortly@1|#?#U#4#6#B##,#C#M#E#)#2#1,#C#M#L#'#E#A,#?#U#4#C#M#E#L|111
+Concisely@1|#S#&#%#F#4#B,#G#S#5#+#%##,#3#S#&###G#B,#S#&#%#G#5#3|111
+Compactly@1|#&#F#G#@#S#B,#Q#(#7#D#H#R,#Q#7#H#(#O#R,#&#F#G#Q#(#7#H|111
+In a nutshell@1|#?#U#6#+#5#3,#3#%#4#F###+,#5#S#%#@#B#F,#?#U#6#3#%#4#5#S|111
+Totally@1|#=#P#'#1#N#2,#-#&#S#%#@#4,#9#/#1#V#N#A,#=#P#'#-#&#S#9#/|111
+Utterly@1|#J#9#N#2#=#A,#P#/#1#=#J#A,#-#F#3#G#+#@,#J#9#N#P#/#1#-#F|111
+Entirely@1|#9#/#P#1#N#V,#<#0#I#*#.#E,#=#2#/#9#'#J,#9#/#P#<#0#I#=#2|111
+Fully@1|#V#P#'#A#/#J,#3#5#&#G#B#-,#Q#7#H#K#O#D,#V#P#'#3#5#&#Q#7|111
+Completely@1|#V#J#9#=#1#',#4#&#F#S#-#%,###+#@#5#&#S,#V#J#9#4#&#F###+|111
+Wholly@1|#2#N#V#P#/#=,#O#7#R#D#(#K,#N#1#J#2#'#=,#2#N#V#O#7#R#1#J|111
+Actually@1|#;#8#T#K#-#3,#;#T#K#%#+#3,#T#L#;#6#K##,#;#8#T#K#L|111
+Indeed@1|#U#?#6#4#F#-,#?#U#6#4#5#B,#?#6#+#B#-##,#U#?#6#+|111
+In fact@1|#8#L#;#T#K#6,#8#L#T#;#K#6,#8#L#;#T#K#6,#8#L#;#T|111
+In reality@1|#L#8#;#T#K##,#?#4#F#%#6#-,#8#L#;#T#K#6,#L#8#;#?#4#F|111
+Basically@1|#P#'#N#9#J#1,#8#L#;#T#K#-,#A#P#V#2#1#/,#P#'#N#8#L#;#A#V|111
+Really@1|#;#T#3#+###K,#V#9#P#/#A#=,#&#G#@#S#F#%,#;#T#3#V#9#P#&#G|111
+Truly@1|#9#'#J#=#P#A,#N#/#9#2#1#A,#U#?#5#B###+,#9#'#J#N#/#U#?#5|111
+Arbitrarily@1|#(#Q#H#7#O#R,#D#(#Q#H#O#7,#G#@#3#5#B#F,#(#Q#H#D#G#@#3|111
+Incidentally@1|#8#L#;#T#K#3,#G#S#5#&#@#-,#4#@#5#3#G#&,#8#L#;#G#S#5#4#@|111
+By chance@1|#G#S#&#@#+#%,#4#S#F#&#%#5,#>#<#.#I#*#),#G#S#&#4#F#>#<#.|111
+Accidentally@1|#4#B#&#+#3#%,#G#&#+#F###B,#M#C#E#2#L#',#4#B#&#G#+#M#C#E|111
+Unintentionally@1|#4#3#G#S#@#F,#>#<#*#0#)#.,#J#N#/#2#=#A,#4#3#G#>#<#*#J#N|111
+Mainly@1|#D#H#O#Q#R#(,#M#C#E#)#L#A,#C#M#E#'#L#1,#D#H#O#M#C#E|111
+Principally@1|#V#J#P#9#N#',#M#C#)#E#=#1,#M#C#E#2#1#N,#V#J#P#M#C#)#E|111
+Primarily@1|#O#R#7#H#D#(,#/#P#=#'#V#N,#M#C#)#E#A#L,#O#R#7#/#P#=#M#C|111
+By and large@1|#8#;#T#L#6#K,#8#T#;#L#6#K,#T#;#L#6#-##,#8#;#T#L|111
+Predominantly@1|#/#V#P#9#J#2,#/#9#J#=#2#N,#J#/#A#V#9#',#/#V#P#9#J#A|111
+Fairly@1|#V#1#P#'#2#/,#=#A#P#J#1#2,#5#-#%#G###@,#V#1#P#=#A#5#-#%|111
+Quite@1|#N#1#A#9#V#J,#C#M#)#E#'#=,#P#9#A#2#1#N,#N#1#A#C#M#)#P#9|111
+Pretty@1|#J#V#/#2#'#9,#M#C#)#E#N#=,#V#A#9#=#1#N,#J#V#/#M#C#)#A#9|111
+Rather@1|#P#/#1#J#'#=,#M#)#L#A#N#',#T#;#K#L#3##,#P#/#1#M#)#L#T#;|111
+More or less@1|#P#V#2#/#9#=,#C#M#)#E#N#L,#B#@#-#4#%#+,#P#V#2#C#M#)#B#@|111
+Approximately@1|#M#C#)#E#L#A,#M#C#)#E#1#',#C#M#)#E#2#L,#M#C#)|111
+Somewhat@1|#P#9#V#J#=#1,#J#/#A#2#'#=,#9#P#N#'#/#V,#P#9#V#J#/#A#N|111
+Almost@1|#C#M#)#E#2#L,#P#J#N#A#9#V,#1#P#N#/#J#2,#C#M#)#P#J#N#1|111
+About@1|#C#M#)#E#3#1,#C#M#)#E#L#A,#M#C#E#)#L#',#C#M#)#E|111
+Particularly@1|#=#V#N#9#2#/,#'#V#1#9#A#P,#C#M#)#E#3#L,#=#V#N#'#1#C#M#)|111
+Especially@1|#M#C#E#3#1#2,#A#P#J#=#V#',#C#M#)#E#L#3,#M#C#E#A#P#J#)|111
+Specifically@1|#Q#O#H#D#7#R,#S#&#5#4#%#F,#G#+#J#/#'#P,#Q#O#H#S#&#5#G#+|111
+Peculiarly@1|#N#V#9#/#J#=,#B#S#F#-#G#5,#=#/#A#V#2#J,#N#V#9#B#S#F#=#/|111
+Generally@1|#;#T#K###+#%,#Q#O#(#7#H#K,#8#;#6#K#%#-,#;#T#K#Q#O#(#8#6|111
+Typically@1|#8#;#6#K#+#-,#1#9#'#2#=#J,#8#;###6#%#-,#8#;#6#1#9#'##|111
+Normally@1|#8#;#T#6###+,#I#0#*#.#E#N,#S#B#4#&#@#G,#8#;#T#I#0#*#S#B|111
+Usually@1|#8#T#;#6###K,#1#A#9#P#=#V,#8#T#;#K###+,#8#T#;#1#A#9|111
+Ordinarily@1|#T#;#-#3#%#6,#T#;#6###L#K,#/#2#P#J#V#=,#T#;#-#6#/#2#P|111
+Naturally@1|#(#D#R#H#O#Q,#5#&#4#B#F#G,#N#A#9#1#2#/,#(#D#R#5#&#4#N#A|111
+Extraordinarily@1|#'#P#9#A#/#2,#V#1#N#P#J#A,#N#'#9#A#J#1,#'#P#9#V#1#N|111
+Exceptionally@1|#V#N#=#/#P#J,#'#V#=#A#1#J,#'#N#9#P#1#2,#V#N#=#'#9|111
+Unusually@1|#2#9#/#P#V#1,#/#=#9#P#J#V,#8#T#6#;#3##,#2#9#/#=#8#T#6|111
+Uncommonly@1|#N#'#2#=#/#1,#'#/#=#A#V#J,#G#+#P#J#'#/,#N#'#2#/#=#G#+#P|111
+Uniquely@1|#R#D#Q#7#O#(,#N#1#2#=#P#A,#Q#O#H#R#D#(,#R#D#Q#N#1#2#O#H|111
+Dramatically@1|#<#0#>#I#*#.,#<#0#>#.#I#*,#>#I#*#.#0#),#<#0#>#I#*|111
+Radically@1|#<#0#I#*#>#.,#N#'#A#2#1#J,#>#<#*#I#.#0,#<#0#I#N#'#A#>#*|111
+Drastically@1|#>#<#I#.#*#0,#>#<#I#0#.#*,#<#0#>#I#*#.,#>#<#I#0|111
+Sharply@1|#>#0#I#*#.#),#<#>#*#I#.#0,#>#<#0#I#.#),#>#0#I#<#*|111
+Acutely@1|#9#/#A#V#N#P,#S#&#F#B#5#4,#9#=#'#N#V#2,#9#/#A#S#&#F#=#'|111
+Impartially@1|#@#F#4#B#5#G,#&#@#B#5#-#G,#F#@#4#&#5#G,#@#F#4#&#B|111
+Objectively@1|#S#%#@#F#5#4,#S#@#B#4#&#-,#R#Q#H#(#7#O,#S#%#@#B#R#Q#H|111
+Justly@1|#7#R#D#H#O#Q,#9#/#A#'#2#=,#3#-#B#%#5#G,#7#R#D#9#/#A#3#-|111
+Perpetually@1|#N#V#=#A#J#',#S#4#3#&#B#+,#(#D#H#7#Q#R,#N#V#=#S#4#3#(#D|111
+Continuously@1|#<#>#I#*#0#.,#(#H#O#7#R#D,#S#%#@#5#&#F,#<#>#I#(#H#O#S#%|111
+Incessantly@1|#+###S#-#%#4,#<#>#I#0#.#*,#F#@#G#S#+#&,#+###S#<#>#I#F#@|111
+Non-stop@1|#F#&#-#3#B##,#%#+#@#G#S#-,#S###3#5#@#%,#F#&#-#%#+#@#S##|111
+Bravely@1|#F#B#G#4#S#@,#3#+#@#F###&,#B###5#4#&#-,#F#B#G#3#+#@###5|111
+Courageously@1|#G#5#4#B#+#3,#S#%#G#F#4#+,#&###5#B#3#S,#G#5#4#S#%#&##|111
+Boldly@1|###4#@#%#G#B,#F#-#5#@#3#S,#D#R#H#O#(#7,###4#@#F#-#5#D#R|111
+Honestly@1|#-###3#+#F#%,#B#+#3#&#-#%,#4#F#5#G#S##,#-###3#B#+#4#F#5|111
+Frankly@1|#8#T#K#;#L#6,#@#S#B#%#G#4,#&#-#G###@#+,#8#T#K#@#S#B#&#-|111
+Sincerely@1|#B#3#4#F#G#-,#5#&#F#%#3#@,#U#?#6#+###4,#B#3#4#5#&#F#U#?|111
+Candidly@1|#S#&#3#5#%#B,#-#@#&#F#%#S,#+#S#-#5#B#@,#S#&#3#-#@#+|111
+Defectively@1|#Q#7#(#D#R#O,#R#Q#7#D#(#H,#*#0#I#.#E#1,#Q#7#(#R#*#0#I|111
+Imperfectly@1|#7#D#H#O#Q#(,#5#+#4#G###&,#Q#H#7#O#R#D,#7#D#H#5#+#4#Q|111
+Badly@1|#Q#H#R#O#(#7,#F#G#S#4###+,#(#R#H#7#D#Q,#Q#H#R#F#G#S#(|111
+Carefully@2|#3#-###G#F#@,#&#%#5#B#F#S,#D#O#R#Q#7#(,#3#-###&#%#5#D#O|111
+Attentively@2|#B#+#4###5#%,#@#S#F#&#-#G,#-#4#@#5#3#&,#B#+#4#@#S#F#-|111
+Cautiously@2|#B#4#%#+###G,#9#V#/#1#P#A,#F#B#3#5#&#@,#B#4#%#9#V#/#F#3|111
+Conscientiously@2|#S#-#G#3#&#%,#+###B#3#%#&,#5#+#F#@#4#&,#S#-#G#+###B#5#F|111
+Deceptively@2|#N#J#V#9#2#1,#'#2#P#9#V#/,#P#2#A#N#9#/,#N#J#V#'#2#P#A|111
+Falsely@2|#R#O#(#7#D#Q,#-#%#S#B#4#5,#R#H#D#(#O#Q,#R#O#(#-#%#S#H#D|111
+Deceitfully@2|#S#-#G#3#5#@,#F#-#4###B#3,#+#G#4#&#S#%,#S#-#G#F#4#+|111
+Deliberately@2|#F###G#@#3#+,#%#S###+#3#-,#5#B#+#@#S#G,#F###G#%#S#5#B#+|111
+Consciously@2|#4#%#-#F#5#G,#@#B###&#F#3,#=#1#J#2#A#',#4#%#-#@#B###=#1|111
+Intentionally@2|#5###S#&#-#F,#B#+#%#5#S#-,#J#'#1#V#9#P,#5###S#B#+#%#J#'|111
+Willingly@2|#@###F#4#5#G,#B#4#3#-#+#@,#&#S#%#B#G#+,#@###F#B#4#3#&#S|111
+Knowingly@2|#3###%#@#-#S,#&#5#3#-###S,#B#F#&#4#@#G,#3###%#&#5#B#F|111
+Voluntarily@2|#%#3#B#@#F#5,#+#4###%#B#-,#G#&#S###5#F,#%#3#B#+#4###G#&|111
+Decisively@2|#4#&###3#S#B,#F#+#%#5#&#3,#4#@#G#+#3#B,#4#&###F#+#%#@#G|111
+Resolutely@2|#G#%#4#F#-#B,#&#F###+#G#S,#@#5#4#S#3#+,#G#%#4#&#F###@#5|111
+Single-mindedly@2|#%#@#-#G#3#&,###%#F#S#5#-,#7#Q#H#O#R#(,#%#@#-###F#7#Q#H|111
+Only@2|#M#C#)#E#L#N,#C#M#)#E#L#=,#C#M#)#E#L#=,#M#C#)|111
+Solely@2|#P#N#2#/#J#1,#M#C#)#E#L#A,#C#M#E#L#=#1,#P#N#2#M#C#)#E|111
+Merely@2|#C#M#)#E#L#',#M#C#)#E#L#N,#8#T#;#K#6#L,#C#M#)#8#T#;|111
+Just@2|#M#C#)#E#L#2,#C#M#)#E#L#N,#C#M#)#E#L#A,#M#C#)|111
+Purely@2|#M#C#)#E#L#=,#J#V#9#P#/#',#9#P#N#2#=#',#M#C#)#J#V#9#P#N|111
+Simply@2|#4#+#%#5#G##,#@#B#-#S#%#G,#/#J#P#'#+#G,#4#+#%#@#B#-#/#J|111
+Persuasively@2|#F#4#@#&#+#-,#@#&#5###B#4,#5#@###B#F#4,#F#4#@#&#5##|111
+Convincingly@2|#F#+#3#S#%#4,#3#&#-#@#5#%,#+#B#F#S###-,#F#+#3#&#-#B|111
+Reasonably@2|#(#H#D#R#Q#O,#&#G###+#S#3,#V#9#1#A#2#J,#(#H#D#&#G###V#9|111
+Logically@2|#F#G#&#-#%#B,#<#>#I#*#0#.,#O#H#D#7#Q#(,#F#G#&#<#>#I#O#H|111
+Sensibly@2|#5#@###-#S#+,#5#B#-#S#@#3,#3#F#%#+#5#B,#5#@###B#-#3#F#%|111
+Firmly@2|#&#%#4#3###G,#4#&#F#-#%#G,#H#7#R#O#(#Q,#&#%#4#F#H#7#R|111
+Strongly@2|#B###S#-#@#+,#3#G#@#4#5##,#7#(#Q#O#D#R,#B###S#3#G#@#7#(|111
+Vigorously@2|#&#F#4#G#+#S,#@#-###F#%#4,#G#B#&#3#+#5,#&#F#4#@#-###G#B|111
+Disputably@2|#C#M#)#E#L#A,#H#D#R#7#(#Q,#P#N#V#/#=#1,#C#M#)#H#D#R#P#N|111
+Questionably@2|#H#O#R#D#7#K,#S#+#-#%#4#B,#V#/#1#N#P#J,#H#O#R#S#+#-#V#/|111
+Anxiously@2|#&#F###G#3#5,#4#%#F#S#@#B,#5#-#@#F#+#S,#&#F###4#%#5#-#@|111
+Nervously@2|#3#%#&#G#5##,#B#-#S#@#&#%,#@#5###&#3#B,#3#%#&#B#-#S#@#5|111
+Tensely@2|#4#G#@#&#B#-,#F#+#S#3#&#5,#4#G#F#%###S,#4#G#@#F#+#S|111
+Uneasily@2|#3#4#+#@#B#%,#5#F#3#&#G#B,#4#F#3###%#S,#3#4#+#5#F|111
+Restlessly@2|#-###B#+#3#%,#+#-#@#G#5##,#4#+#F#-#5#&,#-###B#+#@#4#F|111
+Indifferently@2|#G#F###5#3#&,#4#@#S#-#%#G,#4#+#F#%#@#B,#G#F###4#@#S#+|111
+Uninterestedly@2|#@#5#B#G#F##,#S#-#3#+#5#&,#S#4#%#&###@,#@#5#B#S#-#3#4#%|111
+Unconcernedly@2|#+#4#B#-#G#@,#S#+#3#%#&#F,###S#5#B#3#%,#+#4#B#S#3###5|111
+Tentatively@2|#-#G#4#&#5##,#H#Q#(#O#K#D,#-#4#+#3#B#F,#-#G#4#H#Q#(#+|111
+Provisionally@2|#Q#K#H#7#(#O,#G#S#@#3#B#%,#7#D#R#H#K#Q,#Q#K#H#G#S#@#7#D|111
+Urgently@2|#R#D#Q#O#7#(,#5#&#+#G#S#F,#&#S###4#+#3,#R#D#Q#5#&#+#S##|111
+Imperatively@2|#=#9#J#A#/#2,#@#B###G#5#S,#<#>#*#0#I#.,#=#9#J#@#B###<#>|111
+Instantly@2|#<#>#I#.#*#0,#9#V#=#/#N#1,#F#-#5###B#@,#<#>#I#9#V#=#F#-|111
+Immediately@2|#-#4#F#G#3#%,#C#M#)#E#'#A,#@#%#B###&#5,#-#4#F#C#M#)#@#%|111
+Appropriately@2|#-#S#%#+#3#G,#&#+#B#3#@#F,#D#H#R#O#7#K,#-#S#%#&#+#B#D#H|111
+Properly@2|#4#-###F#@#%,#(#D#H#R#O#Q,#4#S#-#B#G#+,#4#-###(#D#H#S|111
+Suitably@2|#D#H#Q#(#K#R,#7#D#H#K#O#R,#V#'#2#=#/#A,#D#H#Q#7#V#'#2|111
+Obstinately@2|#&###G#S#B#4,#&#4#-#3#5#%,#P#9#V#J#2#=,#&###G#4#-#P#9#V|111
+Stubbornly@2|#+#5#-#G###F,#'#P#1#/#J#A,#&#+#4#@#%#5,#+#5#-#'#P#1#&#4|111
+Hard-headedly@2|#G#+#3#B#@#S,#&#5#@#F#4#B,#S#-###%#B#@,#G#+#3#&#5#@#S#-|111
+Elaborately@2|#R#D#7#H#(#Q,#O#R#Q#K#D#H,#7#K#O#Q#D#(,#R#D#7#O#Q#K|111
+Profoundly@2|#7#H#(#O#Q#K,#<#>#*#I#0#.,#N#9#P#J#1#',#7#H#(#<#>#*#N#9|111
+Deeply@2|#4#%#+###3#5,#9#V#=#P#1#2,#-#G#S#F#4#@,#4#%#+#9#V#=#-#G|111
+In detail@2|#F#%###G#B#5,#3#F#&###%#+,#S#@#5#+#4##,#F#%###3#&#S#@#5|111
+Desperately@2|#&#S#+#-#%#G,#3#G#F#@#4#&,#J#'#N#V#2#P,#&#S#+#3#G#F#J#'|111
+Badly@2|#7#R#K#(#H#O,#3#5#F#S#4#-,#(#D#7#K#R#H,#7#R#K#3#5#F#(#D|111
+Awfully@2|#N#/#A#V#9#J,#N#/#1#=#2#J,#A#V#=#'#9#2,#N#/#A#1#V#=|111
+Terribly@2|#P#V#2#=#J#/,#-#&#B#+#G#%,#B#5#-#S#G#&,#P#V#2#-#&#B#5|111
+Respectively@2|#U#?#6#3###F,#U#?#6#+###3,#U#?#6#B#3#F,#U#?#6|111
+Politely@3|#@#F###4#S#3,#%#&#-#5#+#@,#5#%#@#B#&#+,#@#F###%#&#-#5|111
+Courteously@3|#-#5#G#@#&#+,#S#4#F#3#%#B,#&#3#4###G#B,#-#5#G#S#4#F#&#3|111
+Kindly@3|#5#G#%###-#@,#S#4#-#@#B#3,#4#S#&#+#G#%,#5#G#%#S#4#-#&|111
+Considerately@3|#S#5#F#+#4#%,#F###S#3#&#B,#5#3#&#@#G##,#S#5#F###3#&|111
+Thoughtfully@3|#-#F#5#4#B#@,#H#R#O#(#7#K,#-#F#+#S#&#G,#-#F#5#H#R#O#+|111
+Tactfully@3|#-#4#@#+#F##,#5#-#S#3#%##,#4#%#&#B#3#@,#-#4#@#5#S#%#&|111
+Cowardly@3|#N#1#A#'#P#9,#/#'#1#9#N#A,#S#-#5###%#G,#N#1#A#/#'#S#-#5|111
+Fearfully@3|#B#G#3#F#@#+,#S###5#B#+#3,#%#F#&#B#G#+,#B#G#3#S###5#%#F|111
+Cruelly@3|#&#-#%#5#G#@,#D#Q#O#R#(#7,###S#-#4#G#B,#&#-#%#D#Q#O###S|111
+Brutally@3|#D#Q#K#(#O#7,#/#V#=#J#'#2,#F#%#@###S#5,#D#Q#K#/#V#=#F#%|111
+Severely@3|#Q#D#O#R#H#(,#D#(#H#Q#K#R,#<#>#*#I#.#0,#Q#D#O#(#H#<#>#*|111
+Harshly@3|#3#-#+#@#%#4,#R#(#Q#7#O#H,#F#G#4#5#-##,#3#-#+#R#(#Q#F#G|111
+Sternly@3|#S#&#3#B#4#F,#+#3###5#@#&,#F#G#4#B#5#&,#S#&#3#+###F#G#4|111
+Aggressively@3|#%#-#S#B#3#&,#+#4#3#-#F#&,#G#@###4#F#-,#%#-#S#+#4#3#G#@|111
+Violently@3|#+###S#G#@#F,#<#>#I#0#*#.,#<#>#*#.#I#0,#+###S#<#>#I#*|111
+Forcefully@3|#%#S#+#B#5#@,#G#&#B#@###%,#3#-#%#F###5,#%#S#+#G#&#B#3#-|111
+Inadequately@3|#D#K#O#7#Q#(,#7#R#Q#K#H#D,#D#R#K#O#(#Q,#D#K#O#7#R#Q|111
+Insufficiently@3|#7#H#O#K#R#Q,#O#(#R#D#H#7,#D#7#Q#O#(#K,#7#H#O#(#R#D#Q|111
+Deficiently@3|#K#H#D#7#R#O,#*#I#0#.#E#N,#(#7#R#Q#H#D,#K#H#D#*#I#0#(#7|111
+Scarcely@3|#T#;#6#L#K#%,#M#C#)#E#L#A,#8#K#3#%###+,#T#;#6#M#C#)#8#K|111
+Meagerly@3|#D#O#H#K#7#R,#4#&#S#3#B#+,#Q#H#(#D#O#R,#D#O#H#4#&#S#Q#(|111
+Unclearly@3|#S#5#4#G#%#@,#G#B#+#S#5#4,#H#7#(#R#D#Q,#S#5#4#G#B#+#H#7|111
+Obscurely@3|#(#7#H#Q#K#R,#F#-#@###S#+,#<#>#0#I#.#*,#(#7#H#F#-#@#<#>|111
+Indefinitely@3|#U#?#6#-#4#3,#U#6#B#5#-#4,#U#?#6#5#F#4,#U#?#6#B|111
+Faintly@3|#<#>#0#I#*#.,#&#G#B#S#%#+,#1#2#P#N#9#/,#<#>#0#&#G#B#1#2|111
+Carelessly@3|#&#F###3#@#G,#-#G#%#5#F#3,#&#-#S#@#%#F,#&#F###-#G#%#S|111
+Neglectfully@3|#&#@#3#+#5#B,#B#+#&###4#@,#-#S#%#&###G,#&#@#3#B#+#-#S#%|111
+Negligently@3|#+#F#G#B#5#S,#4#-#+#G#F#&,#4#%#-###&#@,#+#F#G#4#-#%|111
+Properly@3|#S#3#-###5#G,#O#D#(#K#7#H,#+#@###4#5#B,#S#3#-#O#D#(#+#@|111
+Decently@3|#O#R#D#Q#K#7,#3#S#4#F#&#G,#(#D#O#A#H#Q,#O#R#D#3#S#4#(|111
+Well@3|#%#B#3###F#-,#R#(#O#Q#H#K,#%#5#B#&###+,#%#B#3#R#(#O#5|111
+Nicely@3|#7#Q#H#A#2#K,#S#%#4#3#5#G,#>#<#I#*#0#.,#7#Q#H#S#%#4#>#<|111
+Adversely@3|#(#R#7#A#H#D,#<#>#*#.#0#I,#<#>#*#0#.#I,#(#R#7#<#>#*|111
+Negatively@3|#O#Q#7#K#2#(,#@#-###G#S#B,#O#2#K#R#D#7,#O#Q#7#@#-###2#K|111
+Unfavourably@3|#<#>#I#0#.#*,#+#5#F#@#G#-,#H#(#2#O#7#K,#<#>#I#+#5#F#H#(|111
+Slightly@3|#A#D#R#(#K#Q,#=#P#J#1#'#/,#>#*#I#0#.#),#A#D#R#=#P#J#>#*|111
+Weakly@3|#+#3#%#S#B#@,#&#4#3#S#F#@,#Q#7#O#A#K#H,#+#3#%#&#4#Q#7#O|111
+Softly@3|#B#5###&#4#%,#-#S###F#+#3,#R#2#(#D#H#K,#B#5###-#S#R#2#(|111
+Confidently@3|#%#+#&#4#@#3,#F#-#G#S#B#%,#5#+#G#S###3,#%#+#&#F#-#G#5|111
+Securely@3|#-#+#&#4#%##,#A#R#Q#O#D#H,#B#3#-#&#G#S,#-#+#&#A#R#Q#B#3|111
+Assuredly@3|#8#T#;#6#L#K,#@#B#4#5#3#G,#C#M#)#E#L#',#8#T#;#@#B#4#C#M|111
+Previously@3|#9#P#V#J#/#=,#T#;#K#%###+,#8#T#6#L#K##,#9#P#V#T#;#K#8#6|111
+Formerly@3|#9#1#'#=#N#/,#P#9#'#J#V#1,#M#C#)#E#L#=,#9#1#'#P#M#C#)|111
+Before@3|#?#6#5#4#F#B,#P#/#J#'#+#G,#P#/#'#J#G#+,#?#6#5#P#/#J#'|111
+Prior to@3|#C#M#)#E#L#N,#C#M#)#E#L#1,#C#M#)#E#L#N,#C#M#)|111
+Unanimously@3|#5#@#3#%#-#4,#O#7#R#H#(#2,#S#@#%#&#-#5,#5#@#3#O#7#R#S#%|111
+Harmoniously@3|#&#F###5#3#-,#F#@#&#S#B#3,#<#>#*#0#I#.,#&#F###@#<#>#*|111
+Inevitably@3|#>#*#I#.#0#E,#<#>#0#I#.#E,#>#0#*#.#I#),#>#*#I#<#0|111
+Inescapably@3|#Q#2#A#O#(#D,#V#=#/#1#J#',#V#P#N#9#=#1,#Q#2#A#V#=#/#P#N|111
+Unavoidably@3|#7#R#A#O#D#(,#9#V#P#1#=#N,#>#*#I#.#0#),#7#R#A#9#V#P#>#*|111
+Necessarily@3|#V#J#N#P#=#9,#T#;#K#-###+,#1#N#V#9#/#J,#V#J#N#T#;#K#1|111
+Initially@3|#T#;#6#%#-##,#T#6#L#K#%#-,#V#2#9#N#1#',#T#;#6#L#V#2#9|111
+Originally@3|#8#T#;#6#L#3,#7#2#D#A#Q#H,#T#6#L#K#+#3,#8#T#;#7#2#D#6#L|111
+Firstly@3|#;#T#6#K#%#-,#;#T#6#L#K##,#8#T#;#6#L#K,#;#T#6#8|111
+Subsequently@3|#H#R#A#Q#7#O,#8#T#;#6#L#%,#R#H#2#(#7#O,#H#R#A#8#T#;#2|111
+Afterwards@3|#U#?#6#F#B#5,#?#6#F#B#4#+,#U#?#6#4#F#5,#U#?#6#F|111
+Later@3|#U#?#6#B#5#F,#U#?#6#4#F#B,#U#?#6###4#-,#U#?#6|111
+Consecutively@3|#U#?#6#5#4#F,#U#6#B#3#5#4,#U#6#3#+#B#-,#U#?#6#B#3|111
+Successively@3|#Q#D#H#O#A#(,#?#U#6###5#+,#'#J#N#V#1#=,#Q#D#H#?#U#6#'#J|111
+Sequentially@3|#U#6#B###F#4,#?#U#6#%#3#4,#U#6#F#+#%#3,#U#6#B#?#F|111
+Rapidly@3|#<#>#0#*#I#.,#<#>#*#0#I#.,#>#*#I#0#.#),#<#>#0#*#I|111
+Promptly@3|#G#&#@#S#B#-,#@#&#G#S#%#F,#M#C#E#L#N#',#G#&#@#M#C#E|111
+Quickly@3|#S#G#@#&#3#+,#&#@#G#S#5##,#P#J#/#'#G#+,#S#G#@#&#P#J#/|111
+Swiftly@3|#@#S#G#&#B#+,#@#&#G#S###F,#&#S#@#B#G##,#@#S#G#&|111
+Fast@3|#@#-#&#S#4#F,#V#9#/#=#N#',#&#%#+#@#B#5,#@#-#&#V#9#/#%#+|111
+Slowly@3|#3#-#S#G#4#5,#@#&#5#S#%##,#8#T#;#L#6#K,#3#-#S#@#&#5#8#T|111
+Gradually@3|#>#I#*#.#0#),#<#>#I#*#.#0,#R#D#A#(#2#Q,#>#I#*#<#R#D#A|111
+Sluggishly@3|#@#F###5#3#B,#<#>#*#I#0#.,#G#+#3#-###&,#@#F###<#>#*#G#+|111
+Leisurely@3|#%#4#F#@#G#&,#P#1#J#9#/#2,#=#9#J#P#V#/,#%#4#F#P#1#J#=#9|111
+Hastily@3|#%#S#@#3#4#+,#7#A#D#Q#2#R,#-#S#&#5#3#%,#%#S#@#7#A#D#-#&|111
+Hurriedly@3|#B#5###G#%#@,#4#@#F###%#B,#-#5#&#B#S#4,#B#5###4#@#F#-#&|111
+Dubiously@4|#+#S#G#-#&#@,#F#G#+#-#B#%,#Q#(#7#A#R#H,#+#S#G#F#Q#(#7|111
+Sceptically@4|#G#F#%#3###4,#-#F#4#5###S,#+#B#3#-#@#5,#G#F#%#-#4#+#B#3|111
+Suspiciously@4|#4#3#G#F#+##,#=#P#V#9#J#/,#S#B#+#F#@#G,#4#3#G#=#P#V#S#B|111
+Doubtfully@4|#S#%#&###B#5,#4#3#-#&#+#5,#4#-#3#G#S#+,#S#%#&#4#3#-|111
+Evidently@4|#N#'#1#9#J#=,#8#;#T#L#6#K,#8#T#K###3#%,#N#'#1#8#;#T#K|111
+Clearly@4|#&#4#S#G#%#B,#V#=#P#1#N#9,#F#@#5#4###B,#&#4#S#V#=#P#F#@|111
+Obviously@4|#/#V#A#1#'#N,#8#;#T#L#6#K,#8#;#T#L#6#K,#/#V#A#8#;#T|111
+Apparently@4|#8#;#T#L#6#K,#9#2#P#=#J#N,#8#;#T#L#6#K,#8#;#T#9#2#P|111
+Defiantly@4|#&#3#S#-#@#%,#+#G#F#B#&#@,#5#+#S###F#B,#&#3#S#+#G#F#5|111
+Disobediently@4|#-#G#5#F#4#+,#&#@#S#5#-#+,#-#3#%#F#&#G,#-#G#5#&#@#S#3#%|111
+Extremely@4|#'#2#A#V#9#1,#/#'#A#N#P#=,#P#V#1#J#/#=,#'#2#A#/#P#V#1|111
+Exceedingly@4|#J#/#'#P#V#=,#2#9#P#1#N#A,#'#9#/#V#1#A,#J#/#'#2#9#P|111
+Enormously@4|#<#>#*#I#.#0,#2#=#N#1#'#9,#<#>#*#I#.#),#<#>#*#2#=#N|111
+Incredibly@4|#J#V#1#/#P#2,#J#=#N#'#V#2,#J#9#/#P#A#N,#J#V#1#=#N#9#/|111
+Severely@4|#D#O#H#7#Q#R,#(#D#O#Q#7#H,#<#>#*#0#)#E,#D#O#H#(#<#>#*|111
+Brutally@4|#O#(#7#D#R#Q,#'#J#V#A#2#P,#3#@#S#5###%,#O#(#7#'#J#V#3#@|111
+Harshly@4|#G#%###3#4#-,#R#H#O#D#Q#(,#4#F#@#%#B#G,#G#%###R#H#O#4#F|111
+Sternly@4|#&#G#B#+#S#5,#&#4#3#S###@,#@#&#%#-#+#F,#&#G#B#4#3#@#%|111
+Oppressively@4|#9#1#'#/#=#P,#3###@#-#5#4,#2#V#9#=#A#/,#9#1#'#3###@#2#V|111
+Hardly@4|#8#;#T#L#6#K,#8#;#T#L#6#K,#J#'#V#N#9#1,#8#;#T#J#'#V|111
+Scarcely@4|#;#T#L#6#K#-,#C#M#)#E#L#=,#8#K#3#+#%##,#;#T#L#C#M#)#8#K|111
+Barely@4|#8#;#T#L#6#K,#1#J#P#A#V#/,#M#C#)#E#L#N,#8#;#T#1#J#P#M#C|111
+Certainly not@4|#?#U#6#B#F#4,#C#M#)#E#L#2,#C#M#E#)#L#1,#?#U#6#C#M#)#E|111
+By no means@4|#A#'#9#J#=#N,#2#A#P#/#V#J,#C#M#)#E#L#',#A#'#9#2#P#C#M#)|111
+Far from@4|#2#P#/#9#J#V,#9#/#=#A#N#J,#C#M#)#E#L#2,#2#P#/#9#=#C#M#)|111
+Seemingly@4|#1#N#=#A#'#2,#1#9#V#J#P#N,#'#/#P#1#N#V,#1#N#=#9#V#'#/#P|111
+On the surface@4|#?#6#F#5#%#B,#8#;#T#6#L#K,#?#6#+#%#5#4,#?#6#F#8#;#T#+|111
+Accurately@4|#S#G#-###B#5,#@#G#4###+#3,#3#F#S#5#@#G,#S#G#-#@#4#3#F|111
+Rightly@4|#=#J#2#'#A#9,#8#;#T#L#6#K,#H#R#D#7#(#O,#=#J#2#8#;#T#H#R|111
+Precisely@4|#C#M#E#L#'#N,#+###S#3#G,#C#M#E#L#=#1,#C#M#E#+###S|111
+Properly@4|#&#-#B#S#3#4,#Q#H#O#D#(#R,#&#@#-#+#S#B,#&#-#B#Q#H#O#@|111
+Correctly@4|#F#%#-###5#+,#%#4#@#5#S#F,#G#B#@###3#%,#F#%#-#4#@#G#B|111
+Mainly@4|#(#O#R#H#7#D,#C#M#)#E#L#=,#M#C#E#L#2#A,#(#O#R#C#M#)#E|111
+Chiefly@4|#/#P#9#V#N#2,#C#M#)#E#L#',#M#C#)#E#L#=,#/#P#9#C#M#)|111
+Principally@4|#1#V#J#P#/#=,#C#M#)#E#L#1,#C#M#E#A#1#2,#1#V#J#C#M#)#E|111
+Primarily@4|#O#D#7#Q#R#H,#9#/#'#P#A#J,#C#M#)#E#L#2,#O#D#7#9#/#'#C#M|111
+Mostly@4|#N#P#9#A#'#V,#C#M#)#E#L#1,#M#C#E#L#A#1,#N#P#9#C#M#)#E|111
+Centrally@4|#(#7#R#O#Q#D,#Q#H#D#R#7#O,#7#(#O#Q#H#D,#(#7#R#Q#H#D#O|111
+Unequally@4|#7#R#Q#O#(#D,#(#H#R#O#Q#7,#&#G#4#+#F#5,#7#R#Q#(#H#&#G#4|111
+Unevenly@4|#H#7#Q#(#D#R,#&#%#3###B#@,#>#*#I#0#.#),#H#7#Q#&#%#3#>#*|111
+Unsteadily@4|#&#S#-#F#B#+,#-#F#S#4#&#%,#<#>#*#0#I#.,#&#S#-#F#<#>#*|111
+Inconsistently@4|#&#F#B#3#-#S,#5#G###F#@#-,#G#%#+###3#&,#&#F#B#5#G###%#+|111
+Densely@4|#R#(#H#Q#D#7,#H#O#(#D#7#Q,#R#H#(#7#D#Q,#R#(#H#O|111
+Intensely@4|#4#B#&#F#3#+,#/#N#V#J#P#2,#4#@#-###G#B,#4#B#&#/#N#V#@#-|111
+Casually@4|#G#%#@#S#-##,#5#&#G#3#4#S,#%#&#5#S#B#3,#G#%#@#5#&|111
+Informally@4|#+#4#5#%#@#F,#H#O#R#(#D#Q,#G#&#+#B#4#%,#+#4#5#H#O#R#G#&|111
+Reluctantly@4|#@#S#G###4#5,#5#3#+#@#-#B,###%#F#G#4#&,#@#S#G#5#3#+###%|111
+Unwillingly@4|#F#-#B#3#&#@,#-#S#5#F#+#&,###B#G#-#%#F,#F#-#B#S#5###G|111
+Hesitantly@4|#+#3#4#G#5##,#@#S###5#3#B,#+#%#4#-#F#B,#+#3#4#@#S###%|111
+Distrustfully@4|#@#S#&#3#F#-,#4#S#+#&#%#G,#B#5###@#4#%,#@#S#&#4#+#B#5##|111`},pp:{w:"according to|at a fraction of the cost|at a rate|at all costs|at the expense of|at the expense of nothing|by definition|by means of|by nature|compared with / to|for one's self interest|for the sake of|in a sense|in abundance|in accordance with|in action|in advance|in an attempt to|in an effort to|in anticipation of|in charge of|in collaboration with|in common|in compliance with|in conjunction with|in contact with|in excess of|in favour of|in good order|in isolation|in line with|in many respects|in moderation|in no time|in place|in place of|in possession of|in preparation for|in pursuit of|in recognition of|in relation to|in response to|in search of|in terms of|in the course of|in the face of|in the hope of|in the name of|in the wake of|irrespective of|on behalf of|on the basis of|out of reach|out of the question|out of touch with|out of use|regardless of|related to|to a certain degree|to a large extent|to some extent|to this end|under no circumstances|under pressure|with a view to|with reference to|with regard to|with respect to|with the exception of|with the help of|with the intention of",p:"",
+d:String.raw`In line with@1|#P#J#?#9#Z#d#)#c|111
+At a rate (of)@1|#X#?#9#P#L#(#0#3#I|111
+Irrespective of@1|#9#?#+#P#X#C#e#H#c|111
+At the expense of@1|#&###@#6#7#/#F#Z#e|111
+With respect to@1|#&#6#n#@#C#/#d#H|111
+In many respects@1|#'#5#g#B#^#G#m#T#K#S|111
+With the help of@1|#&#@#X#h#c#/#E#F|111
+For one's self interest@1|#2#*#B#<#^#k#a#i#>|111
+In abundance@1|#5#'#g#f#U#l#_#=|111
+In a sense@1|#5#'#g#2#B#N#W#j#;|111
+For the sake of@1|#&#@#6#J#b#)#Z#e|111
+On the basis of@1|#X#?#6#]#)#b#[#e|111
+In the wake of@1|#&#J#h#6#P#d#H#C#)|111
+At all costs@1|#1#*#<#-#^#.#M#Q#O|111
+On behalf of@1|#&#@#+#h#L#%#b#F#[|111
+In accordance with@1|#P#J#?#9#&#E#H#Z#C|111
+With the intention of@1|#&#@#]#J#X#/#4#c#d|111
+In isolation@1|#1#<#*#f#E#D#Y#A#T|111
+According to@1|#&#L#h#6#4#E#H#)|111
+With the exception of@1|#&#+#h#6#L#d#Z#g#F|111
+By definition@2|#'#G#5#g#B#8#K#(#W|111
+In advance@2|#*#1#<#-#E#R#A#k#I|111
+By nature@2|#5#G#B#%#D#;#l#U|111
+In collaboration with@2|#&#@#h#6#%#C#b#Z|111
+Compared with / to@2|#X#h#J#+#c#b#4#F|111
+In the course of@2|#&#@#6#J#e#/#c#%|111
+At a fraction of the cost@2|#*#<#[#f#Y#a#Q#=|111
+Under pressure@2|#2#*#<#%#S#R#.#M|111
+With a view to (+Ving)@2|#&#@#X#]#J#/#d#[#E|111
+In the name of@2|#&#@#h#6#)#C#c#G|111
+In action@2|#<#2#f#%#m#_#j#O|111
+By means of@2|#V#8#@#X#H#e#g#C|111
+To a large extent@2|#B#^#4#2#i#N#S#Q|111
+In the hope of@2|#&#@#X#J#Z#f#H#)|111
+With regard to@2|#&#@#6#n#F#d#[#b|111
+In terms of@2|#X#&#6#h#?#/#E#4#%|111
+Regardless of@2|#9#X#J#h#&#4#E#H#e|111
+Related to@2|#&#X#+#6#h#g#1#b#d|111
+In the face of@2|#&#@#X#h#6#C#[#'#c|111
+Out of the question@2|#5#'#2#G#I#8#;#0|111
+Under no circumstances@3|#5#2#*#1#b#T#A#l#3|111
+In charge of@3|#&#@#+#6#h#/#g#1#Z|111
+Out of reach@3|#<#1#-#*#>#7#i#a|111
+In response to@3|#&#h#6#@#%#E#e#Z|111
+In contact with@3|#&#@#6#h#+#f#)#C#d|111
+In an attempt to (V0)@3|#X#?#J#]#V#G#4#f#1|111
+To this end@3|#<#^#-#2#D#(#R#n|111
+Out of touch with@3|#&#h#6#@#F#c#'#-|111
+In good order@3|#*#<#1#-#3#0#k#.|111
+Out of use@3|#<#*#'#F#j#Y#U#>|111
+In anticipation of@3|#X#+#J#9#6#5#F#b#[|111
+In compliance with@3|#&#L#6#h#%#G#/#'|111
+In excess of@3|#X#?#h#]#+#6#e#g#b#)|111
+With reference to@3|#&#@#6#L#h#H#%#f#Z|111
+In common@3|#5#'#G#*#[#^#M#W#_#j|111
+To a certain degree@3|#B#^#4#2#K#=#7#;|111
+In conjunction with@3|#&#@#h#6#C#F#E#G|111
+In favour of@3|#&#@#6#h#d#c#-#B|111
+In moderation@3|#<#f#^#-#m#N#=#D|111
+In an effort to (V0)@3|#X#?#J#]#V#1#[#b#4|111
+At the expense of nothing@4|#<#[#f#B#^#(#_#M#0|111
+In no time@4|#*#<#2#-#>#T#O#U|111
+In place@4|#<#*#-#G#l#O#K#V|111
+In place of@4|#&#@#6#h#+#H#/#f#-|111
+In possession of@4|#&#h#6#X#@###5#c#'#B|111
+In preparation for@4|#&#+#@#6#e#g#Z#)|111
+In pursuit of@4|#&#@#6###C#%#F#/|111
+In recognition of@4|#&#h#6#@#H#5#)#G|111
+In relation to@4|#X#&#6#h#[#Z#e#/|111
+In search of@4|#&#6#X###1#^#2#4|111
+To some extent@4|#B#^#4#2#i#.#7#8|111`},pv:{w:"account for|act out|back up|blow up|break down|break in|break into|break out|break through|break up|bring about|bring down|bring in|bring out|bring together|bring up|build in|build up|call for|call in|call off|care for|carry on|carry out|catch on|catch up|clear out|come across|come along|come out|come up|come up with|comply with|count on|cut down|cut down on|cut off|deal with|depend on|die out|dispose of|divide into|do away with|draw on|drop out|end up|end up with|fall out|fall through|fight off|figure out|fill out|find out|follow up|get along with|get away with|get into|get off|get over|get through|give away|give in|give rise to|give up|go around|go by|go for|go off|go on|go over|go through|go with|hand down|hand in|head for|hold on|hold up|keep away|keep off|keep on|keep out|keep up|lay down|lead to|leave off|look after|look down on|look for|look into|look through|look up|look up to|made up of|make do with|make for|make out|make up|make up for|pass out|pick up|pull through|put aside|put back|put forth|put in|put into|put off|put on|put up|put up with|rely on|rest on|result in|rule out|run down|run into|run out of|run over|send out|set down|set forth|set off|set out|set up|show off|show up|slow down|sort out|stand against|stand for|stand up to|step down|switch off|take after|take away|take off|take on|take over|take part in|take place|take up|tear apart|tell off|think over|throw away|throw up|try on|try out|turn down|turn into|turn off|turn on|turn out|turn up|use up|wear out|wipe out|work out",p:"",
+d:String.raw`Account for@1|#;#v#r#'#.#-,#7%E%+#t#;%X,#r%C%6#}%O%.,#@#D%]#)%i#U|111
+Make up@1|%.%N%##D%m#_,%I%A#6%b#5#S,#.%m%]#?%N%.,#h%4#-#l#+%T|111
+Bring about@1|%p%G%W#v%F#p,#0#3%D%#%j%M,#i#h#'#0%_#3,%N#k#o#?%j#a|111
+Break down@1|#*#H%##z#p%+,%?#p#H#*%W%G,%p%F%I#m#)#z,%0%A#{#W%R%'|111
+Make up for@1|%.#;#r%/%K%4,%/%.#7%+#q#3,%-%F%3%O#r#@,#e#u%.%*#<#&|111
+Pull through@1|#n#N#%#J#b%D,%8#p#E#y#g%@,#n#m#K#f%W%D,%@#M%c#;#6#d|111
+Build up@1|%3%L%d#D%)#.,#[#5%d#?%h#',#&#O#B%C%d#S,%P%F%X%;%p#c|111
+Put off@1|%M#g%a%9%U#i,%5%8#5%a#P#z,%8%9%7%R%<%U,#V#R%l#i#C%d|111
+Call for@1|#9#8#j%C#v#N,#8%+%W%E%n#2,#8#Z#9#}#r%(,#_%V%I%H%(%S|111
+Keep on@1|#y#x%e%%%@#u,#u#P#y#A#L%G,%@%Y#x#L#Q#G,%&%_%L#s#y%B|111
+Keep up (with)@1|#t#v#g#A#L#u,#x#'%3#t%)%N,#v%)#&%l%3#g,#K#E#z#}#H#F|111
+Look after@1|#e%d%]#Y%[#u,%'%(%D%Z%6#V,%K%5#n%b%c%l,#n%K#r%<%U#(|111
+Put up with@1|%6%<#q#E%9#F,%<%9%6%7%8#E,%9#Q#p%<#F%6,#2#*%9%6%M%m|111
+Take over@1|%W%X#x%5#f#R,#b%^%&%;%M%<,%[#q%Y%V#1%p,#/%n%g#X%7#%|111
+Carry out@1|#R#+%G%2#@#U,#U#8%2#M%/%X,#M%P#3%n#A%G,#8%e#'%J#Y%/|111
+Rely on@1|#6#<#l%^%@#Q,#<%K%7#(#s#-,%)##%p#s#<%F,%b#B#>#/#h#m|111
+Come up with@1|#s%j#c#V#_#D,#B%##]%6#}#8,#]%##D#-#8%T,#I%##w#]%[#x|111
+Run out of@1|%F%D%/#[%Z#F,#@#;#k#F%_%K,%M%[#'#2#S#},#[#O%Q%O%a#=|111
+Cut down on@1|#>%%#w%@%'#s,#Q%@#J%<#s#G,#>#;#w%O#V%S,#b#Y%K%%%U%.|111
+Set out@1|%H%/#%%L%>%3,%p%o#Z%H%L%0,%P#T#b#3%B%;,%+#1#P#T%?#L|111
+Depend on@1|#l#[#]#^#e%2,#F%e#>#s%b%],%?#Q#G%<%%#n,#*#u%4#<%b%2|111
+Give in@1|#d#1#q%8#5#P,#1#d#g%R%g%?,#d#q%[#4%-#K,%Y#Q#3%5%D#4|111
+Make out@1|%.%Y%k%-#D#6,#C%K%d%4#<%2,%-#3%P#U#K#0,#y%d#i#s#5#f|111
+Result in@1|%8#q#H#_#;%S,%8#q%+#1#)%C,#5%9#<#Q#(#e,%-#v#p%k%8#q|111
+Set up@2|%3#t%m#?#N%H,%I#&#[#?%*#u,%H%l%3%I#t%J,#Z##%;#M%B#9|111
+Do away with@2|#o#]#I#j#)%(,#]%>#F%U%1%I,%>#y#c#F#r%U,#S%Z%o%N#l%%|111
+Take after@2|%[%b#5#<%5#F,%[%]#5#{#n%9,%X%^%W%Y%Z%m,#^#F%l%9#V#p|111
+End up@2|#T%W%&#X#3%?,%^%0%l%d#?#t,%0#X%&%^#T%L,#G#7#j%=%^%E|111
+Take off@2|%W#T%8%V%_%D,%V%Z%U%[%Y#9,%;%Z%]%[%a%J,###r%[#E%a#c|111
+End up with@2|#S#F#]%V#w%R,%>%M#[%f%h%*,#S#g#t%e%@#v,%f#%#@#O#2#U|111
+Take on@2|%e#N%I#e%_#w,%Z#(%P%V#N%],%]%?%V%@%X%8,#J%G#e%k%e%6|111
+Figure out@2|#Y#_%4#M%O#x,#C#R#2%f%E#Y,%K%o%n#2%W#K,%C#.#D%X#?%*|111
+Turn up@2|%L#4#6%h%=%j,#4%&%^%h#6%L,%h%j%9%g#n%0,#0%1%h%W#N%=|111
+Use up@2|#D%4%O%i%J#S,#'%/#V#&%_#.,#&#[#m%'#S#y,#C#[#&#]#S%O|111
+Wipe out@2|%K#Y%2#+%e#l,%G#U#%%K%k#=,%n%g%f#Z%p#},#R%8%I%]%7%m|111
+Find out@2|#@%n#M#R%k#Y,#c%G%9#U#Y#+,%o%R%1#Y#*%I,#>#+#W%V#)%J|111
+Take up@2|%V%X%N%l#.%a,%]%6#.#(#-%X,#D#S#&#[%V%2,#.%S%Q#k%i#w|111
+Get along with@2|#^%b#i#h#p%A,#^%5#U#E#p%J,#^#P#_#c#t#b,#m#B#^%1%<#6|111
+Turn down@2|%i%k%T#B%O%X,%j%k#p%H%l%C,%T%h%H#g#c#/,#;%T#-#_#x%D|111
+Get through@2|#;%+%(%M#}#&,#V#_#]#a#-#^,#b#-#B%G#e%b,%)#J%/%F%-#U|111
+Turn out@2|%j%0%g%E%l#U,%h%n%B%g%j%P,#+%j#Z%i#%%f,%>#K#0%n%0%Z|111
+Give away@2|#e%C%##J%O#M,#e#R#;#'%_#@,#u#a#e#U#S#8,%4%O#Y#;#}#x|111
+Give up@2|#d%3#6%^%M#&,%=%l#'#S#.#u,#e#4#[#D%Q#v,%)%G#(%j%(#J|111
+Hand in@2|#5%A%i#J%f#o,%J#w#h#5#{%%,%[#)#/#'%A#o,#o%h#9%R%f#8|111
+Keep off@2|#u%X#^%c#}#W,%U%Q%K#B%J#u,#x#a#J#c#W#},#?%a#>%U#]#)|111
+Hold up@2|#[%N#4%L#.%0,#&%N#S#D%m%=,%d%=%I#.#W%(,%2#z#8%V%X%N|111
+Back up@3|#x#?#;%X#+#>,#w%T%d#_#6%L,#.#?#S%V#a#],#a#S#R%S#s%T|111
+Pick up@3|#'#?%=%l%N#8,%l%m%d#D#6#u,#4#?#y%E%d%=,#-%b%2#F%I#u|111
+Break in@3|#1%A#T%0%g%@,#*%A%0%a%'#q,%8#L#G#r#%%6,#{#b#L%@%c#T|111
+Break into@3|#)#O##%A%;#1,#O%c#+%I#)#Y,#+#O#f%S#)#z,%g#1%5#=#Z#q|111
+Put aside@3|%>%U#-#V%f%.,%6%7%9#g%_%G,#&%>#<%M#b#Y,#v#M%_%i#k#&|111
+Break out@3|%/#X%D%o#m#*,%B#X%o#=#1%f,%o#X%&%8#L%f,#X#d#3#N#I#A|111
+Go through@3|#l#V#o#j%(#k,#i#o#j%4#-#8,#h#l#i#H#}%(,%L#j#5%.#C#o|111
+Take away@3|%Z%]%p#[%i#/,%X#d%V%G#7%c,#c%Z#u%V%]%Y,#7#Q#+#E#9#B|111
+Put in@3|%6%+%;%<#8#},%>#)%[%R#e%V,%7%[%A#e%;%>,%Q#D#e#h#r%N|111
+Put on@3|%>#s%S#w#<#k,%;%O#>%7%>#C,%7%Y%@%=#s#>,%R%[#/#C#%#r|111
+Stand against@3|%E#i#1%.%T#%,#Y#^#B#-#(%d,%+#y#p#F%i#z,%e%<#y%K%]#O|111
+Take place@3|%Y%V%Z%[%W%E,%W%[%>#G%Y#L,%Z%W%;%g#A%V,%A#P%#%o#G%+|111
+Send out@3|%c#U%##g%)#J,#Y#)#M%k#+#x,#@#R#+#x#U#Y,%D#*%%%m#@%C|111
+Come across@3|#B#J#@#a#+#V,#C#E#y%I#B#D,#C%I#D#7%M#i,#l%U#s%m#R%]|111
+Look up to@3|#{#V%A#B%R#f,#f#{%l#n%5#C,%)%'#d#{%(%W,#f#m%J%1#5#<|111
+Break through@3|#)#+#Q%A%6#f,%1#1%<#+#)#K,#)%4#w%K#I#C,%p#7#W#^#2##|111
+Make for@3|%1###7%7#y%R,#7%1#K###%#W,##%1#7#[%S#/,%H#}%6%p#I#w|111
+Head for@3|##%R#K#z#O#D,%+#;%X%%%L#[,#7%6%H#o%N%8,%*#z#p%T%n#]|111
+Step down@3|#P#p%P%=#q##,#P%g#T%o#b%Q,#0%3#H#z%H%g,#4%>%&#H%P#b|111
+Bring down@3|#z#p#/#2%T%g,#/%e#2%U%]#u,#1%H%C#z#%#J,%M%/#V#k%e#Y|111
+Bring up@3|#/%c#n#>#p#V,%m#S#?%N#.#D,%4#-%k%m#_%#,#M#+%J#l#U#S|111
+Put back@3|%;%7%>%S#c#Q,%;%>%7#&##%i,%;%7%>%J%S%Z,#n%'#Z#[%g#Q|111
+Slow down@3|#0%H#H#M%c%&,#0#z%H#]#N%#,#A#0#z%g#K%2,#3#_#H#N%5%=|111
+Draw on@3|#s%j%e%b#w#>,#<%e#>#w#h%*,#>#N#s#'#?#R,#'%k%a#B#D%h|111
+Look for@4|#Q%*#Z##%]#X,%)%'%1%%#r#Z,%*%%#;%F%+%(,%7#E#9#y#&%g|111
+Take part in@4|%C%M#)#q%W%X,%V#)%W%X#q%],%D%M%X%/#8#),%W#g%3%+%o#i|111
+Throw away@4|#c#y#U#S%O%R,%P#z%D%g#_%e,%'%d%P#d#I#u,#h%4%'#O%Z%.|111
+Get over@4|%c%E%)#H%F%+,#a%F%g%C%j%.,#a#G%-#i%@#O,#t%?%E%-%)#1|111
+Try on@4|#s%%#>#Z#c%b,%%#>%Y#i#E#Q,%j#>#n%Y#l%R,%Y#f%>#X#n%7|111
+Keep out@4|%n%2#v#L%o#@,#w#u#y#Y#%%@,#A%n%p#=#%#u,#t#g%@%(#d%8|111
+Turn into@4|%'%i%k%l%G%_,#*#5#O%c#/%l,%D#O%l%g#F#C,%l#%#i#<#u#m|111
+Deal with@4|#g%?#E%-#5#J,#d%-#F%M#o#j,#^#F%9%]%T%8,#6%l#e#V%K%2|111
+Set off@4|#9%L%%#L%7%>,%H%;%L#J#W#3,%I%5%P%h%*%H,%^#j%Y%0%'%P|111
+Look into@4|#O%)#*%T#H%H,%(%)%*#>%m%L,%*%%%(#3#?%],%_%?#a#q%E%9|111
+Fill out@4|%n#O#i%*#>#',%-#o#C%n#_%1,#x#'#U%k#{%f,%A%L%j%d%Q%X|111
+Run over@4|%b%J%K#-#/#Y,#m%b#u#%#<%m,#e%m%4%<#E%b,%c%I#(#^#/%9|111
+Go over@4|#i%Z#h#o#l#j,#k#h#.%i#B#l,#k#l#h#+%J%m,%*#8#J#>%j#a|111
+Look up@4|%##?#;%C%m#S,#9%h%_#2#'%f,#[#?#x%Q#9%*,#.#)#-#w%k#W|111
+Make do with@4|%0#E%)%1#Z#],%>%1%A#F%.#],%.%_#k%/#V%M,%R#b#?%%#F%S|111
+Keep away@4|#d#w#*%o%F%0,#y#w%^#3%B%F,#w#d#y#g#T%3,#A#L%G#g#{#c|111
+Work out@4|#+#R#@%n#a%%,#X#=#%#q%&%B,%2#2#%#R#C#w,%[%]#W%V%a%S|111
+Hand down@4|#z%=#W%F#.%S,%O%T#W#k#B#?,%)%1%g%0%T#[,%i#D#l#>%.#Y|111
+Stand for@4|%Q%.%S#r#9#p,%Q%E%B%+#b#d,#N%S#r%Q#4%-,%3%C#0%f#=%F|111
+Get off@4|#b#^#c%C###4,#b#^#c%J%;#],#W#k#v#%#l%I,%^%(%B%@%5#@|111
+Lead to@4|%p#X%i#N#i%-,#z#0#N%-#3%*,#g%g#t#j#a#1,#v#q#z#p%c#Q|111
+Call off@4|#v#a#N#}%J#;,#J%##8%M%3#5,#J#k%3%J#}#5,%M%H#'#2%)#}|111
+Bring together@5|#/#h#n%A#6#Y,#_%D%#%U#V%.,#/#<#p#f%d#r,#*#r#R#M#-%m|111
 Divide into@5|#g#W#f%V%N#9,%F#g%e#9#f%R,%F#f#9%a%R#g,|111
-Die out@5|#2#=%5%&%f#%,%B#=%2#X%Q%f,%o%&#G%B%?%@,#A%&#G#m%1%h|111
-Go around@5|#o#j#P#N%&%-,#k#K%]#)%f#^,#m#Z%Y#o#X#A,#f%A#I#[#p%;|111
-Think over@5|#.%S#+#V%N#},#8#-%6#w#_#I,%#%D#H%S#*#l,%X#J#_#c#@%O|111
-Look down on@5|#<%K%7%U%5#n,%<#<#*%c#l%l,%)%(%*#s%j%_,%d#Y%b#h#R#-|111
-Carry on@5|#s%<#=%Y%j#>,#{#Q#G#&#L#=,#.#u%_#*%D#',#z#x#'%=%_%F|111
-Cut off@5|%a#v#4#t#^%1,#a%.#b%a#V%p,#I#H%i#v%a#a,#%%0#i%%%4%P|111
+Die out@5|#2#=%5%&%f#%,%B#=%2#X%Q%f,%o%&#G%B%?%@,%&#G%b#L%/%;|111
+Go around@5|#o#j#P#N%&%-,#k#K%]#)%f#^,#m#Z%Y#o#X#A,#K#f#I#7%;#1|111
+Think over@5|#.%S#+#V%N#},#8#-%6#w#_#I,%#%D#H%S#*#l,%#%C%n#H#;%O|111
+Look down on@5|#<%K%7%U%5#n,%<#<#*%c#l%l,%)%(%*#s%j%_,#(%d%R#S#C#O|111
+Carry on@5|#s%<#=%Y%j#>,#{#Q#G#&#L#=,#.#u%_#*%D#',%F%_%=%h#N#'|111
+Cut off@5|%a#v#4#t#^%1,#a%.#b%a#V%p,#I#H%i#v%a#a,#[#_%0%4#8%N|111
 (Be) made up of@5|%K#i%8%7%4%5,#g%V%Q%F#9#f,%R#B%d#f%4%U,|111
-Show off@5|#9#W%;%N%B%Q,%B%+#T#W%Z#1,%X%N%a#k%F#z,%Q%b%R%S#F%7|111
-Rest on@5|#4#<#>#I%Z%*,#s#l#>%4#]#V,#I%k%j%%%6%O,%C%T%D#J%j#B|111
-Go off@5|#j#m#9#o#I#^,#o#j#0#W%;#m,#m#W#j%h#d%5,#L###2#H#j%B|111
-Get into@5|#O#a%G#l%8%i,#a#v#3%+#7#d,#b#O#^%'#3%9,#6#o%@#9#1%)|111
-Run into@5|#y%9#{#6%m#*,#*%C#O%2%)#t,%;%H#/%4%V#7,%2%<#l#y#O#<|111
-Wear out@5|#T#=%E#Z%?#x,#U%B#X#C%p%o,#K#=#T%.#G%o,#7%1%g#Z%0%>|111
-Comply with@5|#T#^%-#]%C%E,#T#Q%Y#N%-%E,%O%X#+#l#B#?,%6#S#W#)#.%J|111
-Put forth@5|#I%##c#M#h#],%6#x#r%C%e#-,%6#H%C#.%O#J,%a%6#V#c#8#a|111
-Go by@5|#m%o%<%c%&%(,#j#o%5#2%A#z,#j#o#m%S#H%W,#T#d%f#q###L|111
-Count on@5|#s%<%3%)%'#-,%<%]%b#s#/%e,%%#<%5#0#V%=,%]#i#U#p%I%2|111
-Sort out@5|#@#=#M#C%k#1,#R%Z#M#U#b%n,#=#2%f%/#@%k,%9%-%*#6#5#?|111
-Catch up (with)@5|#t%3#6#K#(%l,#K%>#6%M#P#7,%=%&%A%_%m#P,#N#A%&%(#P#d|111
-Drop out@5|#X%P%&#P#K#I,###'%3%h%;#c,#X%G#T#G##%^,%?#T#K%'%G%#|111
-Go for@6|#k#r%Q%R#;#h,#n#i#m#h#r%7,#h#k%#%4#p#(,#B#D#+#M#>%e|111
-Set down@6|%J%T%O#.#H#?,%C%O#t#'#H%i,%J#_%N%O#@#R,%C#}%X#@#w%i|111
-Turn off@6|#v%)%h#Z#4#_,#W#k#v%h#n%/,%h%a#Z#v#b%@,%Y#n%E%+%/%5|111
-Come up@6|#E#[#A#4%Z#;,#P#A#4%=%W%S,#E#G#A#[#y%?,%Z%W#/%A%=%(|111
-Try out@6|%e#U%k#J#B#e,#=#M%p%^%2%o,%n#+#Y#-#_#R,%V#x#_#;#k#s|111
-Go with@6|#m#h#i#E%0#t,#n#m#i#F#]#7,#k#(#h%_#O%F,%Q#C%7#e#F#+|111
-Show up@6|%L%&#4%0#^#*,%^%0%m%L#6#=,#4%L#j%Q#K%0,#4#=#0%^#q#d|111
-Turn on@6|#Q##%[#s%(%^,#Q#W#4%'%I#e,#Q%Y%E%H#l%Q,#g%P%E#%###K|111
-Care for@6|#M#U#(%2%4%b,#U#(#m%T#{%1,#r##%R%Q#@%.,#^%1%K#f#m#E|111
-Break up@6|#*#(#-%3#Z#2,#)#&%l%/%_#C,%^#6#*#J#L#N,%_#j%9%H#G%-|111
-Switch off@6|%a%_#k%^#3#9,#v#9#{%@%(%P,#v#F%h#g#Z#{,#{%B%o%'%Y#z|111
-Put into@6|%=#q%(%.#r#z,%D%6#_%N#O%i,#O#*%=%h%D%_,#*%k%a#R#8#h|111
-Put up@6|%>%7%;#&%)#y,%5%9#6#{%7%l,#/#D%.#C#&#',#/#O#r%4#C%J|111
-Look through@6|%4%%%*#-#]#S,#-#V%-%*%%%N,%%%N%j#R#-%Q,%@%l%n%h#b%L|111
-Follow up@6|%l#D%L#?#&#E,%d#h#f%-#S#{,%0#4#L%-#A#o,%f#o%%%9%n#5|111
-Tear apart@6|#(%e%1#R#<%b,%M###Z%(#d%k,%^%P#w%'%0#F,#<#m#S%I#e#u|111
-Clear out@6|%2%p#C%B%G#X,%k#%%e#R#M%1,#b##%c%Q#^#1,#9%]%[%V%*#W|111
-Stand up to@6|%R#<#f#{#(#6,%R%c%b%8#(#f,%e%+%c#G#5#;,%c#U#E#6%<%U|111
-Tell off@6|%b%5#y#{#u%],%7%1#5%I%c#(,%U%d#*%5%I%1,#(%5#n%c#p%7|111
-Lay down@6|#E%p%b##%)%A,%H%T#0#9#B#(,#9#T%F#H#t#&,#[#]#Y#k%N#?|111
-Set forth@6|%J%D#W#}#H#J,%d%/%h%a#8#g,%J%m%C#c#O#I,%##H#I#}#)#;|111
-Throw up@6|%=%'#E%+#P%Q,#j%^%D%'#0%=,%=%^%c%o#d%E,%G#X#N#0#3#1|111
-Bring out@7|#0#x#Y%k%G#R,#/#3%B%/#=%P,%K%P#=#n#M#i,%F%)#V%.#i%(|111
-Act out@7|#M%n%k%##@#x,#_#8#l%i%n#x,#@#C%I%n#M%2,%j%X#J#-%6#O|111
-Get away with@7|#a#o#1#q#=#S,#a%i%c#}%/%X,#c#b#]#P#K%k,#t%8%M#2%g#v|111
-Give rise to@7|%*#e%a%=#}%(,#e#@%4#H%T#;,#d#e%K#g%F%G,#*%i%C%T#a#w|111
-Fall out@7|#V%f%G#M#(%&,#x%B%p#L#X#@,#Z#X%K#A#3%f,#T%>%&%W#4%?|111
-Cut down@7|#p#0%H#I#G%C,%g%>%b%O%T%p,%O#}%M%Q#&%/,#&%R%Q#9#/#]|111
-Catch on@7|#L#G%Y%<%?%&,%?%Y#L#G%'%@,%?%j%<%S%##I,#=%+%Z%;%0#q|111
-Run down@7|%T#p#5%I#*#D,#p#6%T#(#r%4,%E%D%Z%o#z#H,#f#^%A#y%5%b|111
-Go on@7|#G#k#h#j#s#L,#o#j#P%%%?#N,#I#T#L#n#j#Q,#L#7#P%Z#=%L|111
-Leave off@7|%a%+#0#1%g%',#0#T#W#f#9%A,%J#l#6%U%a%4,#o%1%Y%D%Q%h|111
+Show off@5|#9#W%;%N%B%Q,%B%+#T#W%Z#1,%X%N%a#k%F#z,%b%7%Q#M#]%j|111
+Rest on@5|#4#<#>#I%Z%*,#s#l#>%4#]#V,#I%k%j%%%6%O,%6#.#c%D#e%i|111
+Go off@5|#j#m#9#o#I#^,#o#j#0#W%;#m,#m#W#j%h#d%5,#4#A%W#G%Z#P|111
+Get into@5|#O#a%G#l%8%i,#a#v#3%+#7#d,#b#O#^%'#3%9,%L%+#=%G#3%E|111
+Run into@5|#y%9#{#6%m#*,#*%C#O%2%)#t,%;%H#/%4%V#7,%8%T%I#<%<#%|111
+Wear out@5|#T#=%E#Z%?#x,#U%B#X#C%p%o,#K#=#T%.#G%o,##%Y#Z#X%o%1|111
+Comply with@5|#T#^%-#]%C%E,#T#Q%Y#N%-%E,%O%X#+#l#B#?,%n#U#H%C#w%O|111
+Put forth@5|#I%##c#M#h#],%6#x#r%C%e#-,%6#H%C#.%O#J,%J#@#s%e#x#)|111
+Go by@5|#m%o%<%c%&%(,#j#o%5#2%A#z,#j#o#m%S#H%W,#o%f#4#P%A%W|111
+Count on@5|#s%<%3%)%'#-,%<%]%b#s#/%e,%%#<%5#0#V%=,#i%l#m#V%2#(|111
+Sort out@5|#@#=#M#C%k#1,#R%Z#M#U#b%n,#=#2%f%/#@%k,#6#5#j%V#h#u|111
+Catch up (with)@5|#t%3#6#K#(%l,#K%>#6%M#P#7,%=%&%A%_%m#P,%3#T#0%?%H%>|111
+Drop out@5|#X%P%&#P#K#I,###'%3%h%;#c,#X%G#T#G##%^,#d%&#{#K#T%^|111
+Go for@6|#k#r%Q%R#;#h,#n#i#m#h#r%7,#h#k%#%4#p#(,#F%U#e#h%2#+|111
+Set down@6|%J%T%O#.#H#?,%C%O#t#'#H%i,%J#_%N%O#@#R,%#%[%X#*#J%*|111
+Turn off@6|#v%)%h#Z#4#_,#W#k#v%h#n%/,%h%a#Z#v#b%@,%B#n#g#t%P#x|111
+Come up@6|#E#[#A#4%Z#;,#P#A#4%=%W%S,#E#G#A#[#y%?,%(#3#q%-%5%Z|111
+Try out@6|%e#U%k#J#B#e,#=#M%p%^%2%o,%n#+#Y#-#_#R,#k#?%N#+#-%]|111
+Go with@6|#m#h#i#E%0#t,#n#m#i#F#]#7,#k#(#h%_#O%F,#B%R%I%7#W#R|111
+Show up@6|%L%&#4%0#^#*,%^%0%m%L#6#=,#4%L#j%Q#K%0,%1#{%=%'%6#Q|111
+Turn on@6|#Q##%[#s%(%^,#Q#W#4%'%I#e,#Q%Y%E%H#l%Q,#t#v#[#;#E%A|111
+Care for@6|#M#U#(%2%4%b,#U#(#m%T#{%1,#r##%R%Q#@%.,%K#y#f#i%A#^|111
+Break up@6|#*#(#-%3#Z#2,#)#&%l%/%_#C,%^#6#*#J#L#N,%H%_%c#2%?#o|111
+Switch off@6|%a%_#k%^#3#9,#v#9#{%@%(%P,#v#F%h#g#Z#{,%p%@%d%B%^#9|111
+Put into@6|%=#q%(%.#r#z,%D%6#_%N#O%i,#O#*%=%h%D%_,%k#.%D%.%X#D|111
+Put up@6|%>%7%;#&%)#y,%5%9#6#{%7%l,#/#D%.#C#&#',#U#F%4#s#/#B|111
+Look through@6|%4%%%*#-#]#S,#-#V%-%*%%%N,%%%N%j#R#-%Q,#6#j%%#a%f%L|111
+Follow up@6|%l#D%L#?#&#E,%d#h#f%-#S#{,%0#4#L%-#A#o,#5#;%U#%%<%T|111
+Tear apart@6|#(%e%1#R#<%b,%M###Z%(#d%k,%^%P#w%'%0#F,#/#V#<#C%b#u|111
+Clear out@6|%2%p#C%B%G#X,%k#%%e#R#M%1,#b##%c%Q#^#1,%Y%1%[#f#O%e|111
+Stand up to@6|%R#<#f#{#(#6,%R%c%b%8#(#f,%e%+%c#G#5#;,#p%9%c%8#*#E|111
+Tell off@6|%b%5#y#{#u%],%7%1#5%I%c#(,%U%d#*%5%I%1,#n#6%m%8#l#r|111
+Lay down@6|#E%p%b##%)%A,%H%T#0#9#B#(,#9#T%F#H#t#&,#&%o%'%O%J%i|111
+Set forth@6|%J%D#W#}#H#J,%d%/%h%a#8#g,%J%m%C#c#O#I,#_%##c%a#S#x|111
+Throw up@6|%=%'#E%+#P%Q,#j%^%D%'#0%=,%=%^%c%o#d%E,%g%W#4%P#d%0|111
+Bring out@7|#0#x#Y%k%G#R,#/#3%B%/#=%P,%K%P#=#n#M#i,%/%Q#]%F%d%)|111
+Act out@7|#M%n%k%##@#x,#_#8#l%i%n#x,#@#C%I%n#M%2,#J#Y%V#w%*%S|111
+Get away with@7|#a#o#1#q#=#S,#a%i%c#}%/%X,#c#b#]#P#K%k,%M#z%+#7%G#G|111
+Give rise to@7|%*#e%a%=#}%(,#e#@%4#H%T#;,#d#e%K#g%F%G,#}#>#)%n#@%%|111
+Fall out@7|#V%f%G#M#(%&,#x%B%p#L#X#@,#Z#X%K#A#3%f,#I#A#T###P%&|111
+Cut down@7|#p#0%H#I#G%C,%g%>%b%O%T%p,%O#}%M%Q#&%/,%>#b#9#&#r%%|111
+Catch on@7|#L#G%Y%<%?%&,%?%Y#L#G%'%@,%?%j%<%S%##I,%E#K#=#1#0%0|111
+Run down@7|%T#p#5%I#*#D,#p#6%T#(#r%4,%E%D%Z%o#z#H,%9%K%<#y#^%5|111
+Go on@7|#G#k#h#j#s#L,#o#j#P%%%?#N,#I#T#L#n#j#Q,#L#N#G%+##%?|111
+Leave off@7|%a%+#0#1%g%',#0#T#W#f#9%A,%J#l#6%U%a%4,%-%h#_%D#o%L|111
 Hold on@7|#f%e%*#M%]%a,#L%@%?#Q%B%h,#t%j#w%<#I%L,|111
-Fall through@7|#c#A#0%@##%W,%(%5#c#7%b%?,%o#P#G%?%L#A,#Z%/%W%;#1#N|111
-Come out (of)@7|#A#2%E#X%K%f,%p#E#B#N#=%P,#E#A#Z%K%o%f,#A#_#z#X#2%2|111
-Dispose of@7|%P%0#t%'%*#_,#7#u#h#W#+%j,#X#F#[%B%7#{,%p#&%g%S%'#Z|111
-Pass out@7|#Z%P%_%B%p%G,#%%U%f#O%-%n,#M#3%B%E#0#2,%@#j%L%.#9%V|111
-Fight off@7|#J#a#k%i%U%M,%1%J#m%U%9#/,#}#J#a%i%U#n,%l#l#i#u#F#e|111
-Come along@7|#L#b#T%6%?#N,#A#E%R#I#[%&,%n%'#4#7%S#K,#4#L#3#b%#%-|111
-Blow up@7|%N#D#K%m#7#8,#b#Y%g#y%U%a,#P%S%9%c#d%2,#[%B###7#/%a|111
-Call in@7|%A%8#i#{#m%[,#q%8#7%##P#^,#5%d#(#m%9%A,%m#{#n%8#%%7|111
-Rule out@7|#.%S#I#R#8%T,#2%K%/%2#U#+,%2#t#C#2#R#@,#S#h%i%k#H%]|111
-Build in@7|%Z#N#<%3%P%/,#e#C#n#f#{#%,#8#q#)#r#1%3,%)#c%O%;#n%I|111
-Bring in@7|#q#3%E#)%[#2,#/#5%e%[%9#s,#/%[#B#;#2#x,%[%e#U#M#>#B|111`}};
+Fall through@7|#c#A#0%@##%W,%(%5#c#7%b%?,%o#P#G%?%L#A,#X%;#A#d#=#P|111
+Come out (of)@7|#A#2%E#X%K%f,%p#E#B#N#=%P,#E#A#Z%K%o%f,#Z%g%h%##3%=|111
+Dispose of@7|%P%0#t%'%*#_,#7#u#h#W#+%j,#X#F#[%B%7#{,#?#Z#{#X#m%p|111
+Pass out@7|#Z%P%_%B%p%G,#%%U%f#O%-%n,#M#3%B%E#0#2,%@%-%j#j#5%Y|111
+Fight off@7|#J#a#k%i%U%M,%1%J#m%U%9#/,#}#J#a%i%U#n,#p#C%2%K%e#u|111
+Come along@7|#L#b#T%6%?#N,#A#E%R#I#[%&,%n%'#4#7%S#K,%W%B%;%H%6%>|111
+Blow up@7|%N#D#K%m#7#8,#b#Y%g#y%U%a,#P%S%9%c#d%2,#X%B%1%;%*%A|111
+Call in@7|%A%8#i#{#m%[,#q%8#7%##P#^,#5%d#(#m%9%A,%b#F#E#m#*#f|111
+Rule out@7|#.%S#I#R#8%T,#2%K%/%2#U#+,%2#t#C#2#R#@,#H#a#B%6%T%i|111
+Build in@7|%Z#N#<%3%P%/,#e#C#n#f#{#%,#8#q#)#r#1%3,%o#[#k%U%.#n|111
+Bring in@7|#q#3%E#)%[#2,#/#5%e%[%9#s,#/%[#B#;#2#x,%J#R#S#h%[#U|111`}};
