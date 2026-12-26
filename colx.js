@@ -2824,6 +2824,38 @@ medium|orta
 bend|bükmek, eğmek
 throat|boğaz
 tram|tramvay
+adventurer|maceracı
+ashamed|utanmış, mahcup
+bag|çanta, torba
+climber|dağcı, tırmanıcı
+damp|nem, rutubet; nemli
+dirt|kir, pislik
+disadvantage|dezavantaj, olumsuz yan
+ending|son, bitiş
+england|İngiltere
+everybody|herkes
+fault|hata, kusur
+frighten|korkutmak
+headline|başlık, manşet
+hole|delik
+hungry|aç
+lecturer|öğretim görevlisi
+marcher|yürüyüşçü
+mend|onarmak, tamir etmek
+oneself|kendini, kendisi
+possibly|belki, olabildiğince
+readable|okunabilir, okunaklı
+reread|yeniden okumak
+robot|robot
+sixty|altmış
+spacecraft|uzay aracı
+sweet|tatlı
+unfinished|bitmemiş, yarım kalmış
+unfriendly|soğuk, dostça olmayan
+unhappy|mutsuz, hoşnutsuz
+unjust|adaletsiz, haksız
+unnatural|doğal olmayan, yapmacık
+waiter|garson
 `;
 /* aynı soruda birlikte şık olmaması gereken yakın sözcükler: liste kelimeleri ve ifadelerdeki eş sözcükler */
 window.YAKINW=`ambitious|challenging
