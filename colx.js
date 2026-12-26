@@ -2028,7 +2028,7 @@ Give away|~ a secret=sırrı açığa vurmak;~ his money to charity=parasını h
 Give up|~ smoking=sigarayı bırakmak;~ his job=işini bırakmak;~ hope=umudunu yitirmek|quit,abandon
 Hand in|~ your homework=ödevini teslim etmek;~ his resignation=istifasını sunmak;~ the report=raporu teslim etmek|submit,turn in
 Keep off|~ the grass=çimlere basmamak;~ sweets=tatlıdan uzak durmak;~ the subject=o konudan uzak durmak|stay away from,avoid
-Hold up|~ the traffic=trafiği aksatmak;sorry to ~ you=seni alıkoyduğum için üzgünüm;~ the work=işi geciktirmek|delay,hinder
+Hold up|~ the traffic=trafiği aksatmak;~ production=üretimi aksatmak;~ the work=işi geciktirmek|delay,hinder
 Back up|~ his story=hikâyesini desteklemek;~ your files=dosyalarını yedeklemek;~ a claim with facts=iddiayı gerçeklerle desteklemek|support,confirm
 Pick up|~ a language=dil kapmak;~ the children from school=çocukları okuldan almak;~ the phone=telefonu açmak|learn,collect
 Break in|thieves may ~ at night=hırsızlar gece zorla girebilir;~ through a window=pencereden zorla girmek;try to ~=zorla girmeye çalışmak|enter by force,force entry
@@ -2064,7 +2064,7 @@ Deal with|~ complaints=şikâyetlerle ilgilenmek;~ a problem=sorunu ele almak;~ 
 Set off|~ for home=eve doğru yola çıkmak;~ early=erken yola çıkmak;~ an alarm=alarmı çalıştırmak|leave,trigger
 Look into|~ the matter=meseleyi araştırmak;~ the causes=nedenleri araştırmak;~ a complaint=şikâyeti incelemek|investigate,examine
 Fill out|~ a form=form doldurmak;~ an application=başvuru formu doldurmak;~ a questionnaire=anket doldurmak|complete,fill in
-Run over|~ a dog=bir köpeği ezmek;the bus almost ~ him=otobüs az kalsın onu eziyordu;be careful not to ~ the cat=kediyi ezmemeye dikkat etmek|knock down,hit
+Run over|~ a dog=bir köpeği ezmek;almost ~ a cyclist=az kalsın bir bisikletliyi ezmek;be careful not to ~ the cat=kediyi ezmemeye dikkat etmek|knock down,hit
 Go over|~ your notes=notlarını gözden geçirmek;~ the details=ayrıntıları gözden geçirmek;~ the plan again=planı yeniden gözden geçirmek|review,examine
 Look up|~ a word in the dictionary=sözlükte sözcük aramak;~ his number=numarasına bakmak;~ the train times=tren saatlerine bakmak|search for,check
 Make do with|~ what we have=elimizdekiyle yetinmek;~ an old car=eski bir arabayla idare etmek;~ less money=daha az parayla idare etmek|manage with,settle for
@@ -2079,7 +2079,7 @@ Bring together|~ people from different cultures=farklı kültürlerden insanlar�
 Divide into|~ two groups=iki gruba ayırmak;~ equal parts=eşit parçalara bölmek;~ several categories=birkaç kategoriye ayırmak|split into,separate into
 Die out|languages that ~=yok olan diller;the species may ~=türün nesli tükenebilir;old traditions ~=eski gelenekler yok oluyor|become extinct,disappear
 Go around|enough food to ~=herkese yetecek yiyecek;~ the city by bike=şehri bisikletle dolaşmak;rumours ~=söylentiler dolaşıyor|circulate,be enough
-Think over|~ an offer=bir teklifi düşünmek;~ the plan carefully=planı iyice düşünmek;need time to ~ it=üzerinde düşünmek için zamana ihtiyaç duymak|consider,ponder
+Think over|~ an offer=bir teklifi düşünmek;~ the plan carefully=planı iyice düşünmek;need time to ~ his suggestion=önerisini düşünmek için zamana ihtiyaç duymak|consider,ponder
 Look down on|~ poor people=yoksulları hor görmek;~ his classmates=sınıf arkadaşlarına tepeden bakmak;~ manual work=el emeğini küçümsemek|despise,scorn
 Carry on|~ working=çalışmaya devam etmek;~ with the lesson=derse devam etmek;~ a tradition=bir geleneği sürdürmek|continue,go on
 Cut off|~ the electricity=elektriği kesmek;~ supplies=erzak akışını kesmek;~ all contact=bütün ilişkiyi kesmek|disconnect,isolate
@@ -2108,7 +2108,7 @@ Turn on|~ the radio=radyoyu açmak;~ the heating=kaloriferi açmak;~ the compute
 Care for|~ the sick=hastalara bakmak;~ an elderly relative=yaşlı bir yakınına bakmak;would you ~ a drink=bir içki alır mıydınız|look after,nurse
 Break up|~ with her boyfriend=erkek arkadaşından ayrılmak;~ a fight=kavgayı ayırmak;the band decided to ~=grup dağılmaya karar verdi|separate,split up
 Switch off|~ the engine=motoru kapatmak;~ your phone=telefonunu kapatmak;~ the lights=ışıkları kapatmak|turn off,shut down
-Put into|~ a lot of effort=çok çaba harcamak;~ words=söze dökmek;time that you ~ a project=projeye harcadığın zaman|invest in,devote to
+Put into|~ practice=uygulamaya koymak;~ words=söze dökmek;time that you ~ a project=projeye harcadığın zaman|invest in,devote to
 Put up|~ a poster=afiş asmak;~ a friend for the night=bir arkadaşı gece misafir etmek;~ the prices=fiyatları yükseltmek|hang,accommodate
 Look through|~ a magazine=dergiye göz atmak;~ the files=dosyaları gözden geçirmek;~ your notes=notlarına göz atmak|scan,browse
 Follow up|~ a complaint=şikâyetin peşini bırakmamak;~ the report=raporu takip etmek;~ on a lead=bir ipucunun peşine düşmek|pursue,investigate further
