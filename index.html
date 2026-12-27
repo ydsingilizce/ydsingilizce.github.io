@@ -484,47 +484,47 @@ mark.kn{background:var(--ok-soft);color:inherit;border-radius:4px;padding:1px 0;
  <div id="gMsg" hidden><p id="gMsgText"></p><button class="btn ghost" type="button" id="gOut" hidden>Çıkış yap</button></div>
 </div></div>
 
-<script src="config.js?v=20261226j"></script>
-<script src="vendor/firebase-app-compat.js?v=20261226j"></script>
-<script src="vendor/firebase-auth-compat.js?v=20261226j"></script>
-<script src="vendor/firebase-firestore-compat.js?v=20261226j"></script>
-<script src="backend.js?v=20261226j"></script>
-<script src="data.js?v=20261226j"></script>
-<script src="reading.js?v=20261226j"></script>
-<script src="dict.js?v=20261226j"></script>
-<script src="dict2.js?v=20261226j"></script>
-<script src="ext.js?v=20261226j"></script>
-<script src="mixreads.js?v=20261226j"></script>
-<script src="questions.js?v=20261226j"></script>
-<script src="q2.js?v=20261226j"></script>
-<script src="q3.js?v=20261226j"></script>
-<script src="q4.js?v=20261226j"></script>
-<script src="q5.js?v=20261226j"></script>
-<script src="verb.js?v=20261226j"></script>
-<script src="vreads.js?v=20261226j"></script>
-<script src="vmix.js?v=20261226j"></script>
-<script src="dictv.js?v=20261226j"></script>
-<script src="pp.js?v=20261226j"></script>
-<script src="prep.js?v=20261226j"></script>
-<script src="pv.js?v=20261226j"></script>
-<script src="adv.js?v=20261226j"></script>
-<script src="ppreads.js?v=20261226j"></script>
-<script src="prepreads.js?v=20261226j"></script>
-<script src="pvreads.js?v=20261226j"></script>
-<script src="advreads.js?v=20261226j"></script>
-<script src="newmix.js?v=20261226j"></script>
-<script src="dictn.js?v=20261226j"></script>
-<script src="dictr.js?v=20261226j"></script>
-<script src="dictx.js?v=20261226j"></script>
-<script src="dictq.js?v=20261226j"></script>
-<script src="vext.js?v=20261226j"></script>
-<script src="newext.js?v=20261226j"></script>
-<script src="rpacks.js?v=20261226j"></script>
-<script src="dictm.js?v=20261226j"></script>
-<script src="colx.js?v=20261226j"></script>
-<script src="colsik.js?v=20261226j"></script>
-<script src="qexp.js?v=20261226j"></script>
-<script src="okusoru.js?v=20261226j"></script>
+<script src="config.js?v=20261227a"></script>
+<script src="vendor/firebase-app-compat.js?v=20261227a"></script>
+<script src="vendor/firebase-auth-compat.js?v=20261227a"></script>
+<script src="vendor/firebase-firestore-compat.js?v=20261227a"></script>
+<script src="backend.js?v=20261227a"></script>
+<script src="data.js?v=20261227a"></script>
+<script src="reading.js?v=20261227a"></script>
+<script src="dict.js?v=20261227a"></script>
+<script src="dict2.js?v=20261227a"></script>
+<script src="ext.js?v=20261227a"></script>
+<script src="mixreads.js?v=20261227a"></script>
+<script src="questions.js?v=20261227a"></script>
+<script src="q2.js?v=20261227a"></script>
+<script src="q3.js?v=20261227a"></script>
+<script src="q4.js?v=20261227a"></script>
+<script src="q5.js?v=20261227a"></script>
+<script src="verb.js?v=20261227a"></script>
+<script src="vreads.js?v=20261227a"></script>
+<script src="vmix.js?v=20261227a"></script>
+<script src="dictv.js?v=20261227a"></script>
+<script src="pp.js?v=20261227a"></script>
+<script src="prep.js?v=20261227a"></script>
+<script src="pv.js?v=20261227a"></script>
+<script src="adv.js?v=20261227a"></script>
+<script src="ppreads.js?v=20261227a"></script>
+<script src="prepreads.js?v=20261227a"></script>
+<script src="pvreads.js?v=20261227a"></script>
+<script src="advreads.js?v=20261227a"></script>
+<script src="newmix.js?v=20261227a"></script>
+<script src="dictn.js?v=20261227a"></script>
+<script src="dictr.js?v=20261227a"></script>
+<script src="dictx.js?v=20261227a"></script>
+<script src="dictq.js?v=20261227a"></script>
+<script src="vext.js?v=20261227a"></script>
+<script src="newext.js?v=20261227a"></script>
+<script src="rpacks.js?v=20261227a"></script>
+<script src="dictm.js?v=20261227a"></script>
+<script src="colx.js?v=20261227a"></script>
+<script src="colsik.js?v=20261227a"></script>
+<script src="qexp.js?v=20261227a"></script>
+<script src="okusoru.js?v=20261227a"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -652,6 +652,11 @@ function buyut(s,gec,hz){let i=s.i||0;if(i<1)i=s.a?3:1;else if(gec>0){const f=Ma
  if(s.i>=4){const Y=yukler(),p=Math.max(1,Math.round(s.i*.12));let en=1e9,b=g;for(let d=-p;d<=p;d++){const v=(Y.get(g+d)||0)+Math.abs(d)*.3;if(v<en){en=v;b=g+d}}g=b}gunYaz(s,g)}
 /* derste sorulabilecek kelime: bir derste kartıyla öğretilmiş (dn: dersin sırası) ya da öğrenilmiş. Yalnız Kelimeler bölümündeki testlerde görülmüş kelime tekrar sayılmaz, derse önce kartıyla girer. ✓ ile elle öğrenildi denen hiç sorulmaz */
 const dersK=k=>{const s=wst[k];return !!(s&&INDEX[k]&&!s.b&&(s.dn||s.L))};
+/* Dersin sorabileceği testler (kullanıcı isteği): eş anlam testi, kelimenin listedeki bütün eş anlamlıları derste öğretilince ya da öğrenilince açılır.
+   Listede eş anlamlısı olmayan kelimenin liste dışı eş anlamlıları ders kartında yazar; test o kart görülünce (es) açılır */
+const esHazir=w=>{const M=mates(w);return M.length?M.every(x=>isLearned(x)||dersK(KEY(x))):!!(wst[KEY(w)]||{}).es};
+const esDis=w=>!mates(w).length&&hasSyn(w);
+const dersT=w=>esHazir(w)?avail(w):avail(w).replace('s','');
 /* derste sorulabilecek kelimelerden günü gelenler, en çok kurtarılabilecek olan önde */
 const vadeli=()=>{const t=dayNo();return Object.keys(wst).filter(k=>dersK(k)&&wst[k].g<=t).map(k=>INDEX[k]).sort((a,b)=>hatir(wst[KEY(b)])-hatir(wst[KEY(a)]))};
 /* önceki sürümlerin kaydına aralık ve gün verir. Birikme olmasın diye öğrenilmiş ve öğrenilen kelimeler günde 6'şar sıraya girer, eksikler hemen gelir */
@@ -883,7 +888,7 @@ DRAW.cards=()=>{$('cTitle').textContent=pool.title;if(pool.ders){deck=pool.words
  deck=pool.ordered||pool.genel?cw:shuffle(cw).sort((a,b)=>wInfo(a).state-wInfo(b).state);di=0;foot('<button class="btn ghost" id="cPrev">Önceki</button><button class="btn" id="cNext">Sonraki</button>');$('cNext').onclick=nextCard;$('cPrev').onclick=prevCard;showCard(0)};
 function cardSt(w){const i=wInfo(w);$('fM').innerHTML=skb(w)+`<em>${i.state===2?'Öğrenildi':i.state===1?'%'+Math.round(i.p):'Yeni'}</em>`;$('cStar').setAttribute('aria-pressed',!!miss[KEY(w)])}
 function showCard(dir){if(!deck.length){back();return}const w=deck[di],c=$('fc'),P=phr(w);c.classList.add('na');c.classList.remove('flip','inn','inp');
- $('fW').textContent=w.w;$('fW').classList.toggle('uz',w.w.length>16);$('fE').textContent=w.w;$('fT').textContent=w.t;$('fT').className=w.t.length>58?'u':w.t.length>26?'o':'';$('fX').innerHTML=P?P.ph.slice(0,3).map(p=>`<li><b lang="en">${markOf(w,p)}</b><span>${esc(p.t)}</span></li>`).join(''):'';$('fC').textContent=w.g.name;cardSt(w);{const x=$('fX'),y=x.parentNode;while(x.children.length&&y.scrollHeight>y.clientHeight)x.lastChild.remove()}/* küçük ekranda sığmayan ifade çıkar */
+ $('fW').textContent=w.w;$('fW').classList.toggle('uz',w.w.length>16);$('fE').textContent=w.w;$('fT').textContent=w.t;$('fT').className=w.t.length>58?'u':w.t.length>26?'o':'';/* ders kartında: derste görülmüş eş anlamlılar, listede yoksa liste dışındakiler */const E=!pool.ders?[]:mates(w).length?mates(w).filter(x=>isLearned(x)||dersK(KEY(x))).map(x=>x.w):extO(w).map(x=>x.e);$('fX').innerHTML=(E.length?`<li class="es"><b lang="en">${esc(E.slice(0,8).join(', '))}</b><span>${E.length>1?'Eş anlamlıları':'Eş anlamlısı'}</span></li>`:'')+(P?P.ph.slice(0,3).map(p=>`<li><b lang="en">${markOf(w,p)}</b><span>${esc(p.t)}</span></li>`).join(''):'');$('fC').textContent=w.g.name;cardSt(w);{const x=$('fX'),y=x.parentNode;while(x.children.length&&y.scrollHeight>y.clientHeight)x.lastChild.remove()}/* küçük ekranda sığmayan ifade çıkar */
  void c.offsetWidth;c.classList.remove('na');if(dir)c.classList.add(dir<0?'inp':'inn');if($('cPrev'))$('cPrev').disabled=di===0;$('cPos').textContent=pool.ders?dersKartNo():(di+1)+' / '+deck.length}
 function nextCard(){hush();const k='C'+dayKey(new Date());aw[k]=(aw[k]||0)+1;if(aw[k]%10===0&&aw[k]<=100)addPts(1);else save();if(pool.ders)return dersKartGec(0);di++;if(di>=deck.length){di=0;if(deck.length>1)toast('Bütün kartlara baktın, baştan başlıyor')}showCard(1)}
 function prevCard(){if(di>0&&!pool.ders){hush();di--;showCard(-1)}}
@@ -1371,7 +1376,7 @@ $('qtBox').addEventListener('click',e=>{const w=e.target.closest('.t');if(!w||w.
    Tekrar yalnız dersK kelimelerini sorar: önceki derslerde öğretilenler (derste yanlış yapılan eksikler önde) ve öğrenilenlerin hatırlatması. al ve son, sırası gelince kurulur.
    Kelime adımlarında q kalan işlerin sırasıdır: [kelime, K kart ya da m r c s soru, kaçıncı yeniden sorma]. Her cevapta biri eksilir. Yanlış yapılan kelime son turda bir kez daha sorulur; yeni kelime ayrıca kendi adımının sonunda da.
    Adımda w kelime sayısı, sn tahmini süre, b bakılan kart, c cevaplanan soru, d ilk kez sorulan ve o bunlardan doğru, p puan. oku: r metin. tek: l öğrenilmiş kelime sayısı.
-   Derste no sıra, s kuruluş biçimi (4), g kurulduğu gün, t son girilen gün, h tempo, kel kelimelere ayrılan süre, yw yeni kelimeler, y yanlışlar {kelime: test}, x test türlerine göre [doğru, toplam], yuk iş yükü, l öğrenilen, ok bittiği gün.
+   Derste no sıra, s kuruluş biçimi (5), g kurulduğu gün, t son girilen gün, h tempo, kel kelimelere ayrılan süre, yw yeni kelimeler, y yanlışlar {kelime: test}, x test türlerine göre [doğru, toplam], yuk iş yükü, l öğrenilen, ok bittiği gün.
    Süre bütçesi: temponun dakikası okuma ve kelimeler arasında bölünür. Kelime süresinin yarısından azı tekrarın, kalanı yeni kelimelerin ve alıştırmalarınındır. */
 const DAD={isi:'Isınma',tek:'Tekrar',yeni:'Yeni kelimeler',al:'Alıştırma',oku:'Okuma',son:'Son tur'};
 const DIC={isi:IC.rev,tek:IC.rev,yeni:IC.cards,al:IC.pen,oku:IC.book,son:IC.mix};
@@ -1389,7 +1394,7 @@ const AGR={m:.6,r:1.2,c:1.2,s:1};
 const zorluk=x=>{const z=(gl.k||{})[x];return z&&z[1]>=10?1.5-z[0]/z[1]:.65};
 const kolayOnce=L=>L.sort((a,b)=>SK.indexOf(a)-SK.indexOf(b));
 /* kelimeye bugün sorulacak en çok n test: önce hiç doğrusu olmayan, sonra üyenin zorlandığı tür. Anlamı tanımaktan çok hatırlatan testler ağırlıklıdır */
-function turSec(w,n){const g=wInfo(w).got,L=[...avail(w)],A=L.filter(x=>sayilir(w,x));return kolayOnce((A.length?A:L).map(x=>[x,(A.length&&!g[x][0]?5:0)+AGR[x]*zorluk(x)*(.5+Math.random())]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(z=>z[0]))}
+function turSec(w,n){const g=wInfo(w).got,L=[...dersT(w)],A=L.filter(x=>sayilir(w,x));return kolayOnce((A.length?A:L).map(x=>[x,(A.length&&!g[x][0]?5:0)+AGR[x]*zorluk(x)*(.5+Math.random())]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(z=>z[0]))}
 /* [kelime, [testler]] listesinden soru sırası. İki tur: aynı kelimenin soruları arasına başka kelimeler girer */
 function turla(E){const S=shuffle(E.slice());return S.map(e=>[e[0],e[1][0]]).concat(S.map((e,i)=>[i+Math.random()*4,e]).sort((a,b)=>a[0]-b[0]).filter(z=>z[1][1][1]).map(z=>[z[1][0],z[1][1][1]]))}
 
@@ -1397,46 +1402,48 @@ function turla(E){const S=shuffle(E.slice());return S.map(e=>[e[0],e[1][0]]).con
 /* tekrar sırası: öğrenilmekte olan iki kelimeye bir öğrenilmiş kelime (hatırlatma); biri biterse yer öbürünündür. Böylece hatırlatmalar öğrenmeyi geciktirmez. Son üç cevabında yanlışı olan önce gelir */
 const zorda=w=>+/0/.test((wst[KEY(w)].h||'').slice(-3));
 function karma(V,n){const a=V.filter(w=>!isLearned(w)).sort((x,y)=>zorda(y)-zorda(x)),b=V.filter(isLearned),L=[];while(L.length<n&&(a.length||b.length))L.push((!a.length||(L.length%3===2&&b.length)?b:a).shift());return L}
-/* tekrar: öğrenilmekte olan kelimeden iki, öğrenilmişten bir soru */
-function tekKur(V,bu){const E=[];let s=0;for(const w of karma(V,V.length)){const k=KEY(w),L=turSec(w,isLearned(w)?1:2),n=qS(L.map(x=>[k,x]));if(E.length&&s+n>bu)break;s+=n;E.push([k,L])}return{w:E.length,q:turla(E)}}
+/* tekrar: öğrenilmekte olan kelimeden iki, öğrenilmişten ya da eş anlam testini bekleyenden bir soru. Liste dışı eş anlamlısını kartta görmediği kelimeye önce kart (en çok 3) */
+function tekKur(V,bu){const E=[],K=[];let s=0;for(const w of karma(V,V.length)){const k=KEY(w),L=turSec(w,isLearned(w)||![...dersT(w)].some(x=>sayilir(w,x))?1:2),c=K.length<3&&!isLearned(w)&&esDis(w)&&!wst[k].es,n=qS(L.map(x=>[k,x]))+(c?SURE.K:0);if(E.length&&s+n>bu)break;s+=n;E.push([k,L]);if(c)K.push([k,'K'])}return{w:E.length,q:K.concat(turla(E))}}
 /* eksikler: yanlış yapılan test ve doğrusu eksik bir başkası sorulur. İnatçı (en az 3 kez yanlış) ve hiç çalışılmamış kelimeye önce kart. Karıştırılan kelime de ayrıca sorulur */
-function eksKur(V,bu){const E=[],K=[],C=[];let s=0;for(const w of V){const k=KEY(w),x=wst[k]||{},f=(x.f||'').slice(-1),u=(miss[k]||{}).u;let L=turSec(w,2);if(f&&sayilir(w,f))L=kolayOnce([...L.filter(y=>y!==f&&sayilir(w,y)).slice(0,1),f]);
-  const kart=K.length<5&&((x.l||0)>2||!x.n),n=qS(L.map(y=>[k,y]))+(kart?SURE.K:0);if(E.length&&s+n>bu)break;s+=n;E.push([k,L]);if(kart)K.push([k,'K']);if(u&&dersK(u)&&!miss[u]&&C.length<3)C.push([u,'m'])}
+function eksKur(V,bu){const E=[],K=[],C=[];let s=0;for(const w of V){const k=KEY(w),x=wst[k]||{},f=(x.f||'').slice(-1),u=(miss[k]||{}).u;let L=turSec(w,2);if(f&&dersT(w).includes(f)&&sayilir(w,f))L=kolayOnce([...L.filter(y=>y!==f&&sayilir(w,y)).slice(0,1),f]);
+  const kart=K.length<5&&((x.l||0)>2||!x.n||(esDis(w)&&!x.es)),n=qS(L.map(y=>[k,y]))+(kart?SURE.K:0);if(E.length&&s+n>bu)break;s+=n;E.push([k,L]);if(kart)K.push([k,'K']);if(u&&dersK(u)&&!miss[u]&&C.length<3)C.push([u,'m'])}
  const q=turla(E);C.forEach(z=>q.splice(Math.max(Math.min(3,q.length),q.length-1-Math.floor(Math.random()*4)),0,z));return{w:E.length,q:K.concat(q)}}
 /* her ders tekrarla başlar: günü gelen kelime azsa (aynı gün yapılan ikinci derste hiç yoktur) liste daha önce çalışılanlarla en az n kelimeye tamamlanır.
    Önce bugünkü derslerde çalışılanlar (yerin yarısı; bugün sorulmamış bir testi kalanlar önde), sonra unutulmaya en yakın olanlar. E: eksikler için; bugün yanlış yapılanlar sona kalır. Erken sorulan kelimenin aralığı geçen süre kadar uzar (buyut) */
 function doldur(L,n,E){const t=dayNo(),H=new Set(L.map(KEY)),A=n<=L.length?[]:Object.keys(wst).filter(k=>dersK(k)&&!H.has(k)&&wst[k].g>t&&wst[k].n&&!!miss[k]===!!E).map(k=>INDEX[k]),
-  X=w=>wst[KEY(w)].x===t,z=(a,b)=>hatir(wst[KEY(a)])-hatir(wst[KEY(b)]),D=A.filter(w=>!X(w)).sort(z);const say=w=>[...avail(w)].some(x=>sayilir(w,x))?0:1;let B=shuffle(A.filter(X)).sort((a,b)=>say(a)-say(b)||(wst[KEY(a)].i||0)-(wst[KEY(b)].i||0));
+  X=w=>wst[KEY(w)].x===t,z=(a,b)=>hatir(wst[KEY(a)])-hatir(wst[KEY(b)]),D=A.filter(w=>!X(w)).sort(z);const say=w=>[...dersT(w)].some(x=>sayilir(w,x))?0:1;let B=shuffle(A.filter(X)).sort((a,b)=>say(a)-say(b)||(wst[KEY(a)].i||0)-(wst[KEY(b)].i||0));
   const bos=n-L.length,y=E?Math.max(0,bos-D.length):Math.max(Math.ceil(bos/2),bos-D.length);B=B.slice(0,Math.max(0,y));return L.concat(B,D.slice(0,Math.max(0,bos-B.length)))}
 /* tekrar adımı: kelime süresinin (kel) en çok %45'i. Önceki derslerde yanlış yapılmış eksikler başta ve sık gelir (iki eksik sorusuna bir öbür kelime), sonra öbürleri. Bıktıracak kadar uzamasın diye kelime sayısının da sınırı vardır (dk: tempo) */
 function tekAdim(kel,dk,har){const ikinci=!!(gl.yg&&gl.yg[0]===dayNo()),H=new Set(har||[]),V=vadeli().filter(w=>!H.has(KEY(w))),bak=L=>L.filter(w=>!H.has(KEY(w))),N=bak(doldur(karma(V.filter(w=>!miss[KEY(w)]),Math.round(6+dk*.9)),Math.round(ikinci?5+dk*.5:4+dk*.3))),E=bak(doldur(V.filter(w=>miss[KEY(w)]).slice(0,Math.round(4+dk*.5)),Math.round(2+dk*.2),1)),
   n=N.reduce((a,w)=>a+(isLearned(w)?11:22),0),e=E.length*22,s=kel*.45,B=eksKur(E,Math.max(s*.3,s-n,s*Math.min(.6,e/(n+e||1)))),A=tekKur(N,Math.max(0,s-qS(B.q)));
- const K=B.q.filter(z=>z[1]==='K'),x=B.q.filter(z=>z[1]!=='K'),y=A.q.slice(),q=K;while(x.length||y.length)q.push((!x.length||(q.length%3===2&&y.length)?y:x).shift());
+ const so=z=>z[1]!=='K',x=B.q.filter(so),y=A.q.filter(so),q=[...B.q,...A.q].filter(z=>!so(z));while(x.length||y.length)q.push((!x.length||(q.length%3===2&&y.length)?y:x).shift());
  const W=[...new Set(q.map(z=>z[0]))];return{w:W.length,l:W.filter(k=>wst[k].L&&!wst[k].dn).length,q}}
 /* yeni kelimeler: 3-5 kart, hemen ardından o kelimelerden İNG→TR, sonra sıradaki kartlar */
 function yeniKur(W){const n=W.length,b=Math.ceil(n/(Math.ceil(n/5)||1))||1,q=[];for(let i=0;i<n;i+=b){const S=W.slice(i,i+b).map(KEY),m=shuffle(S.slice());if(m.length>1&&m[0]===S[S.length-1])m.push(m.shift());q.push(...S.map(k=>[k,'K']),...m.map(k=>[k,'m']))}return q}
 /* alıştırma: yeni kelimeler kalan bütün testleriyle (TR→İNG, collocation, eş anlam) ve tur tur sorulur, her iki soruda bir araya eski bir kelime girer.
-   Eskilerde sıra: bu dersin tekrarında yanlış yapılanlar, eksikler, tekrarda sorulmamış olanlar */
-function alKur(p,a){const Y=p.yw.filter(k=>INDEX[k]&&wst[k]&&wst[k].dn&&!wst[k].b),q=[];['r','c','s'].forEach(x=>{const L=shuffle(Y.filter(k=>avail(INDEX[k]).includes(x)&&(!wst[k].a||sayilir(INDEX[k],x))));if(q.length&&L.length>1&&L[0]===q[q.length-1][0])L.push(L.shift());q.push(...L.map(k=>[k,x]))});
- const T=TEMPO.find(x=>x.h===p.h)||TEMPO[1],n=Math.min(Math.round(3+T.dk*.35),Math.ceil(q.length/2)),H=new Set(p.yw),al=k=>dersK(k)&&!H.has(k),sor=new Set(p.a.flatMap(x=>x.kl||[])),t=dayNo(),A=Object.keys(wst).filter(al);
- const D=[...Object.keys(p.y).filter(al),...shuffle(A.filter(k=>miss[k]&&!p.y[k])),...shuffle(A.filter(k=>!miss[k]&&!p.y[k]&&!sor.has(k)&&(wst[k].x===t||hatir(wst[k])<.97))),...shuffle(A.filter(k=>!miss[k]&&!p.y[k]&&sor.has(k)))].slice(0,n).map(k=>{const w=INDEX[k],x=p.y[k];return[k,x?(avail(w).includes(KARSI[x])?KARSI[x]:x):turSec(w,1)[0]]});
+   Eskilerde sıra: bu dersin tekrarında yanlış yapılanlar, eş anlamlıları tamamlanıp eş anlam sorusu bekleyenler (öğrenilmeye en yakın olanlar, bir kümeden en çok 4), eksikler, tekrarda sorulmamış olanlar */
+function alKur(p,a){const Y=p.yw.filter(k=>INDEX[k]&&wst[k]&&wst[k].dn&&!wst[k].b),q=[];['r','c','s'].forEach(x=>{const L=shuffle(Y.filter(k=>dersT(INDEX[k]).includes(x)&&(!wst[k].a||sayilir(INDEX[k],x))));if(q.length&&L.length>1&&L[0]===q[q.length-1][0])L.push(L.shift());q.push(...L.map(k=>[k,x]))});
+ const T=TEMPO.find(x=>x.h===p.h)||TEMPO[1],H=new Set(p.yw),al=k=>dersK(k)&&!H.has(k),sor=new Set(p.a.flatMap(x=>x.kl||[])),t=dayNo(),A=Object.keys(wst).filter(al);
+ const kn={},bek=shuffle(A.filter(k=>{const w=INDEX[k];return !wst[k].L&&dersT(w).includes('s')&&sayilir(w,'s')&&!p.y[k]})).sort((a,b)=>look(INDEX[a],wst[a]).kal-look(INDEX[b],wst[b]).kal).filter(k=>{const c=kumeNo(INDEX[k]);return(kn[c]=(kn[c]||0)+1)<5}).slice(0,Math.round(3+T.dk*.2)),es=new Set(bek),n=Math.min(Math.round(3+T.dk*.35),Math.max(Math.ceil(q.length/2),bek.length+3));
+ const D=[...new Set([...Object.keys(p.y).filter(al).slice(0,Math.max(3,n-bek.length)),...bek,...shuffle(A.filter(k=>miss[k]&&!p.y[k])),...shuffle(A.filter(k=>!miss[k]&&!p.y[k]&&!sor.has(k)&&(wst[k].x===t||hatir(wst[k])<.97))),...shuffle(A.filter(k=>!miss[k]&&!p.y[k]&&sor.has(k)))])].slice(0,n).map(k=>{const w=INDEX[k],x=p.y[k];return[k,es.has(k)?'s':x?(dersT(w).includes(KARSI[x])?KARSI[x]:x):turSec(w,1)[0]]});
  const Q=[];q.forEach((z,i)=>{Q.push(z);if(i%2===1&&D.length)Q.push(D.shift())});a.q=q.length?Q.concat(D):[];a.w=Y.length;a.sn=Math.round(qS(a.q))}
 /* son tur: bugünkü yeni kelimeler birer kez (yanlış yapıldıysa o testle, yoksa en çok hatırlatan testlerle), dersin öbür yanlışları başka bir testle bir kez daha */
 const KARSI={m:'r',r:'m',c:'s',s:'c'};
-function sonKur(p,a){const q=[],V=new Set();p.yw.forEach(k=>{const w=INDEX[k],s=wst[k];if(!w||!s||!s.n||s.b||s.a)return;const L=avail(w),x=p.y[k]||['r','c','r','s'][q.length%4];q.push([k,L.includes(x)?x:'r']);V.add(k)});
- const T=TEMPO.find(x=>x.h===p.h)||TEMPO[1],n=q.length+Math.round(4+T.dk*.4);Object.entries(p.y).forEach(([k,x])=>{const w=INDEX[k];if(w&&q.length<n&&!V.has(k)&&!(wst[k]||{}).b)q.push([k,avail(w).includes(KARSI[x])?KARSI[x]:x,1])});a.q=shuffle(q);a.w=q.length;a.sn=Math.round(qS(q))}
+function sonKur(p,a){const q=[],V=new Set();p.yw.forEach(k=>{const w=INDEX[k],s=wst[k];if(!w||!s||!s.n||s.b||s.a)return;const L=dersT(w),x=p.y[k]||['r','c','r','s'][q.length%4];q.push([k,L.includes(x)?x:'r']);V.add(k)});
+ const T=TEMPO.find(x=>x.h===p.h)||TEMPO[1],n=q.length+Math.round(4+T.dk*.4);Object.entries(p.y).forEach(([k,x])=>{const w=INDEX[k];if(w&&q.length<n&&!V.has(k)&&!(wst[k]||{}).b)q.push([k,dersT(w).includes(KARSI[x])?KARSI[x]:x,1])});a.q=shuffle(q);a.w=q.length;a.sn=Math.round(qS(q))}
 
 /* ---- yeni kelime seçimi (kullanıcı isteği) ----
    Her başlık 1. grubundan başlar, grup bitince sıradakine geçer. Dersin kelimeleri başlıklara büyüklükleriyle orantılı dağılır; küçük ama sınavda çok çıkan başlıklar (öbek fiil, edat) öne alınır.
-   Grubun içinde bölümlerden sırayla birer kelime alınır, çünkü aynı bölümün kelimeleri eş anlamlıdır: aynı derste ikisi verilmez, yeni öğretilenle aynı bölümden kelime de grupta başka kelime varken gelmez.
-   Sırası gelen grupta okurken anlamına bakılanlar, sonra dersin okuma metninde (R) geçenler, sonra eksikler öndedir. Kelimeler bölümündeki testlerde görülmüş ama derste öğretilmemiş kelime de sırası gelince kartıyla öğretilir. */
+   Grubun içinde bölüm bölüm gidilir: aynı bölümün kelimeleri eş anlamlıdır ve eş anlam testi bölüm bitince açılır. Önce başlanmış bölümler (kalanı en az olan önde), sonra listedeki sıra.
+   Karışmasın diye aynı derste, elden geldiğince aynı günde, bir bölümden tek kelime verilir. Bölümün içinde okurken anlamına bakılanlar, sonra dersin okuma metninde (R) geçenler, sonra eksikler öndedir. Kelimeler bölümündeki testlerde görülmüş ama derste öğretilmemiş kelime de sırası gelince kartıyla öğretilir. */
 const KAT={adj:1,verb:1.1,adv:1.2,pv:2.2,prep:1.6,pp:1.6};
 const kumeNo=w=>w.k.startsWith('syn#')?w.k:w.g.key+'|'+w.k;
 const metin=r=>' '+r.text.toLowerCase().replace(/[^a-z'-]+/g,' ');
-function grupSira(g,acik,mt){const S=new Map(),U=uniqW(g.words);U.forEach(w=>{const k=kumeNo(w);if(!S.has(k))S.set(k,{i:S.size,n:0});if(!acik(w))S.get(k).n++});
- const on=w=>(gl.m||[]).includes(KEY(w))?0:mt&&mt.includes(' '+norm(w.w))?1:miss[KEY(w)]?2:3;return U.filter(acik).map(w=>{const s=S.get(kumeNo(w));return[on(w),s.n++,s.i,w]}).sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]).map(z=>z[3])}
+function grupSira(g,acik,mt){const S=new Map(),U=uniqW(g.words);U.forEach(w=>{const k=kumeNo(w);if(!S.has(k))S.set(k,{i:S.size,n:0,W:[]});const x=S.get(k);if(acik(w))x.W.push(w);else x.n++});
+ const on=w=>(gl.m||[]).includes(KEY(w))?0:mt&&mt.includes(' '+norm(w.w))?1:miss[KEY(w)]?2:3;
+ return [...S.values()].filter(x=>x.W.length).sort((a,b)=>!a.n-!b.n||(a.n?a.W.length-b.W.length:0)||a.i-b.i).flatMap(x=>x.W.map((w,i)=>[on(w),i,w]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(z=>z[2]))}
 function yeniSec(n,har,R){const mt=R&&metin(R);const H=new Set(har||[]),out=[],D=new Set(),Z=new Set(),acik=w=>{const k=KEY(w);return !dersK(k)&&!(wst[k]||{}).b};
- H.forEach(k=>{if(INDEX[k])D.add(kumeNo(INDEX[k]))});Object.keys(wst).forEach(k=>{const s=wst[k];if(dersK(k)&&!s.L&&(s.i||0)<4)Z.add(kumeNo(INDEX[k]))});
+ H.forEach(k=>{if(INDEX[k])D.add(kumeNo(INDEX[k]))});Object.keys(wst).forEach(k=>{const s=wst[k];if(dersK(k)&&!s.L&&s.x===dayNo()&&(s.i||0)<=1)Z.add(kumeNo(INDEX[k]))});
  const C=CATS.map(c=>{const U=uniqW(c.groups.flatMap(g=>g.words));return{n:U.length*KAT[c.id],d:U.filter(w=>(wst[KEY(w)]||{}).dn||H.has(KEY(w))).length,G:c.groups,L:[]}});
  const sira=(c,i)=>(c.L[i]=c.L[i]||grupSira(c.G[i],acik,mt)).filter(w=>!H.has(KEY(w)));
  const bul=c=>{for(const son of [0,1])for(let i=0;i<c.G.length;i++){const A=sira(c,i),w=A.find(w=>!D.has(kumeNo(w))&&!Z.has(kumeNo(w)))||A.find(w=>son||!D.has(kumeNo(w)));if(w)return w}};
@@ -1456,8 +1463,8 @@ function okuSec(W){const P=[],G=new Set(),gk=GBYKEY(),acik=r=>!readDone[r.id],Y=
 
 /* ---- dersin kurulması ---- */
 const adimY=(k,o)=>({k,b:0,c:0,d:0,o:0,p:0,...o});
-const alS=n=>({w:n,sn:n*38});
-function dersKur(){const t=dayNo(),T=tempo(),no=(gl.no||0)+1,iki=T.dk>10,p={no,s:4,g:t,t,h:T.h,a:[],yw:[],y:{},x:{},l:0},ek=(k,x)=>{if(x.w)p.a.push(adimY(k,{...x,sn:Math.round(qS(x.q))}))};
+const alS=n=>({w:n,sn:n*32});
+function dersKur(){const t=dayNo(),T=tempo(),no=(gl.no||0)+1,iki=T.dk>10,p={no,s:5,g:t,t,h:T.h,a:[],yw:[],y:{},x:{},l:0},ek=(k,x)=>{if(x.w)p.a.push(adimY(k,{...x,sn:Math.round(qS(x.q))}))};
  const Y=yeniSec(T.y[0]),R=iki||no%2?okuSec(Y):null,sn=T.dk*60,kel=Math.max(sn*.5,sn-(R?okuS(R):0));
  const yuk=haftaS()/kel,A=tekAdim(kel,T.dk);p.yuk=Math.round(yuk*10)/10;p.kel=Math.round(kel);ek('tek',A);
  const W=yeniSec(yeniSay(kel-qS(A.q),kel,yuk,T),null,R);p.yw=W.map(KEY);ek('yeni',{w:W.length,q:yeniKur(W),m:W.filter(w=>(gl.m||[]).includes(KEY(w))).length});if(W.length)p.a.push(adimY('al',alS(W.length)));
@@ -1471,18 +1478,18 @@ function dersTaze(p){const t=dayNo(),ara=t-p.t,dk=(TEMPO.find(x=>x.h===p.h)||TEM
  else{const H=new Set(p.a.flatMap(x=>!x.q?[]:x.q.map(z=>z[0]))),I=tekKur(vadeli().filter(w=>!H.has(KEY(w))).slice(0,10),200);if(I.w>2)p.a.splice(Math.max(0,p.a.findIndex(x=>!x.ok)),0,adimY('isi',{...I,sn:Math.round(qS(I.q)),n:ara}))}
  if(p.a.every(x=>x.ok))dersTamam(p)}
 /* önceki sürümde başlanmış ders yeni biçime geçer: biten adımlar ve yeni kelimeler kalır, derste öğretilmemiş kelimeler tekrardan çıkar */
-function dersEski(p){const R=p.a.filter(a=>a.ok||a.k==='yeni'||a.k==='oku'),dk=(TEMPO.find(x=>x.h===p.h)||TEMPO[1]).dk,i=()=>{const j=R.findIndex(a=>!a.ok);return j<0?R.length:j};p.s=4;
+function dersEski(p){const R=p.a.filter(a=>a.ok||a.k==='yeni'||a.k==='oku'),dk=(TEMPO.find(x=>x.h===p.h)||TEMPO[1]).dk,i=()=>{const j=R.findIndex(a=>!a.ok);return j<0?R.length:j};p.s=5;
  if(!R.some(a=>a.k==='tek')){const A=tekAdim(p.kel||600,dk,p.yw);if(A.w)R.splice(i(),0,adimY('tek',{...A,sn:Math.round(qS(A.q))}))}
  if(!R.some(a=>a.k==='son')){const y=R.findIndex(a=>a.k==='yeni');if(p.yw.length)R.splice(Math.max(y+1,i()+(R[i()]&&R[i()].k!=='oku'?1:0)),0,adimY('al',alS(p.yw.length)));R.push(adimY('son',{sn:Math.max(60,p.yw.length*14)}))}p.a=R}
 /* 20261226h ve öncesinde derslerde öğretilenler kayıtta işaretli değildi. Bir kez çalışır: bugünkü dersin kelimeleri, Biliyordum denenler ve ilk kez aynı gün hem İNG→TR hem TR→İNG sorulmuş olanlar (aralığı 1 günde duran, Eksikler'de olmayan) derste öğretilmiş sayılır. Kaçan kelime olursa kartıyla yeniden gelir */
 function dersIsaret(){if(gl.dv)return;gl.dv=1;const n=gl.no||0,p=gl.pl;if(p&&p.yw)p.yw.forEach(k=>{if(wst[k]&&(wst[k].n||wst[k].a))wst[k].dn=p.no});if(n||p)Object.keys(wst).forEach(k=>{const s=wst[k];if(!s.dn&&!miss[k]&&(s.a||s.i===1&&s.n<7&&/m/.test(s.k||'')&&/r/.test(s.k)))s.dn=n||1})}
 /* açılacak ders: yoksa ya da dünkü bittiyse yenisi kurulur, başlanmamışsa bugüne göre yeniden kurulur, yarımsa sürer */
-function dersHazir(){const t=dayNo();dersIsaret();let p=gl.pl;if(p&&!p.ok&&p.s!==4||p&&p.t!==t)if(p.ok||!dersBasladi(p))p=null;if(!p){p=gl.pl=dersKur();save()}else if(!p.ok){if(!(p.s>2)){dersEski(p);save()}if(p.t!==t){dersTaze(p);save()}}
+function dersHazir(){const t=dayNo();dersIsaret();let p=gl.pl;if(p&&!p.ok&&p.s!==5||p&&p.t!==t)if(p.ok||!dersBasladi(p))p=null;if(!p){p=gl.pl=dersKur();save()}else if(!p.ok){if(!(p.s>2)){dersEski(p);save()}if(p.t!==t){dersTaze(p);save()}}
  p.a.forEach((a,i)=>{if(!a.ok&&a.k==='oku'&&readDone[a.r])dersBit(i)});return p}
 
 /* ---- adımın çalıştırılması ---- */
 function dersAc(i){const p=gl.pl,a=p&&p.a[i];stack=['bugun'];if(!a||a.ok)return render('bwd');if(a.k==='oku'){curRead=okuBul(a.r);return go('read')}
- if(GEC[a.k]&&!a.q)gecKur(p,a);if(a.k==='tek'&&!a.kl)a.kl=[...new Set(a.q.map(z=>z[0]))];a.q=a.q.filter(z=>INDEX[z[0]]&&!(wst[z[0]]||{}).b);if(!a.q.length){dersBit(i);return render()}
+ if(GEC[a.k]&&!a.q)gecKur(p,a);if(a.k==='tek'&&!a.kl)a.kl=[...new Set(a.q.map(z=>z[0]))];a.q=a.q.filter(z=>INDEX[z[0]]&&!(wst[z[0]]||{}).b);/* kurulduktan sonra koşulu değişen ya da önceki sürümden kalan eş anlam sorusu */a.q=a.q.filter(z=>{const w=INDEX[z[0]];if(z[1]!=='s'||dersT(w).includes('s'))return true;const x=turSec(w,1)[0];if(a.q.some(y=>y[0]===z[0]&&y[1]===x))return false;z[1]=x;return true});if(!a.q.length){dersBit(i);return render()}
  if(a.q[0][1]!=='K'){testDers={i};return go('test')}
  const W=[];for(const z of a.q){if(z[1]!=='K')break;W.push(INDEX[z[0]])}pool={title:DAD[a.k],words:W,flat:1,ders:1,adim:i};go('cards')}
 /* kart: yeni kelimede arka yüz açılınca Biliyordum ya da Öğreneceğim. Bilinen kelimeden her testte bir doğru yeter, yerine yeni bir kelime gelir */
@@ -1490,8 +1497,8 @@ const dersKartNo=()=>{const a=gl.pl.a[pool.adim];return `${a.b+1}/${a.b+a.q.filt
 function dersKartAlt(){const y=gl.pl.a[pool.adim].k==='yeni',f=$('fc').classList.contains('flip');foot(!f?'<button class="btn" id="cAc">Anlamını göster</button>':y?'<button class="btn ghost" id="cBil">Biliyordum</button><button class="btn" id="cNext">Öğreneceğim</button>':'<button class="btn" id="cNext">Sonraki</button>');
  if($('cAc'))$('cAc').onclick=tapCard;if($('cNext'))$('cNext').onclick=nextCard;if($('cBil'))$('cBil').onclick=()=>dersKartGec(1)}
 /* kartı görülen kelime artık derste öğretilmiştir: önceki doğruları kalır, tekrar aralığı baştan başlar */
-function ogretildi(k,no){const s=wst[k]||(wst[k]=yeniK());if(!s.dn){s.dn=no;if(!s.L){s.i=0;gunYaz(s,dayNo()+1)}}}
-function dersKartGec(bil){const p=gl.pl,i=pool.adim,a=p.a[i],k=KEY(deck[di]);hush();if(a.q[0]&&a.q[0][0]===k&&a.q[0][1]==='K')a.q.shift();a.b++;if(a.k==='yeni')ogretildi(k,p.no);
+function ogretildi(k,no){const s=wst[k]||(wst[k]=yeniK());if(esDis(INDEX[k]))s.es=1;if(!s.dn){s.dn=no;if(!s.L){s.i=0;gunYaz(s,dayNo()+1)}}}
+function dersKartGec(bil){const p=gl.pl,i=pool.adim,a=p.a[i],k=KEY(deck[di]);hush();if(a.q[0]&&a.q[0][0]===k&&a.q[0][1]==='K')a.q.shift();a.b++;if(a.k==='yeni')ogretildi(k,p.no);else if(wst[k]&&esDis(INDEX[k]))wst[k].es=1;
  if(bil&&a.k==='yeni'){wst[k].a=1;a.q=a.q.filter(z=>!(z[0]===k&&z[1]==='m'));a.bl=(a.bl||0)+1;const w=a.bl<=a.w?yeniSec(1,p.yw,okuBul((p.a.find(x=>x.k==='oku')||{}).r))[0]:null;
   if(w){const y=KEY(w);let s=0;while(a.q[s]&&a.q[s][1]==='K')s++;a.q.splice(s,0,[y,'K']);s++;while(a.q[s]&&a.q[s][1]==='m')s++;a.q.splice(s,0,[y,'m']);p.yw.push(y);a.sn+=SURE.K+SURE.m;deck.push(w)}}
  save();if(di<deck.length-1){di++;showCard(1);dersKartAlt()}else dersAc(i)}
@@ -1590,14 +1597,14 @@ const pH=a=>a.map(t=>`<p>${t}</p>`).join('');
 const KURAL='Kelime, sorulabildiği her testte <b>2 ayrı günde</b> doğru bilinince öğrenilir. Aynı testten bir günde yalnız bir doğru sayılır. Dört testte 8 doğru eder, eş anlamlısı olmayan kelimede 6.';
 const EKSIK='Yanlış yaptığın test baştan başlar ve bu kez <b>3 ayrı günde</b> doğru ister. Kelime Eksikler\'e düşer, 2 ayrı günde doğru bilince oradan çıkar.';
 const ARALIK='Doğru bildiğin kelime yaklaşık 1, 2, 5, 11, 27 ve 65 gün sonra yeniden sorulur. Yanlış yaptığın ertesi gün gelir. Öğrendiğin kelimeler de bu aralıklarla hatırlatılır. Aralık, senin hatırlama oranına ve cevap hızına göre uzar ya da kısalır.';
-helpify('bugun','<p id="dNeden" hidden></p>'+pH(['<b>Tekrar</b> önceki derslerde öğretilen ve öğrenildi olan kelimeleri sorar. Yanlış yaptıkların önde gelir.','<b>Yeni kelimeler</b> bütün başlıklardan dengeli gelir. Her başlık 1. grubundan başlar, sırayla ilerler. Okuma metni de bu gruplardan seçilir.','<b>Biliyordum</b> dediğin kelime daha az sorulur, yerine yenisi gelir.','<b>Bitirmediğin ders silinmez,</b> kaldığın sorudan sürer.','Doğru bildiğin kelime yaklaşık 1, 2, 5, 11, 27 ve 65 gün sonra, yanlış yaptığın ertesi gün yeniden sorulur.','Üstteki süreye dokununca ders süresi değişir.']));
+helpify('bugun','<p id="dNeden" hidden></p>'+pH(['<b>Tekrar</b> önceki derslerde öğretilen ve öğrenildi olan kelimeleri sorar. Yanlış yaptıkların önde gelir.','<b>Eş anlam</b> soruları, kelimenin bütün eş anlamlıları derste öğretilince gelir.','<b>Yeni kelimeler</b> bütün başlıklardan dengeli gelir. Her başlık 1. grubundan başlar, sırayla ilerler. Okuma metni de bu gruplardan seçilir.','<b>Biliyordum</b> dediğin kelime daha az sorulur, yerine yenisi gelir.','<b>Bitirmediğin ders silinmez,</b> kaldığın sorudan sürer.','Doğru bildiğin kelime yaklaşık 1, 2, 5, 11, 27 ve 65 gün sonra, yanlış yaptığın ertesi gün yeniden sorulur.','Üstteki süreye dokununca ders süresi değişir.']));
 helpify('groups',pH(['Her kutu bir gruptur. Sayı öğrenilen kelimeleri, çubuk ilerlemeyi gösterir. Bitirdiğin grubu da istediğin zaman yeniden çözebilirsin.','<b>Genel</b> bütün grupları, <b>Toplu çalış</b> ardışık 5 grubu karışık sorar. Öğrendiğin kelimeleri tazelemek için de uygundur.']));
 helpify('hub',pH([KURAL,'<b>1. turda</b> her testte bütün kelimeleri bir kez, <b>2. turda</b> başka bir gün ikinci kez bilirsin. Çerçeveli kutu sıradaki testi gösterir.','Biten test ve biten liste de açıktır, istediğin kadar yeniden çözersin.','Öğrenildi, öğreniliyor ve yeni sayılarına dokununca o kelimelerin listesi açılır.']));
 helpify('words',pH(['Kelimeye dokununca okunuşunu dinlersin. <b>✓</b> öğrendim demektir, kaldırınca önceki yüzdesine döner. <b>Bayrak</b> kelimeyi Eksikler\'e ekler.','Dört balon sırayla İNG→TR, TR→İNG, collocation ve eş anlam testidir; ilk doğruda yarısı, ikincide tamamı dolar.',KURAL,EKSIK]));
 helpify('cards',pH(['Karta dokununca anlamı açılır, bir daha dokununca sonraki kelimeye geçer. Kartı kaydırarak da ilerleyebilirsin.','Kelimenin öğrenildiğine testlerdeki cevapların karar verir.']));
 helpify('miss',pH([EKSIK,'Bayrakla eklediklerin, bayrağı kaldırana kadar burada kalır. Derste yanlış yaptıkların sonraki derslerin tekrarında önde gelir. Öbürleri derse kartıyla öğretilerek girer. Hepsini istediğin zaman buradan çalışabilirsin.']));
 helpify('missg',pH(['Bayrağı kaldırınca kelime bu listeden çıkar.',EKSIK]));
-helpify('oku',pH(['Reading Pack genel metinlerdir. Öbür başlıklarda, çalıştığın kelimelerin geçtiği metinler vardır.','Metni bitirince <b>Okudum</b> düğmesi 3 soru açar. Üçünü de doğru yapınca metin tamamlanır ve puanı gelir.','Okurken anlamına baktığın kelimeleri uygulama not eder: derste öğrendiğin kelime ertesi gün yeniden sorulur, öbürleri grubunun sırası gelince önce öğretilir.']));
+helpify('oku',pH(['Reading Pack genel metinlerdir. Öbür başlıklarda, çalıştığın kelimelerin geçtiği metinler vardır.','Metni bitirince <b>Okudum</b> düğmesi 3 soru açar. Üçünü de doğru yapınca metin tamamlanır ve puanı gelir.','Okurken anlamına baktığın kelimeleri uygulama not eder: derste öğrendiğin kelime ertesi gün yeniden sorulur, öbürleri grubunun sırası gelince öğretilir.']));
 helpify('read','',[$('rHint')]);
 helpify('qs',pH(['Konuya göre bölümünde her konunun 5 testi vardır ve zorluk Test-1\'den Test-5\'e doğru artar.','Soru tipine göre bölümünde YDS\'deki soru tipleriyle hazırlanmış alıştırma testleri vardır. Sorular özgündür, çıkmış soru değildir.','Bir sorunun ilk doğru cevabı 3 puandır.']));
 helpify('qdef',pH(['Yanlış yaptığın soru buraya kendiliğinden girer, art arda 2 kez doğru yapınca çıkar.','Doğru yapıp emin olmadığın soruyu da, cevaptan sonra çıkan Deftere ekle düğmesiyle buraya koyabilirsin.']));
@@ -1755,6 +1762,6 @@ gateShow('msg','Yükleniyor…');hdr();badge();
 DRAW.rank=()=>{drawRank();loadRank()};
 }
 </script>
-<script>window.APP_VERSION='20261226j';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+<script>window.APP_VERSION='20261227a';if('serviceWorker' in navigator&&location.protocol==='https:'&&!window.claude){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
 </body>
 </html>
